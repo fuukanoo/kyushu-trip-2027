@@ -6,7 +6,7 @@ window.SEED = {
     title: "卒業旅行 九州・離島",
     start: "2027-03-01",
     end: "2027-03-09",
-    people: 4
+    people: 2
   },
   hotels: [
     {
@@ -95,5 +95,5 @@ window.SEED = {
   ],
   flights: [],
   budget: [],
-  walica: ""
+  walica: "https://walica.jp/group/01M9D8DXB38NENVA4P9JCVT83Z"
 };

@@ -1,4 +1,4 @@
-/* 香港・マカオ 4人旅 — 計画 / しおり
+/* 卒業旅行 九州・離島 — 計画 / しおり
    データは共有ストア（npoint.io）に1つのJSONで置き、誰でもログインなしで読み書きする。 */
 'use strict';
 
@@ -1108,7 +1108,7 @@ const flowOf = (id) => (window.FLOWS || []).find((x) => x.id === id);
 const flowForDate = (date) => (window.FLOWS || []).find((x) => x.date === date);
 const flightByCode = (code) => S.data.flights.find((x) => x.code === code);
 const srcLinks = (keys) => (keys || []).map((k) => window.SRC[k]).filter(Boolean);
-/* 交通費の合計（1人・円）: 「/台」は4人で割る */
+/* 交通費の合計（1人・円）: 「/台」は人数で割る */
 function flowCost(fl) {
   let y = 0;
   fl.steps.forEach((st) => { const f = parseFare(st.fare); if (f && f.amt) y += toJpy(f.cur, f.amt) / (f.per === '台' ? 4 : 1); });
@@ -1188,7 +1188,7 @@ function toAirportBox() {
     return `<div class="cmp-r ${o.id === T.pick ? 'pick' : ''}">
       <span class="cmp-ic">${SK[o.k] || I.dot}</span>
       <div class="cmp-b"><div class="cmp-h"><b>${esc(o.name)}</b>${o.id === T.pick ? '<em>おすすめ</em>' : ''}</div>
-        <div class="cmp-m"><span>${esc(o.time)}</span><b class="num">${esc(fareYen(o.fare))}</b>${per ? `<small class="num">4人なら1人 約${yen(per)}</small>` : ''}</div>
+        <div class="cmp-m"><span>${esc(o.time)}</span><b class="num">${esc(fareYen(o.fare))}</b>${per ? `<small class="num">2人なら1人 約${yen(per)}</small>` : ''}</div>
         <p>${esc(o.where)}</p><p class="cmp-n">${esc(o.note)}</p></div>
       ${PLACE_BY_K[o.place] ? `<button class="st-map" data-act="flow-map" data-id="back" data-place="${esc(o.place)}" data-name="${esc(o.where.split('（')[0])}" aria-label="${esc(o.name)}の乗り場を地図で">${I.map}</button>` : ''}</div>`;
   }).join('')}<p class="cmp-why">${I.check}<span>おすすめの理由: ${esc(T.why)}</span></p></div>`;
@@ -1522,7 +1522,7 @@ function renderReview() {
       ${body || '<p class="rv-empty">候補はまだありません</p>'}
     </section>
     <p class="rv-legend">${Object.entries(VERD).map(([k, v]) => `<span><i style="--c:${v.c}">${k}</i>${v.t}</span>`).join('')}</p>
-    <p class="rv-note">判定は実体験の発信 ${nSrc}件を読んだ要約（4人・24歳・共有費は抑えめ、の物差し）</p>
+    <p class="rv-note">判定は実体験の発信 ${nSrc}件を読んだ要約（2人・コスパ重視の物差し）</p>
     ${footer()}</div>`;
 }
 
@@ -1589,7 +1589,7 @@ function candBody(c) {
     <div class="rv-vd" style="--c:${v.c}"><b>${esc(c.verdict)}</b><div><strong>${esc(v.t)}</strong><span>${esc(c.verdictLine || '')}</span></div></div>
     ${facts.length ? `<div class="rv-facts">${facts.map(([k, x]) => `<div><small>${k}</small><b>${esc(x)}</b></div>`).join('')}</div>` : ''}
     ${(c.fit || []).length || (c.cautions || []).length ? `<div class="rv-tags">${(c.fit || []).map((x) => `<span class="ok">${esc(x)}</span>`).join('')}${(c.cautions || []).map((x) => `<span class="ng">${I.alert}${esc(x)}</span>`).join('')}</div>` : ''}
-    ${pz && pz.score ? `<div class="rv-sec rv-pz"><div class="rv-ah">${I.star}<span>4人に合うか</span><em>${personaDots(c)}</em></div>
+    ${pz && pz.score ? `<div class="rv-sec rv-pz"><div class="rv-ah">${I.star}<span>2人に合うか</span><em>${personaDots(c)}</em></div>
       <div class="rv-pzl">${(pz.good || []).map((x) => `<p class="ok">${I.check}${esc(x)}</p>`).join('')}${(pz.bad || []).map((x) => `<p class="ng">${I.alert}${esc(x)}</p>`).join('')}</div></div>` : ''}
     ${more.length ? `<dl class="rv-more">${more.map(([k, x]) => `<div><dt>${k}</dt><dd>${esc(x)}</dd></div>`).join('')}</dl>` : ''}
     ${costBlock(c)}

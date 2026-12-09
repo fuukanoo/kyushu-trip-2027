@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>特典航空券 空席・マイル | 卒業旅行 九州・離島</title>
+<style>
+  :root{
+    --paper:#F5EFE2; --card:#FFFDF6; --ink:#22304A; --ink2:#5A6577;
+    --verm:#C73E2C; --gold:#9A7420; --teal:#2B8C83; --line:#DDD2B8;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{background:var(--paper); color:var(--ink);
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;
+    padding:16px 14px 60px; max-width:860px; margin:0 auto;}
+  header.top{margin:6px 0 14px;}
+  header.top a.back{color:var(--verm); text-decoration:none; font-size:13px; font-weight:700;}
+  h1{font-size:22px; margin:8px 0 4px; letter-spacing:.02em;}
+  .sub{color:var(--ink2); font-size:13px; line-height:1.6;}
+  .meter{position:sticky; top:8px; z-index:5; background:var(--ink); color:#F5EFE2;
+    border-radius:14px; padding:12px 16px; margin:14px 0 18px; box-shadow:0 4px 14px rgba(34,48,74,.25);}
+  .meter .row{display:flex; justify-content:space-between; align-items:baseline; gap:8px; flex-wrap:wrap;}
+  .meter .lab{font-size:12px; opacity:.85;}
+  .meter .big{font-size:24px; font-weight:800;}
+  .meter .big small{font-size:13px; font-weight:600; opacity:.85;}
+  .bar{height:8px; background:rgba(255,255,255,.18); border-radius:99px; margin-top:8px; overflow:hidden;}
+  .bar i{display:block; height:100%; background:var(--gold); border-radius:99px; transition:width .3s;}
+  .bar i.over{background:var(--verm);}
+  .meter .note{font-size:11.5px; opacity:.8; margin-top:6px;}
+  section.leg{background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:14px 14px 10px; margin-bottom:14px;}
+  .leg-head{display:flex; align-items:baseline; gap:8px; flex-wrap:wrap; margin-bottom:4px;}
+  .leg-date{font-weight:800; font-size:15px;}
+  .leg-route{font-size:17px; font-weight:800;}
+  .leg-route .code{color:var(--ink2); font-size:12px; font-weight:700;}
+  .badge{font-size:11px; font-weight:700; border-radius:99px; padding:2px 9px; border:1px solid;}
+  .badge.navi{color:var(--verm); border-color:var(--verm);}
+  .badge.standard{color:var(--gold); border-color:var(--gold);}
+  .badge.checked{color:var(--teal); border-color:var(--teal);}
+  .badge.unchecked{color:var(--ink2); border-color:var(--ink2);}
+  .leg-note{font-size:12px; color:var(--ink2); line-height:1.6; margin-bottom:8px;}
+  table{width:100%; border-collapse:collapse;}
+  th{font-size:11px; color:var(--ink2); text-align:left; padding:4px 6px; border-bottom:1px solid var(--line);}
+  td{padding:8px 6px; border-bottom:1px solid #EFE7D2; font-size:14px; vertical-align:middle;}
+  tr.frow{cursor:pointer;}
+  tr.frow:hover td{background:#FBF5E4;}
+  tr.frow.sel td{background:#FDECEA;}
+  tr.frow.sel td:first-child{box-shadow:inset 3px 0 0 var(--verm);}
+  .fno{font-weight:800; white-space:nowrap;}
+  .time{font-weight:700; white-space:nowrap;}
+  .time .arr{color:var(--ink2);}
+  .miles{font-weight:800; font-size:16px; white-space:nowrap;}
+  .miles small{font-size:11px; color:var(--ink2); font-weight:600;}
+  .seats{white-space:nowrap; font-weight:700; color:var(--teal);}
+  .seats.low{color:var(--verm);}
+  .pick{font-size:11px; font-weight:700; color:var(--verm); white-space:nowrap;}
+  .empty{padding:14px 8px; color:var(--ink2); font-size:13px; line-height:1.7;}
+  .empty a{color:var(--verm); font-weight:700;}
+  footer{font-size:12px; color:var(--ink2); line-height:1.8; margin-top:20px;}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="back" href="./">← 旅行サイトに戻る</a>
+  <h1>特典航空券 空席・マイル</h1>
+  <p class="sub">JAL国内線特典航空券の確認結果を、便ごとに「所要マイル数」と「発着日時」で一覧にしたページです。便をタップすると選択でき、2人分の合計マイルと予算（22,000マイル）の残りが上に表示されます。</p>
+</header>
+
+<div class="meter" id="meter"></div>
+<div id="legs"></div>
+
+<footer>
+  <p>・空席と必要マイルは確認時点の表示です。特典の必要マイルは空席状況で変動します。<br>
+  ・「標準特典（参考）」の区間は標準特典での実測で、JALカードnavi割引はこれより下がります。<br>
+  ・JALに公式の空席APIはないため、このページは確認した結果を反映する方式です。最新の状態を見たいときは、チャットで声をかけてください。すぐに再確認して更新します。<br>
+  ・最終確認: <span id="updated"></span></p>
+</footer>
+
+<script src="flights.js"></script>
+<script>
+(function(){
+  var F = window.FLIGHTS;
+  var sel = {};
+  try { sel = JSON.parse(localStorage.getItem('kyushu-flights-sel') || '{}'); } catch(e){ sel = {}; }
+  var fmt = function(n){ return n.toLocaleString('ja-JP'); };
+
+  function renderMeter(){
+    var total1 = 0, chosen = 0, totalLegs = 0;
+    F.legs.forEach(function(leg){
+      if (!leg.flights.length) return;
+      totalLegs++;
+      var idx = sel[leg.id];
+      if (idx != null && leg.flights[idx]) { total1 += leg.flights[idx].miles; chosen++; }
+    });
+    var total2 = total1 * F.people;
+    var rest = F.budget - total2;
+    var pct = Math.min(100, Math.round(total2 / F.budget * 100));
+    document.getElementById('meter').innerHTML =
+      '<div class="row"><span class="lab">選択中の合計（' + F.people + '人分）</span>' +
+      '<span class="big">' + fmt(total2) + ' <small>マイル</small></span></div>' +
+      '<div class="bar"><i class="' + (rest < 0 ? 'over' : '') + '" style="width:' + pct + '%"></i></div>' +
+      '<div class="row"><span class="note">予算 ' + fmt(F.budget) + ' マイル ／ 残り ' + fmt(rest) + ' マイル' +
+      (totalLegs ? '（' + chosen + ' / ' + totalLegs + ' 区間を選択中）' : '') + '</span>' +
+      '<span class="note">1人あたり ' + fmt(total1) + ' マイル</span></div>';
+  }
+
+  function renderLegs(){
+    var html = '';
+    F.legs.forEach(function(leg){
+      var d = leg.date.split('-');
+      var dateLabel = (+d[1]) + '/' + (+d[2]) + '（' + leg.dow + '）';
+      html += '<section class="leg"><div class="leg-head">' +
+        '<span class="leg-date">' + dateLabel + '</span>' +
+        '<span class="leg-route">' + leg.from + ' <span class="code">' + leg.fromCode + '</span> → ' + leg.to + ' <span class="code">' + leg.toCode + '</span></span>' +
+        (leg.kind === 'navi' ? '<span class="badge navi">navi割引</span>' : '<span class="badge standard">標準特典（参考）</span>') +
+        (leg.status === 'checked' ? '<span class="badge checked">確認済み</span>' : '<span class="badge unchecked">未確認</span>') +
+        '</div><p class="leg-note">' + leg.note + '</p>';
+      if (leg.flights.length){
+        html += '<table><tr><th>便名</th><th>発 → 着</th><th>所要マイル（1人）</th><th>空席</th><th></th></tr>';
+        leg.flights.forEach(function(f, i){
+          var isSel = sel[leg.id] === i;
+          html += '<tr class="frow' + (isSel ? ' sel' : '') + '" data-leg="' + leg.id + '" data-idx="' + i + '">' +
+            '<td class="fno">' + f.no + '</td>' +
+            '<td class="time">' + leg.date.slice(5).replace('-','/') + ' ' + f.dep + ' <span class="arr">→ ' + f.arr + '</span></td>' +
+            '<td class="miles">' + fmt(f.miles) + ' <small>マイル' + (f.cash ? ' ＋' + fmt(f.cash) + '円' : '') + '</small></td>' +
+            '<td class="seats' + (/残り[0-9]/.test(f.seats) ? ' low' : '') + '">' + f.seats + '</td>' +
+            '<td class="pick">' + (isSel ? '選択中' : '選ぶ') + '</td></tr>';
+        });
+        html += '</table>';
+      } else {
+        html += '<div class="empty">まだ確認できていません。<a href="https://awd-d.jal.co.jp/" target="_blank" rel="noopener">JAL公式の特典検索</a>で直接見ることもできます。</div>';
+      }
+      html += '</section>';
+    });
+    document.getElementById('legs').innerHTML = html;
+    document.querySelectorAll('tr.frow').forEach(function(tr){
+      tr.addEventListener('click', function(){
+        var leg = tr.getAttribute('data-leg'), idx = +tr.getAttribute('data-idx');
+        if (sel[leg] === idx) delete sel[leg]; else sel[leg] = idx;
+        try { localStorage.setItem('kyushu-flights-sel', JSON.stringify(sel)); } catch(e){}
+        renderLegs(); renderMeter();
+      });
+    });
+  }
+
+  document.getElementById('updated').textContent = F.updatedAt;
+  renderLegs(); renderMeter();
+})();
+</script>
+</body>
+</html>

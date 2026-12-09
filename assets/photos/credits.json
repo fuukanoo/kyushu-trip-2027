@@ -1,0 +1,751 @@
+{
+ "kumamoto-airport": [
+  {
+   "file": "assets/photos/kumamoto-airport-1.jpg",
+   "small": "assets/photos/kumamoto-airport-1-s.jpg",
+   "title": "230707-M-EL839-1006 - Resolute Dragon 23 CPX Deployment.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:230707-M-EL839-1006_-_Resolute_Dragon_23_CPX_Deployment.jpg",
+   "author": "1st Lt. Kazuma Engelkemier",
+   "license": "Public domain",
+   "licenseUrl": ""
+  },
+  {
+   "file": "assets/photos/kumamoto-airport-2.jpg",
+   "small": "assets/photos/kumamoto-airport-2-s.jpg",
+   "title": "Kumamoto airport 20220909091756 (52648266766).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kumamoto_airport_20220909091756_(52648266766).jpg",
+   "author": "inunami",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+   "file": "assets/photos/kumamoto-airport-3.jpg",
+   "small": "assets/photos/kumamoto-airport-3-s.jpg",
+   "title": "Kumamoto airport 20220909094102 (52648265146).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kumamoto_airport_20220909094102_(52648265146).jpg",
+   "author": "inunami",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  }
+ ],
+ "kusasenri": [
+  {
+   "file": "assets/photos/kusasenri-1.jpg",
+   "small": "assets/photos/kusasenri-1-s.jpg",
+   "title": "20240315 Mount Eboshi (Aso) 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20240315_Mount_Eboshi_(Aso)_01.jpg",
+   "author": "ノボホショコロトソ",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "assets/photos/kusasenri-2.jpg",
+   "small": "assets/photos/kusasenri-2-s.jpg",
+   "title": "20240315 Mount Eboshi (Aso) 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20240315_Mount_Eboshi_(Aso)_02.jpg",
+   "author": "ノボホショコロトソ",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "assets/photos/kusasenri-3.jpg",
+   "small": "assets/photos/kusasenri-3-s.jpg",
+   "title": "Needle ice of Aso 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Needle_ice_of_Aso_01.jpg",
+   "author": "ノボホショコロトソ",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+ ],
+ "kumamoto-city": [
+  {
+   "file": "assets/photos/kumamoto-city-1.jpg",
+   "small": "assets/photos/kumamoto-city-1-s.jpg",
+   "title": "SAKURA-MACHI-Kumamoto.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SAKURA-MACHI-Kumamoto.jpg",
+   "author": "MaedaAkihiko",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+   "file": "assets/photos/kumamoto-city-2.jpg",
+   "small": "assets/photos/kumamoto-city-2-s.jpg",
+   "title": "Kumamoto City International Center01s.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kumamoto_City_International_Center01s.jpg",
+   "author": "663highland",
+   "license": "CC BY 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+  },
+  {
+   "file": "assets/photos/kumamoto-city-3.jpg",
+   "small": "assets/photos/kumamoto-city-3-s.jpg",
+   "title": "Kumamoto City International Center02s3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kumamoto_City_International_Center02s3.jpg",
+   "author": "663highland",
+   "license": "CC BY 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+  }
+ ],
+ "takachiho-gorge": [
+  {
+   "file": "assets/photos/takachiho-gorge-1.jpg",
+   "small": "assets/photos/takachiho-gorge-1-s.jpg",
+   "title": "Takachiho Gorge (52133238863).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Takachiho_Gorge_(52133238863).jpg",
+   "author": "Raita Futo from Tokyo, Japan",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+   "file": "assets/photos/takachiho-gorge-2.jpg",
+   "small": "assets/photos/takachiho-gorge-2-s.jpg",
+   "title": "Takachiho Gorge (52133238733).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Takachiho_Gorge_(52133238733).jpg",
+   "author": "Raita Futo from Tokyo, Japan",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+   "file": "assets/photos/takachiho-gorge-3.jpg",
+   "small": "assets/photos/takachiho-gorge-3-s.jpg",
+   "title": "Takachiho Gorge (52133238898).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Takachiho_Gorge_(52133238898).jpg",
+   "author": "Raita Futo from Tokyo, Japan",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  }
+ ],
+ "miyazaki-airport": [
+  {
+   "file": "assets/photos/miyazaki-airport-1.jpg",
+   "small": "assets/photos/miyazaki-airport-1-s.jpg",
+   "title": "Miyazaki-Airport-STA Entrance.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Miyazaki-Airport-STA_Entrance.jpg",
+   "author": "MaedaAkihiko",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "assets/photos/miyazaki-airport-2.jpg",
+   "small": "assets/photos/miyazaki-airport-2-s.jpg",
+   "title": "Miyazaki-Airport-STA Gate.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Miyazaki-Airport-STA_Gate.jpg",
+   "author": "MaedaAkihiko",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "assets/photos/miyazaki-airport-3.jpg",
+   "small": "assets/photos/miyazaki-airport-3-s.jpg",
+   "title": "Miyazaki-Airport-STA Home.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Miyazaki-Airport-STA_Home.jpg",
+   "author": "MaedaAkihiko",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+ ],
+ "aoshima-shrine": [
+  {
+   "file": "assets/photos/aoshima-shrine-1.jpg",
+   "small": "assets/photos/aoshima-shrine-1-s.jpg",
+   "title": "Forest in Aoshima Shrine 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Forest_in_Aoshima_Shrine_1.jpg",
+   "author": "そらみみ",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "assets/photos/aoshima-shrine-2.jpg",
+   "small": "assets/photos/aoshima-shrine-2-s.jpg",
+   "title": "Forest in Aoshima Shrine 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Forest_in_Aoshima_Shrine_2.jpg",
+   "author": "そらみみ",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "assets/photos/aoshima-shrine-3.jpg",
+   "small": "assets/photos/aoshima-shrine-3-s.jpg",
+   "title": "Forest in Aoshima Shrine 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Forest_in_Aoshima_Shrine_3.jpg",
+   "author": "そらみみ",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+ ],
+ "aoshima": [
+  {
+   "file": "assets/photos/aoshima-1.jpg",
+   "small": "assets/photos/aoshima-1-s.jpg",
+   "title": "Livistona chinensis, Yayoibashi Bridge and Ogre's Washboards of Aoshima Island.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Livistona_chinensis,_Yayoibashi_Bridge_and_Ogre%27s_Washboards_of_Aoshima_Island.jpg",
+   "author": "そらみみ",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "assets/photos/aoshima-2.jpg",
+   "small": "assets/photos/aoshima-2-s.jpg",
+   "title": "Livistona chinensis on Aoshima Island 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Livistona_chinensis_on_Aoshima_Island_1.jpg",
+   "author": "そらみみ",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "assets/photos/aoshima-3.jpg",
+   "small": "assets/photos/aoshima-3-s.jpg",
+   "title": "Livistona chinensis on Aoshima Island 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Livistona_chinensis_on_Aoshima_Island_2.jpg",
+   "author": "そらみみ",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+ ],
+ "michinoeki-phoenix": [
+  {
+   "file": "assets/photos/michinoeki-phoenix-1.jpg",
+   "small": "assets/photos/michinoeki-phoenix-1-s.jpg",
+   "title": "Michinoeki Phoenix Miyazaki Japan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michinoeki_Phoenix_Miyazaki_Japan.jpg",
+   "author": "ja:User:Sanjo",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+   "file": "assets/photos/michinoeki-phoenix-2.jpg",
+   "small": "assets/photos/michinoeki-phoenix-2-s.jpg",
+   "title": "Michinoeki Phoenix.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michinoeki_Phoenix.jpg",
+   "author": "STA3816",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  }
+ ],
+ "sunmesse-nichinan": [
+  {
+   "file": "assets/photos/sunmesse-nichinan-1.jpg",
+   "small": "assets/photos/sunmesse-nichinan-1-s.jpg",
+   "title": "日南太阳花园中的和平纪念碑.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E5%8D%97%E5%A4%AA%E9%98%B3%E8%8A%B1%E5%9B%AD%E4%B8%AD%E7%9A%84%E5%92%8C%E5%B9%B3%E7%BA%AA%E5%BF%B5%E7%A2%91.jpg",
+   "author": "Cukieiris",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+   "file": "assets/photos/sunmesse-nichinan-2.jpg",
+   "small": "assets/photos/sunmesse-nichinan-2-s.jpg",
+   "title": "日南太阳花园摩艾石像.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E5%8D%97%E5%A4%AA%E9%98%B3%E8%8A%B1%E5%9B%AD%E6%91%A9%E8%89%BE%E7%9F%B3%E5%83%8F.jpg",
+   "author": "Cukieiris",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  }
+ ],
+ "udo-jingu": [
+  {
+   "file": "assets/photos/udo-jingu-1.jpg",
+   "small": "assets/photos/udo-jingu-1-s.jpg",
+   "title": "Udo-jingu Main-shrine.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Udo-jingu_Main-shrine.jpg",
+   "author": "MaedaAkihiko",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "assets/photos/udo-jingu-2.jpg",
+   "small": "assets/photos/udo-jingu-2-s.jpg",
+   "title": "Chozuya of Udo Shrine.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chozuya_of_Udo_Shrine.jpg",
+   "author": "そらみみ",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "assets/photos/udo-jingu-3.jpg",
+   "small": "assets/photos/udo-jingu-3-s.jpg",
+   "title": "Pond in Udo Shrine.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pond_in_Udo_Shrine.jpg",
+   "author": "そらみみ",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+ ],
+ "toi-misaki": [
+  {
+   "file": "assets/photos/toi-misaki-1.jpg",
+   "small": "assets/photos/toi-misaki-1-s.jpg",
+   "title": "Misaki uma May 2014 4774.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Misaki_uma_May_2014_4774.jpg",
+   "author": "Koji Ishii",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+   "file": "assets/photos/toi-misaki-2.jpg",
+   "small": "assets/photos/toi-misaki-2-s.jpg",
+   "title": "Misaki uma May 2014 4897.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Misaki_uma_May_2014_4897.jpg",
+   "author": "Koji Ishii",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+   "file": "assets/photos/toi-misaki-3.jpg",
+   "small": "assets/photos/toi-misaki-3-s.jpg",
+   "title": "Misaki uma May 2014 5046.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Misaki_uma_May_2014_5046.jpg",
+   "author": "Koji Ishii",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  }
+ ],
+ "kirishima-jingu": [
+  {
+   "file": "assets/photos/kirishima-jingu-1.jpg",
+   "small": "assets/photos/kirishima-jingu-1-s.jpg",
+   "title": "Kirishima-Jingu Station (Exterior).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kirishima-Jingu_Station_(Exterior).jpg",
+   "author": "Fred Cherrygarden",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "file": "assets/photos/kirishima-jingu-2.jpg",
+   "small": "assets/photos/kirishima-jingu-2-s.jpg",
+   "title": "Kirishima-Jingu Front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kirishima-Jingu_Front.jpg",
+   "author": "MaedaAkihiko",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "assets/photos/kirishima-jingu-3.jpg",
+   "small": "assets/photos/kirishima-jingu-3-s.jpg",
+   "title": "Jingu bridge of Kirishima-jingū (Kirishima, Kagoshima) VLux5 hdsr 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jingu_bridge_of_Kirishima-jing%C5%AB_(Kirishima,_Kagoshima)_VLux5_hdsr_01.jpg",
+   "author": "Hyppolyte de Saint-Rambert",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  }
+ ],
+ "sengan-en": [
+  {
+   "file": "assets/photos/sengan-en-1.jpg",
+   "small": "assets/photos/sengan-en-1-s.jpg",
+   "title": "Sengan-en Kyokusui Garden (Yoshino-chō, Kagoshima) VLux5 hdsr 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sengan-en_Kyokusui_Garden_(Yoshino-ch%C5%8D,_Kagoshima)_VLux5_hdsr_02.jpg",
+   "author": "Hyppolyte de Saint-Rambert",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "file": "assets/photos/sengan-en-2.jpg",
+   "small": "assets/photos/sengan-en-2-s.jpg",
+   "title": "Sengan-en Kyokusui Garden (Yoshino-chō, Kagoshima) VLux5 hdsr 17.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sengan-en_Kyokusui_Garden_(Yoshino-ch%C5%8D,_Kagoshima)_VLux5_hdsr_17.jpg",
+   "author": "Hyppolyte de Saint-Rambert",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "file": "assets/photos/sengan-en-3.jpg",
+   "small": "assets/photos/sengan-en-3-s.jpg",
+   "title": "Sengan-en Kyokusui Garden (Yoshino-chō, Kagoshima) VLux5 hdsr 33.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sengan-en_Kyokusui_Garden_(Yoshino-ch%C5%8D,_Kagoshima)_VLux5_hdsr_33.jpg",
+   "author": "Hyppolyte de Saint-Rambert",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  }
+ ],
+ "kagoshima-city": [
+  {
+   "file": "assets/photos/kagoshima-city-1.jpg",
+   "small": "assets/photos/kagoshima-city-1-s.jpg",
+   "title": "Tenmonkan at Night.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tenmonkan_at_Night.jpg",
+   "author": "Odyssey",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  {
+   "file": "assets/photos/kagoshima-city-2.jpg",
+   "small": "assets/photos/kagoshima-city-2-s.jpg",
+   "title": "Kagoshima neighborhood, Kagoshima Prefecture; March 2019 (24).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kagoshima_neighborhood,_Kagoshima_Prefecture;_March_2019_(24).jpg",
+   "author": "_steffen",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  {
+   "file": "assets/photos/kagoshima-city-3.jpg",
+   "small": "assets/photos/kagoshima-city-3-s.jpg",
+   "title": "Tenmonkan G3 - Jul 20, 2009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tenmonkan_G3_-_Jul_20,_2009.jpg",
+   "author": "Osamu Iwasaki",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  }
+ ],
+ "chiran-peace-museum": [
+  {
+   "file": "assets/photos/chiran-peace-museum-1.jpg",
+   "small": "assets/photos/chiran-peace-museum-1-s.jpg",
+   "title": "Chiran-cyō Gokoku jinja 001.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chiran-cy%C5%8D_Gokoku_jinja_001.jpg",
+   "author": "Naokijp",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "assets/photos/chiran-peace-museum-2.jpg",
+   "small": "assets/photos/chiran-peace-museum-2-s.jpg",
+   "title": "Chiran-cyō Gokoku jinja 002.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chiran-cy%C5%8D_Gokoku_jinja_002.jpg",
+   "author": "Naokijp",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "assets/photos/chiran-peace-museum-3.jpg",
+   "small": "assets/photos/chiran-peace-museum-3-s.jpg",
+   "title": "Chiran Peace Museum Barracks 001.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chiran_Peace_Museum_Barracks_001.jpg",
+   "author": "Naokijp",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+ ],
+ "kagoshima-airport": [
+  {
+   "file": "assets/photos/kagoshima-airport-1.jpg",
+   "small": "assets/photos/kagoshima-airport-1-s.jpg",
+   "title": "Kagoshima airfield aerial photo 2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kagoshima_airfield_aerial_photo_2023.jpg",
+   "author": "国土地理院",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "file": "assets/photos/kagoshima-airport-2.jpg",
+   "small": "assets/photos/kagoshima-airport-2-s.jpg",
+   "title": "Kagoshima airport aerial photo 2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kagoshima_airport_aerial_photo_2023.jpg",
+   "author": "国土地理院",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "file": "assets/photos/kagoshima-airport-3.jpg",
+   "small": "assets/photos/kagoshima-airport-3-s.jpg",
+   "title": "Kagoshima-Airport Domestic check-in counter.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kagoshima-Airport_Domestic_check-in_counter.jpg",
+   "author": "MaedaAkihiko",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+ ],
+ "tanegashima-airport": [
+  {
+   "file": "assets/photos/tanegashima-airport-1.jpg",
+   "small": "assets/photos/tanegashima-airport-1-s.jpg",
+   "title": "Tanegashima airport aerial photo 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tanegashima_airport_aerial_photo_2018.jpg",
+   "author": "国土地理院",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "file": "assets/photos/tanegashima-airport-2.jpg",
+   "small": "assets/photos/tanegashima-airport-2-s.jpg",
+   "title": "新種子島空港IMGP1822.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E7%A8%AE%E5%AD%90%E5%B3%B6%E7%A9%BA%E6%B8%AFIMGP1822.JPG",
+   "author": "Bokanmania",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "assets/photos/tanegashima-airport-3.jpg",
+   "small": "assets/photos/tanegashima-airport-3-s.jpg",
+   "title": "新種子島空港IMGP1823.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E7%A8%AE%E5%AD%90%E5%B3%B6%E7%A9%BA%E6%B8%AFIMGP1823.JPG",
+   "author": "Bokanmania",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+ ],
+ "jaxa-space-center": [
+  {
+   "file": "assets/photos/jaxa-space-center-1.jpg",
+   "small": "assets/photos/jaxa-space-center-1-s.jpg",
+   "title": "Tanegashima Space Center lighthouse (201402230009HQ).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tanegashima_Space_Center_lighthouse_(201402230009HQ).jpg",
+   "author": "Bill Ingalls",
+   "license": "Public domain",
+   "licenseUrl": ""
+  },
+  {
+   "file": "assets/photos/jaxa-space-center-2.jpg",
+   "small": "assets/photos/jaxa-space-center-2-s.jpg",
+   "title": "Global Precipitation Measurement (GPM) Mission (12812849445).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Global_Precipitation_Measurement_(GPM)_Mission_(12812849445).jpg",
+   "author": "Bill Ingalls",
+   "license": "Public domain",
+   "licenseUrl": ""
+  },
+  {
+   "file": "assets/photos/jaxa-space-center-3.jpg",
+   "small": "assets/photos/jaxa-space-center-3-s.jpg",
+   "title": "JAXA (39466042291).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:JAXA_(39466042291).jpg",
+   "author": "TAKA@P.P.R.S",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  }
+ ],
+ "yakushima-airport": [
+  {
+   "file": "assets/photos/yakushima-airport-1.jpg",
+   "small": "assets/photos/yakushima-airport-1-s.jpg",
+   "title": "Yakushima-Airport Entrance.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yakushima-Airport_Entrance.jpg",
+   "author": "MaedaAkihiko",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+   "file": "assets/photos/yakushima-airport-2.jpg",
+   "small": "assets/photos/yakushima-airport-2-s.jpg",
+   "title": "Yakushima-Airport Inside.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yakushima-Airport_Inside.jpg",
+   "author": "MaedaAkihiko",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+   "file": "assets/photos/yakushima-airport-3.jpg",
+   "small": "assets/photos/yakushima-airport-3-s.jpg",
+   "title": "Disinfection of Yakushima Airport.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Disinfection_of_Yakushima_Airport.jpg",
+   "author": "Indiana jo",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+ ],
+ "jomon-sugi": [
+  {
+   "file": "assets/photos/jomon-sugi-1.jpg",
+   "small": "assets/photos/jomon-sugi-1-s.jpg",
+   "title": "Jomon Sugi 03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jomon_Sugi_03.jpg",
+   "author": "Σ64",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  {
+   "file": "assets/photos/jomon-sugi-2.jpg",
+   "small": "assets/photos/jomon-sugi-2-s.jpg",
+   "title": "Jomon Sugi 04.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jomon_Sugi_04.jpg",
+   "author": "Σ64",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  {
+   "file": "assets/photos/jomon-sugi-3.jpg",
+   "small": "assets/photos/jomon-sugi-3-s.jpg",
+   "title": "霧の縄文杉 (Jomon Sugi) 26 May, 2013 - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E9%9C%A7%E3%81%AE%E7%B8%84%E6%96%87%E6%9D%89_(Jomon_Sugi)_26_May,_2013_-_panoramio.jpg",
+   "author": "Hiroaki Kaneko",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  }
+ ],
+ "amami-airport": [
+  {
+   "file": "assets/photos/amami-airport-1.jpg",
+   "small": "assets/photos/amami-airport-1-s.jpg",
+   "title": "World Heritage promotion movement in Amami-Ōshima 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:World_Heritage_promotion_movement_in_Amami-%C5%8Cshima_02.jpg",
+   "author": "Indiana jo",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "assets/photos/amami-airport-2.jpg",
+   "small": "assets/photos/amami-airport-2-s.jpg",
+   "title": "ケナガネズミ 奄美大島奄美市.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E3%82%B1%E3%83%8A%E3%82%AC%E3%83%8D%E3%82%BA%E3%83%9F_%E5%A5%84%E7%BE%8E%E5%A4%A7%E5%B3%B6%E5%A5%84%E7%BE%8E%E5%B8%82.jpg",
+   "author": "Mmsmr",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+   "file": "assets/photos/amami-airport-3.jpg",
+   "small": "assets/photos/amami-airport-3-s.jpg",
+   "title": "Amami.airport.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amami.airport.jpg",
+   "author": "ブルーノ",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+ ],
+ "amami-park": [
+  {
+   "file": "assets/photos/amami-park-1.jpg",
+   "small": "assets/photos/amami-park-1-s.jpg",
+   "title": "Mangrove forest in Amami Oshima.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mangrove_forest_in_Amami_Oshima.jpg",
+   "author": "Indiana jo",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "assets/photos/amami-park-2.jpg",
+   "small": "assets/photos/amami-park-2-s.jpg",
+   "title": "Mushiroze.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Mushiroze.JPG",
+   "author": "アラツク",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "assets/photos/amami-park-3.jpg",
+   "small": "assets/photos/amami-park-3-s.jpg",
+   "title": "Mangrove in amami.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Mangrove_in_amami.JPG",
+   "author": "Vanquish0",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  }
+ ],
+ "naha-airport": [
+  {
+   "file": "assets/photos/naha-airport-1.jpg",
+   "small": "assets/photos/naha-airport-1-s.jpg",
+   "title": "Naha airport aerial shot 2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Naha_airport_aerial_shot_2025.jpg",
+   "author": "国土地理院",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "file": "assets/photos/naha-airport-2.jpg",
+   "small": "assets/photos/naha-airport-2-s.jpg",
+   "title": "20181208 JMSDF Lockheed P-3 Orion landing Naha Air Show 2018-6.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20181208_JMSDF_Lockheed_P-3_Orion_landing_Naha_Air_Show_2018-6.jpg",
+   "author": "Balon Greyjoy",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+   "file": "assets/photos/naha-airport-3.jpg",
+   "small": "assets/photos/naha-airport-3-s.jpg",
+   "title": "Naha airport seen from domestic departure gates 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Naha_airport_seen_from_domestic_departure_gates_2.jpg",
+   "author": "Syced",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  }
+ ],
+ "haneda-airport": [
+  {
+   "file": "assets/photos/haneda-airport-1.jpg",
+   "small": "assets/photos/haneda-airport-1-s.jpg",
+   "title": "Tokyo-International-Airport Satellite.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tokyo-International-Airport_Satellite.jpg",
+   "author": "MaedaAkihiko",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "assets/photos/haneda-airport-2.jpg",
+   "small": "assets/photos/haneda-airport-2-s.jpg",
+   "title": "Haneda airport aerial photograph 202407.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Haneda_airport_aerial_photograph_202407.jpg",
+   "author": "ブルーノ・プラス",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "file": "assets/photos/haneda-airport-3.jpg",
+   "small": "assets/photos/haneda-airport-3-s.jpg",
+   "title": "Haneda airport.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Haneda_airport.jpg",
+   "author": "Syced",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  }
+ ],
+ "nagabuta-kaishoro": [
+  {
+   "file": "assets/photos/nagabuta-kaishoro-1.jpg",
+   "small": "assets/photos/nagabuta-kaishoro-1-s.jpg",
+   "title": "Nagabeta Kaishoro Tidal Road, gaikan-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nagabeta_Kaishoro_Tidal_Road,_gaikan-1.jpg",
+   "author": "Saigen Jiro",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+   "file": "assets/photos/nagabuta-kaishoro-2.jpg",
+   "small": "assets/photos/nagabuta-kaishoro-2-s.jpg",
+   "title": "Nagabeta Kaishoro Tidal Road, gaikan-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nagabeta_Kaishoro_Tidal_Road,_gaikan-2.jpg",
+   "author": "Saigen Jiro",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  }
+ ],
+ "niko-tenbosho": [
+  {
+   "file": "assets/photos/niko-tenbosho-1.jpg",
+   "small": "assets/photos/niko-tenbosho-1-s.jpg",
+   "title": "Ninaijima Islands, Oyanojima Island and Iwajima Island from Temmonkyo Bridge 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ninaijima_Islands,_Oyanojima_Island_and_Iwajima_Island_from_Temmonkyo_Bridge_1.jpg",
+   "author": "そらみみ",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "assets/photos/niko-tenbosho-2.jpg",
+   "small": "assets/photos/niko-tenbosho-2-s.jpg",
+   "title": "Ninaijima Islands, Oyanojima Island and Iwajima Island from Temmonkyo Bridge 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ninaijima_Islands,_Oyanojima_Island_and_Iwajima_Island_from_Temmonkyo_Bridge_2.jpg",
+   "author": "そらみみ",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+ ],
+ "kirishima-factory-garden": [
+  {
+   "file": "assets/photos/kirishima-factory-garden-1.jpg",
+   "small": "assets/photos/kirishima-factory-garden-1-s.jpg",
+   "title": "Kirishima Shuzo 2013.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Kirishima_Shuzo_2013.JPG",
+   "author": "ja:User:Sanjo",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  }
+ ],
+ "saraku": [
+  {
+   "file": "assets/photos/saraku-1.jpg",
+   "small": "assets/photos/saraku-1-s.jpg",
+   "title": "Ibusuki-sand-bath Saraku.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ibusuki-sand-bath_Saraku.jpg",
+   "author": "MaedaAkihiko",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "assets/photos/saraku-2.jpg",
+   "small": "assets/photos/saraku-2-s.jpg",
+   "title": "Ibusuki hot sands - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ibusuki_hot_sands_-_panoramio.jpg",
+   "author": "BirdsEyeLV",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  }
+ ]
+}
