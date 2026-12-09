@@ -1645,6 +1645,478 @@ window.CANDS = [
   "web-yabukin-tabelog"
  ]
 }
+,
+{
+ "id": "nishitachi",
+ "cat": "spot",
+ "city": "宮崎",
+ "name": "ニシタチ（西橘通）",
+ "q": "ニシタチ 宮崎",
+ "lat": 31.9147,
+ "lng": 131.4188,
+ "origins": [
+  "tiktok"
+ ],
+ "verdict": "◎",
+ "verdictLine": "九州有数の歓楽街。ネオンと昭和レトロなスナックが並ぶ、ディープな飲み屋街",
+ "tags": [
+  "歓楽街",
+  "ニシタチ",
+  "ネオン街",
+  "昭和レトロ",
+  "ディープ"
+ ],
+ "fit": [
+  "宮崎の夜はここ。スナックは90分3,500円前後から",
+  "地元の夜の中心で、はしご酒がしやすい"
+ ],
+ "cautions": [
+  "店ごとに料金体系が違うので入店前に確認",
+  "人気店は週末混む"
+ ],
+ "time": "夜 2〜3時間",
+ "costLine": "スナック90分 ¥3,500前後",
+ "costs": [
+  {
+   "label": "スナック90分",
+   "jpy": 3500
+  }
+ ],
+ "voices": [
+  {
+   "text": "九州有数の歓楽街です。昭和レトロな雰囲気が漂うディープな飲み屋街",
+   "src": "tk-nishitachi-walk"
+  }
+ ],
+ "sources": [
+  "tk-nishitachi-walk"
+ ]
+},
+{
+ "id": "snack-ramsey",
+ "cat": "spot",
+ "city": "宮崎",
+ "name": "スナックRamsey（ニシタチ）",
+ "q": "スナック Ramsey ニシタチ 宮崎",
+ "lat": 31.915,
+ "lng": 131.419,
+ "origins": [
+  "tiktok"
+ ],
+ "verdict": "○",
+ "verdictLine": "ニシタチのスナック。90分3,500円・フリータイム3,500円の明朗会計",
+ "tags": [
+  "スナック",
+  "ニシタチ",
+  "飲み放題",
+  "地元の飲み屋"
+ ],
+ "fit": [
+  "料金がはっきりしていて入りやすい（90分¥3,500）",
+  "21:00〜LAST、歌い放題・飲み放題"
+ ],
+ "cautions": [
+  "フリータイム3,500円は花火大会の日の記載。現在の料金は現地で確認",
+  "週末は5人体制とあるが混雑時は待つかも"
+ ],
+ "time": "夜 90分〜",
+ "costLine": "90分 ¥3,500",
+ "costs": [
+  {
+   "label": "90分セット",
+   "jpy": 3500
+  }
+ ],
+ "sources": [
+  "tk-ramsey"
+ ]
+},
+{
+ "id": "tenmonkan-night",
+ "cat": "spot",
+ "city": "天文館",
+ "name": "天文館の夜（屋台村・文化通り）",
+ "q": "天文館 屋台村 鹿児島",
+ "lat": 31.5914,
+ "lng": 130.5575,
+ "origins": [
+  "tiktok"
+ ],
+ "verdict": "◎",
+ "verdictLine": "鹿児島最大の繁華街の夜。屋台村のせんべろからはしご酒",
+ "tags": [
+  "天文館",
+  "せんべろ",
+  "屋台村",
+  "地元の飲み屋街",
+  "はしご酒"
+ ],
+ "fit": [
+  "せんべろ（1,000円前後）で気軽に始められる",
+  "地元の人の日常の飲み歩きエリア"
+ ],
+ "cautions": [
+  "屋台村は人気で週末は混む",
+  "店の入れ替わりがあるので現地で確認"
+ ],
+ "time": "夜 2〜3時間",
+ "costLine": "せんべろ ¥1,000前後〜",
+ "costs": [
+  {
+   "label": "せんべろ1軒",
+   "jpy": 1000
+  }
+ ],
+ "voices": [
+  {
+   "text": "せんべろで飲み足りなくて最近ハマってる（鹿児島在住の投稿者）",
+   "src": "tk-tenmonkan-yatai"
+  }
+ ],
+ "sources": [
+  "tk-tenmonkan-yatai"
+ ]
+},
+{
+ "id": "area13",
+ "cat": "spot",
+ "city": "天文館",
+ "name": "アミューズメントバー エリア13鹿児島店",
+ "q": "エリア13 鹿児島 天文館 バー",
+ "lat": 31.5895,
+ "lng": 130.5545,
+ "origins": [
+  "tiktok"
+ ],
+ "verdict": "○",
+ "verdictLine": "天文館・千日町の深夜バー。20:00〜朝5:00まで",
+ "tags": [
+  "天文館",
+  "深夜営業",
+  "バー",
+  "朝まで飲める"
+ ],
+ "fit": [
+  "朝5:00まで営業。終電後の受け皿になる",
+  "千日町13-24 B1F"
+ ],
+ "cautions": [
+  "「3,000円で時間無制限飲み放題」は期間限定キャンペーンの記載。現在の料金は要確認"
+ ],
+ "time": "夜〜深夜",
+ "costLine": "飲み放題 ¥3,000〜（要確認）",
+ "costs": [
+  {
+   "label": "飲み放題",
+   "jpy": 3000
+  }
+ ],
+ "sources": [
+  "tk-area13"
+ ]
+},
+{
+ "id": "matsuyama-naha",
+ "cat": "spot",
+ "city": "那覇",
+ "name": "松山エリア（那覇の歓楽街）",
+ "q": "松山 那覇 歓楽街",
+ "lat": 26.2217,
+ "lng": 127.6778,
+ "origins": [
+  "tiktok"
+ ],
+ "verdict": "◎",
+ "verdictLine": "国際通りから続く那覇最大の歓楽街。三線とネオンの夜",
+ "tags": [
+  "歓楽街",
+  "松山",
+  "那覇の夜",
+  "ネオン街",
+  "はしご酒"
+ ],
+ "fit": [
+  "那覇の夜の中心。居酒屋・バーが密集",
+  "国際通りから歩いて行ける"
+ ],
+ "cautions": [
+  "客引きに注意。料金は入店前に確認",
+  "店の入れ替わりが激しい"
+ ],
+ "time": "夜 2〜3時間",
+ "costLine": "1軒 ¥2,000〜5,000",
+ "costs": [
+  {
+   "label": "居酒屋・バー1軒",
+   "jpy": 3000
+  }
+ ],
+ "voices": [
+  {
+   "text": "国際通りから続く繁華街の魅力を散策。三線とネオン輝く夜",
+   "src": "tk-matsuyama-walk"
+  }
+ ],
+ "sources": [
+  "tk-matsuyama-walk"
+ ]
+},
+{
+ "id": "sakaemachi",
+ "cat": "spot",
+ "city": "那覇",
+ "name": "栄町市場",
+ "q": "栄町市場 那覇",
+ "lat": 26.2163,
+ "lng": 127.6948,
+ "origins": [
+  "tiktok"
+ ],
+ "verdict": "◎",
+ "verdictLine": "地元の飲んべえが集まる市場。立ち飲みとはしご酒の聖地",
+ "tags": [
+  "栄町市場",
+  "立ち飲み",
+  "せんべろ",
+  "地元の飲み屋街",
+  "はしご酒"
+ ],
+ "fit": [
+  "せんべろ〜2,000円ではしご酒ができる",
+  "観光地化されていない地元の空気"
+ ],
+ "cautions": [
+  "店は小さいところが多く、満席も多い",
+  "現金のみの店が多い"
+ ],
+ "time": "夜 2時間",
+ "costLine": "せんべろ ¥1,000〜",
+ "costs": [
+  {
+   "label": "せんべろ1軒",
+   "jpy": 1000
+  }
+ ],
+ "sources": [
+  "tk-umami"
+ ]
+},
+{
+ "id": "stand-umami",
+ "cat": "food",
+ "city": "那覇",
+ "name": "麻婆ホルモン スタンドUMAMI＋",
+ "q": "スタンドUMAMI 那覇 栄町",
+ "lat": 26.2166,
+ "lng": 127.6955,
+ "origins": [
+  "tiktok"
+ ],
+ "verdict": "◎",
+ "verdictLine": "栄町市場の立ち飲み中華。麻婆ホルモンが名物",
+ "tags": [
+  "栄町市場",
+  "立ち飲み",
+  "せんべろ",
+  "地元の飲み屋街",
+  "はしご酒"
+ ],
+ "fit": [
+  "安里379、18:00〜24:00。栄町のはしご酒に組み込みやすい",
+  "立ち飲み価格帯で安い"
+ ],
+ "cautions": [
+  "立ち飲みなので長居向きではない",
+  "人気で満席のことも"
+ ],
+ "time": "食事 45分",
+ "costLine": "立ち飲み ¥1,500前後",
+ "costs": [
+  {
+   "label": "立ち飲み1軒",
+   "jpy": 1500
+  }
+ ],
+ "voices": [
+  {
+   "text": "那覇栄町の隠れ家！立ち飲み中華。栄町で人気の立ち飲み中華、はしご酒おすすめ",
+   "src": "tk-umami"
+  }
+ ],
+ "sources": [
+  "tk-umami"
+ ]
+},
+{
+ "id": "choji-matsuyama",
+ "cat": "food",
+ "city": "那覇",
+ "name": "めしト肴や ちょうじ 松山店",
+ "q": "ちょうじ 松山店 那覇",
+ "lat": 26.221,
+ "lng": 127.6785,
+ "origins": [
+  "tiktok"
+ ],
+ "verdict": "○",
+ "verdictLine": "松山の居酒屋。ぶり出汁しゃぶが名物で、平日でも賑わう店",
+ "tags": [
+  "松山",
+  "歓楽街",
+  "居酒屋",
+  "地元の飲み屋",
+  "はしご酒"
+ ],
+ "fit": [
+  "ぶりだししゃぶ1人前¥2,280、釜炊きごはん0円（お供注文時）",
+  "17:00〜翌0:00"
+ ],
+ "cautions": [
+  "人気店で平日でも混む。予約が無難",
+  "釜炊きごはん0円は条件付き"
+ ],
+ "time": "食事 1.5時間",
+ "costLine": "1人 ¥3,000〜5,000",
+ "costs": [
+  {
+   "label": "食事と酒",
+   "jpy": 4000
+  }
+ ],
+ "voices": [
+  {
+   "text": "平日でも賑わってる人気のお店。名物のぶりしゃぶは、これ目当てと言ってもいいほど",
+   "src": "tk-choji"
+  }
+ ],
+ "sources": [
+  "tk-choji"
+ ]
+},
+{
+ "id": "ocean-good-table",
+ "cat": "food",
+ "city": "那覇",
+ "name": "Ocean Good Table（久茂地）",
+ "q": "Ocean Good Table 那覇",
+ "lat": 26.2205,
+ "lng": 127.6745,
+ "origins": [
+  "tiktok"
+ ],
+ "verdict": "○",
+ "verdictLine": "久茂地の裏通りの牡蠣ビストロ。生牡蠣1個299円、金・土は翌2時まで",
+ "tags": [
+  "久茂地",
+  "深夜営業",
+  "ビストロ",
+  "隠れ家",
+  "地元の飲み屋"
+ ],
+ "fit": [
+  "国産生牡蠣1個¥299と安い",
+  "金・土は17:00〜翌2:00の深夜営業"
+ ],
+ "cautions": [
+  "生牡蠣199円は19時までの条件付き記載あり",
+  "裏通りで場所が分かりにくい"
+ ],
+ "time": "食事 1.5時間",
+ "costLine": "1人 ¥3,000前後",
+ "costs": [
+  {
+   "label": "食事と酒",
+   "jpy": 3000
+  }
+ ],
+ "sources": [
+  "tk-ocean"
+ ]
+},
+{
+ "id": "bar-blossom",
+ "cat": "spot",
+ "city": "那覇",
+ "name": "Bar BLOSSOM（桜坂）",
+ "q": "Bar BLOSSOM 那覇 桜坂",
+ "lat": 26.2148,
+ "lng": 127.6868,
+ "origins": [
+  "tiktok"
+ ],
+ "verdict": "○",
+ "verdictLine": "桜坂のバー。寿司が食べられて日本酒が豊富、19:00〜3:00",
+ "tags": [
+  "桜坂",
+  "バー",
+  "深夜営業",
+  "日本酒",
+  "地元の飲み屋"
+ ],
+ "fit": [
+  "牧志3-8-33。深夜3:00まで",
+  "バーで寿司が食べられる変わり種"
+ ],
+ "cautions": [
+  "料金の記載なし。入店前に確認"
+ ],
+ "time": "夜 1〜2時間",
+ "costLine": "1人 ¥3,000前後",
+ "costs": [
+  {
+   "label": "バー1軒",
+   "jpy": 3000
+  }
+ ],
+ "sources": [
+  "tk-blossom"
+ ]
+},
+{
+ "id": "shimodori",
+ "cat": "spot",
+ "city": "熊本",
+ "name": "下通・上通エリア（熊本の繁華街）",
+ "q": "下通 熊本 繁華街",
+ "lat": 32.801,
+ "lng": 130.7065,
+ "origins": [
+  "tiktok"
+ ],
+ "verdict": "○",
+ "verdictLine": "熊本最大の繁華街。路地裏に地元の知る人ぞ知る店が潜む",
+ "tags": [
+  "下通",
+  "繁華街",
+  "歓楽街",
+  "熊本の夜",
+  "街歩き"
+ ],
+ "fit": [
+  "熊本の夜の中心。路地裏歩きが楽しい",
+  "サクラマチから続く賑わい"
+ ],
+ "cautions": [
+  "熊本は提案ルートでは素通り気味。寄るなら日程調整が要る"
+ ],
+ "time": "夜 2時間",
+ "costLine": "1軒 ¥2,000〜5,000",
+ "costs": [
+  {
+   "label": "居酒屋・バー1軒",
+   "jpy": 3000
+  }
+ ],
+ "voices": [
+  {
+   "text": "熊本最大の歓楽街。サクラマチから賑わう街並み",
+   "src": "tk-shimodori"
+  }
+ ],
+ "sources": [
+  "tk-shimodori"
+ ]
+}
 ];
 window.CSRC = {
  "tk-ogura-1": {
@@ -2124,5 +2596,95 @@ window.CSRC = {
   "title": "やぶ金 桜島フェリー店（食べログ）",
   "author": "食べログ",
   "excerpt": "予算〜¥999。やぶ金そば¥550など。現金のみ・予約不可"
+ },
+ "tk-nishitachi-walk": {
+  "id": "tk-nishitachi-walk",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@hankagailover/video/7678346465801997589",
+  "title": "宮崎・ニシタチ夜歩き",
+  "author": "@hankagailover",
+  "excerpt": "ニシタチの夜を歩き撮り。九州有数の歓楽街で、ネオンとレトロなスナックが並ぶ",
+  "likes": "いいね74"
+ },
+ "tk-ramsey": {
+  "id": "tk-ramsey",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@nishitachi__ramsey/video/7704637025462275349",
+  "title": "スナックRamsey（ニシタチ）",
+  "author": "@nishitachi__ramsey",
+  "excerpt": "ニシタチのスナック公式。21:00〜LAST、歌・飲み放題。90分3,500円／フリータイム3,500円の記載あり",
+  "likes": "いいね27"
+ },
+ "tk-tenmonkan-yatai": {
+  "id": "tk-tenmonkan-yatai",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@__luniq.nail__/video/7673777773898517781",
+  "title": "天文館・屋台村でせんべろ",
+  "author": "@__luniq.nail__",
+  "excerpt": "鹿児島在住の投稿者が「飲み足りなくて最近ハマってる」と語る、天文館の屋台村せんべろ",
+  "likes": "いいね483"
+ },
+ "tk-area13": {
+  "id": "tk-area13",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@popo.life_kyushu/video/7397790347356654855",
+  "title": "アミューズメントバーエリア13鹿児島店",
+  "author": "@popo.life_kyushu",
+  "excerpt": "天文館・千日町のバー。20:00〜5:00。「3,000円で時間無制限飲み放題」は期間限定条件付きだったため要確認",
+  "likes": "いいね3,225"
+ },
+ "tk-matsuyama-walk": {
+  "id": "tk-matsuyama-walk",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@link38okinawa/video/7685263801805049095",
+  "title": "那覇・松山の夜を散策",
+  "author": "@link38okinawa",
+  "excerpt": "国際通りから続く松山の夜。三線とネオンが輝く繁華街の雰囲気",
+  "likes": "いいね35"
+ },
+ "tk-umami": {
+  "id": "tk-umami",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@ryuryu_0608/video/7699044283168689429",
+  "title": "麻婆ホルモン スタンドUMAMI＋（栄町）",
+  "author": "@ryuryu_0608",
+  "excerpt": "栄町市場の立ち飲み中華。安里379、18:00〜24:00。「栄町で人気の立ち飲み中華」「はしご酒おすすめ」",
+  "likes": "いいね167"
+ },
+ "tk-blossom": {
+  "id": "tk-blossom",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@ryuryu_0608/video/7664155335044730132",
+  "title": "Bar BLOSSOM（桜坂）",
+  "author": "@ryuryu_0608",
+  "excerpt": "桜坂のバー。牧志3-8-33、19:00〜3:00。寿司が食べられるバーで日本酒が豊富",
+  "likes": "いいね66"
+ },
+ "tk-choji": {
+  "id": "tk-choji",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@okinawa_yummy/video/7597036572969684244",
+  "title": "めしト肴や ちょうじ 松山店",
+  "author": "@okinawa_yummy",
+  "excerpt": "松山の居酒屋。ぶり出汁しゃぶが名物、釜炊きごはん0円（条件付き）。「平日でも賑わってる人気のお店」",
+  "likes": "いいね744"
+ },
+ "tk-ocean": {
+  "id": "tk-ocean",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@okinawa_yummy/video/7594348261574528276",
+  "title": "Ocean Good Table（久茂地）",
+  "author": "@okinawa_yummy",
+  "excerpt": "久茂地の裏通りの牡蠣ビストロ。金・土は翌2:00まで。国産生牡蠣1個299円",
+  "likes": "いいね2,170"
+ },
+ "tk-shimodori": {
+  "id": "tk-shimodori",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@pasteljapanvlog/video/7406481212274937109",
+  "title": "熊本最大の繁華街『下通』散策",
+  "author": "@pasteljapanvlog",
+  "excerpt": "サクラマチから下通へ続く賑わう街並み。熊本最大の繁華街・歓楽街の規模感が分かる",
+  "likes": "いいね463"
  }
 };
