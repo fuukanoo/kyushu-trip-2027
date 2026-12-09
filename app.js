@@ -1535,6 +1535,8 @@ function candPlace(c) {
 function candOf(it, hotel) {
   if (!it) return null;
   if (it.cand && CAND_BY[it.cand]) return CAND_BY[it.cand];
+  const byName = CANDS.find((x) => x.name === it.name && (hotel ? x.cat === 'hotel' : x.cat !== 'hotel'));
+  if (byName) return byName;
   const lib = libPlace(it.name); if (!lib) return null;
   const order = hotel ? ['hotel'] : ['spot', 'food'];
   for (const cat of order) { const c = CANDS.find((x) => x.placeKey === lib.k && x.cat === cat); if (c) return c; }
