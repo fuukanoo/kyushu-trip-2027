@@ -1533,6 +1533,43 @@ window.CANDS = [
  ],
  "photo": "shimasoba"
 }
+,
+{
+ "id": "tamatorizaki",
+ "cat": "spot",
+ "city": "石垣島",
+ "name": "玉取崎展望台",
+ "q": "玉取崎展望台 石垣島",
+ "lat": 24.4292,
+ "lng": 124.2128,
+ "origins": [
+  "tiktok",
+  "fukano",
+  "classic"
+ ],
+ "verdict": "○",
+ "verdictLine": "石垣島随一のパノラマ。平久保半島とサンゴ礁の海を一望できる",
+ "fit": [
+  "入場も駐車場も無料",
+  "動画ではレンタカー店員のおすすめで急遽立ち寄っていた"
+ ],
+ "cautions": [
+  "石垣島は今回のルート外。石垣を組み込む場合の候補",
+  "石垣空港から車で約20分、市街地からは約30分。駐車場から遊歩道10分"
+ ],
+ "time": "滞在 約30分",
+ "costLine": "無料",
+ "costs": [
+  {
+   "label": "入場",
+   "jpy": 0
+  }
+ ],
+ "sources": [
+  "web-tamatorizaki-okinawastory"
+ ],
+ "photo": "tamatorizaki"
+}
 ];
 window.CSRC = {
  "tk-ogura-1": {
@@ -1972,5 +2009,13 @@ window.CSRC = {
  "title": "島そば一番地 那覇店（食べログ）",
  "author": "食べログ",
  "excerpt": "牧志駅から徒歩約11分。那覇市樋川2-3-1 のうれんプラザ2F"
-}
+},
+ "web-tamatorizaki-okinawastory": {
+  "id": "web-tamatorizaki-okinawastory",
+  "type": "web",
+  "url": "https://www.okinawastory.jp/spot/20400902",
+  "title": "玉取崎展望台（おきなわ物語）",
+  "author": "沖縄観光情報",
+  "excerpt": "石垣市伊原間。平久保半島の付け根から最北端の平久保崎まで一望。駐車場無料、24時間開放"
+ }
 };

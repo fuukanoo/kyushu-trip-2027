@@ -849,5 +849,15 @@
    "author": "(WT-shared) Shoestring at wts.wikivoyage",
    "license": "CC BY-SA 4.0"
   }
+ ],
+ "c-tamatorizaki": [
+  {
+   "file": "assets/photos/tamatorizaki-photo.jpg",
+   "small": "assets/photos/tamatorizaki-photo-s.jpg",
+   "title": "Cape Tamatori, Ishigaki.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cape_Tamatori,_Ishigaki.jpg",
+   "author": "Kzaral",
+   "license": "CC BY 2.0"
+  }
  ]
 }
