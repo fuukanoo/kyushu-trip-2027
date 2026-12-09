@@ -5,7 +5,7 @@ window.PLACES = [
   { k: "nagabuta-kaishoro", names: ["長部田海床路", "海床路"], q: "Nagabuta Seabed Road", lat: 32.69333, lng: 130.60694, area: "kumamoto" },
   { k: "kuratake-shrine", names: ["倉岳神社", "倉岳"], q: "Kuratake Shrine", lat: 32.41611, lng: 130.34694, area: "kumamoto" },
   { k: "niko-tenbosho", names: ["にこ展望所", "天草にこ展望所"], q: "Niko Viewpoint Amakusa", lat: 32.49389, lng: 130.40389, area: "kumamoto" },
-  { k: "kumamoto-city", names: ["熊本市内", "熊本2980円", "天文館・熊本中心街"], q: "Kumamoto City Center", lat: 32.80318, lng: 130.70789, area: "kumamoto" },
+  { k: "kumamoto-city", names: ["熊本市内", "熊本2980円"], q: "Kumamoto City Center", lat: 32.80318, lng: 130.70789, area: "kumamoto" },
   { k: "takachiho-gorge", names: ["高千穂峡", "高千穂"], q: "Takachiho Gorge", lat: 32.71028, lng: 131.30056, area: "takachiho" },
   { k: "miyazaki-airport", names: ["宮崎空港", "宮崎ブーゲンビリア空港"], q: "Miyazaki Airport", lat: 31.87722, lng: 131.44861, area: "" },
   { k: "aoshima-shrine", names: ["青島神社"], q: "Aoshima Shrine", lat: 31.80528, lng: 131.47278, area: "miyazaki" },
