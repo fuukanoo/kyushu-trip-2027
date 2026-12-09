@@ -3276,7 +3276,72 @@ window.CANDS = [
  "sources": [
   "of-ichoki"
  ]
-}
+},
+  {
+    "id": "kagoshima-airport",
+    "cat": "move",
+    "city": "鹿児島",
+    "name": "鹿児島空港",
+    "placeKey": "kagoshima-airport",
+    "q": "鹿児島空港",
+    "lat": 31.8,
+    "lng": 130.722,
+    "origins": ["list"],
+    "verdict": "○",
+    "verdictLine": "Googleマップのリストに追加された場所（詳細は確認中）"
+  },
+  {
+    "id": "yoron-minzokumura",
+    "cat": "spot",
+    "city": "与論",
+    "name": "与論民俗村",
+    "placeKey": "yoron-minzokumura",
+    "q": "与論民俗村",
+    "lat": 27.025,
+    "lng": 128.452,
+    "origins": ["list"],
+    "verdict": "○",
+    "verdictLine": "Googleマップのリストに追加された場所（詳細は確認中）"
+  },
+  {
+    "id": "yoron-joato",
+    "cat": "spot",
+    "city": "与論",
+    "name": "与論城跡",
+    "placeKey": "yoron-joato",
+    "q": "与論城跡",
+    "lat": 27.027,
+    "lng": 128.429,
+    "origins": ["list"],
+    "verdict": "○",
+    "verdictLine": "Googleマップのリストに追加された場所（詳細は確認中）"
+  },
+  {
+    "id": "aoi-sangoshou",
+    "cat": "food",
+    "city": "与論",
+    "name": "蒼い珊瑚礁",
+    "placeKey": "aoi-sangoshou",
+    "q": "蒼い珊瑚礁",
+    "lat": 27.043,
+    "lng": 128.398,
+    "origins": ["list"],
+    "verdict": "○",
+    "verdictLine": "Googleマップのリストに追加された場所（詳細は確認中）"
+  },
+  {
+    "id": "yoron-airport",
+    "cat": "move",
+    "city": "与論",
+    "name": "与論空港",
+    "placeKey": "yoron-airport",
+    "q": "与論空港",
+    "lat": 27.044,
+    "lng": 128.402,
+    "origins": ["list"],
+    "verdict": "○",
+    "verdictLine": "Googleマップのリストに追加された場所（詳細は確認中）"
+  }
 ];
 window.CSRC = {
  "tk-ogura-1": {
