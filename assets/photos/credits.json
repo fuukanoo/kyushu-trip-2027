@@ -937,5 +937,225 @@
    "author": "ja:User:Sanjo",
    "license": "CC BY-SA 3.0"
   }
+ ],
+ "c-areaone": [
+  {
+   "file": "assets/photos/miyazaki-station-1.jpg",
+   "small": "assets/photos/miyazaki-station-1-s.jpg",
+   "title": "Miyazaki Station 20170219.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Miyazaki_Station_20170219.jpg",
+   "author": "Suicasmo",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "c-green-hotel-miyazaki": [
+  {
+   "file": "assets/photos/hotel-room-1.jpg",
+   "small": "assets/photos/hotel-room-1-s.jpg",
+   "title": "Peking and the overland route (1917) (14784609655).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Peking_and_the_overland_route_(1917)_(14784609655).jpg",
+   "author": "Internet Archive Book Images",
+   "license": "No restrictions"
+  }
+ ],
+ "c-mango-hotel": [
+  {
+   "file": "assets/photos/hotel-room-1.jpg",
+   "small": "assets/photos/hotel-room-1-s.jpg",
+   "title": "Peking and the overland route (1917) (14784609655).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Peking_and_the_overland_route_(1917)_(14784609655).jpg",
+   "author": "Internet Archive Book Images",
+   "license": "No restrictions"
+  }
+ ],
+ "c-koko-hotel": [
+  {
+   "file": "assets/photos/tenmonkan-1.jpg",
+   "small": "assets/photos/tenmonkan-1-s.jpg",
+   "title": "Tenmonkan 天文館文化通り Coco! - Mar 24, 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tenmonkan_%E5%A4%A9%E6%96%87%E9%A4%A8%E6%96%87%E5%8C%96%E9%80%9A%E3%82%8A_Coco!_-_Mar_24,_2012.jpg",
+   "author": "Karl Baron",
+   "license": "CC BY 2.0"
+  }
+ ],
+ "c-art-hotel-kagoshima": [
+  {
+   "file": "assets/photos/hotel-room-1.jpg",
+   "small": "assets/photos/hotel-room-1-s.jpg",
+   "title": "Peking and the overland route (1917) (14784609655).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Peking_and_the_overland_route_(1917)_(14784609655).jpg",
+   "author": "Internet Archive Book Images",
+   "license": "No restrictions"
+  }
+ ],
+ "c-plaza-tenmonkan": [
+  {
+   "file": "assets/photos/tenmonkan-1.jpg",
+   "small": "assets/photos/tenmonkan-1-s.jpg",
+   "title": "Tenmonkan 天文館文化通り Coco! - Mar 24, 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tenmonkan_%E5%A4%A9%E6%96%87%E9%A4%A8%E6%96%87%E5%8C%96%E9%80%9A%E3%82%8A_Coco!_-_Mar_24,_2012.jpg",
+   "author": "Karl Baron",
+   "license": "CC BY 2.0"
+  }
+ ],
+ "c-kokoro-ibusuki": [
+  {
+   "file": "assets/photos/ibusuki-town-1.jpg",
+   "small": "assets/photos/ibusuki-town-1-s.jpg",
+   "title": "Ibusuki hot sands- coast - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ibusuki_hot_sands-_coast_-_panoramio.jpg",
+   "author": "BirdsEyeLV",
+   "license": "CC BY-SA 3.0"
+  }
+ ],
+ "c-ibusuki-seaside": [
+  {
+   "file": "assets/photos/ibusuki-town-1.jpg",
+   "small": "assets/photos/ibusuki-town-1-s.jpg",
+   "title": "Ibusuki hot sands- coast - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ibusuki_hot_sands-_coast_-_panoramio.jpg",
+   "author": "BirdsEyeLV",
+   "license": "CC BY-SA 3.0"
+  }
+ ],
+ "c-kirishima-hotel": [
+  {
+   "file": "assets/photos/kirishima-onsen-1.jpg",
+   "small": "assets/photos/kirishima-onsen-1-s.jpg",
+   "title": "Maruo Onsen Kirishima18s5s4592.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maruo_Onsen_Kirishima18s5s4592.jpg",
+   "author": "663highland",
+   "license": "CC BY 2.5"
+  }
+ ],
+ "c-longbeach-amami": [
+  {
+   "file": "assets/photos/amami-beach-1.jpg",
+   "small": "assets/photos/amami-beach-1-s.jpg",
+   "title": "Amami-Tomori beach 20040712.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Amami-Tomori_beach_20040712.JPG",
+   "author": "投稿者自身による撮影",
+   "license": "Public domain"
+  }
+ ],
+ "c-en-hostel": [
+  {
+   "file": "assets/photos/dormitory-1.jpg",
+   "small": "assets/photos/dormitory-1-s.jpg",
+   "title": "Hostel 6-bed dorm room, Kuching, Malaysia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hostel_6-bed_dorm_room,_Kuching,_Malaysia.jpg",
+   "author": "Sgroey",
+   "license": "CC BY 4.0"
+  }
+ ],
+ "c-namine": [
+  {
+   "file": "assets/photos/amami-beach-1.jpg",
+   "small": "assets/photos/amami-beach-1-s.jpg",
+   "title": "Amami-Tomori beach 20040712.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Amami-Tomori_beach_20040712.JPG",
+   "author": "投稿者自身による撮影",
+   "license": "Public domain"
+  }
+ ],
+ "c-shima-hotel": [
+  {
+   "file": "assets/photos/yuri-beach-1.jpg",
+   "small": "assets/photos/yuri-beach-1-s.jpg",
+   "title": "Pumice from the 13 August 2021 explosive eruption of Fukutoku-Okanoba Volcano (Bonin Islands, western Pacific Ocean) 4.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pumice_from_the_13_August_2021_explosive_eruption_of_Fukutoku-Okanoba_Volcano_(Bonin_Islands,_western_Pacific_Ocean)_4.jpg",
+   "author": "James St. John",
+   "license": "CC BY 2.0"
+  }
+ ],
+ "c-pricia-yoron": [
+  {
+   "file": "assets/photos/resort-pool-1.jpg",
+   "small": "assets/photos/resort-pool-1-s.jpg",
+   "title": "Relaxing summer day at a resort with a pool and beach view.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Relaxing_summer_day_at_a_resort_with_a_pool_and_beach_view.jpg",
+   "author": "Shixart1985",
+   "license": "CC BY 2.0"
+  }
+ ],
+ "c-amada-yoron": [
+  {
+   "file": "assets/photos/resort-pool-1.jpg",
+   "small": "assets/photos/resort-pool-1-s.jpg",
+   "title": "Relaxing summer day at a resort with a pool and beach view.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Relaxing_summer_day_at_a_resort_with_a_pool_and_beach_view.jpg",
+   "author": "Shixart1985",
+   "license": "CC BY 2.0"
+  }
+ ],
+ "c-mangrove-canoe": [
+  {
+   "file": "assets/photos/mangrove-canoe-1.jpg",
+   "small": "assets/photos/mangrove-canoe-1-s.jpg",
+   "title": "October 2014 Kayak (20) (15357328619).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:October_2014_Kayak_(20)_(15357328619).jpg",
+   "author": "Isles Yacht Club",
+   "license": "CC BY 2.0"
+  }
+ ],
+ "c-umigame-snorkel": [
+  {
+   "file": "assets/photos/sea-turtle-1.jpg",
+   "small": "assets/photos/sea-turtle-1-s.jpg",
+   "title": "A Sea Turtle in Hawaii.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Sea_Turtle_in_Hawaii.jpg",
+   "author": "Chloekwak",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "c-skindive-yoron": [
+  {
+   "file": "assets/photos/sea-turtle-1.jpg",
+   "small": "assets/photos/sea-turtle-1-s.jpg",
+   "title": "A Sea Turtle in Hawaii.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Sea_Turtle_in_Hawaii.jpg",
+   "author": "Chloekwak",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "c-surf-miyazaki": [
+  {
+   "file": "assets/photos/surfing-miyazaki-1.jpg",
+   "small": "assets/photos/surfing-miyazaki-1-s.jpg",
+   "title": "La horde - Surfers riding a wave in Paea, Tahiti.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:La_horde_-_Surfers_riding_a_wave_in_Paea,_Tahiti.jpg",
+   "author": "Brigittebourger Brigitte Bourger",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "c-aso-buggy": [
+  {
+   "file": "assets/photos/atv-buggy-1.jpg",
+   "small": "assets/photos/atv-buggy-1-s.jpg",
+   "title": "Wayehutta off highway vehicle (OHV) system, Nantahala National Forest LOC 2011592133.tif",
+   "page": "https://commons.wikimedia.org/wiki/File:Wayehutta_off_highway_vehicle_(OHV)_system,_Nantahala_National_Forest_LOC_2011592133.tif",
+   "author": "United States. Forest Service. Southern Region",
+   "license": "Public domain"
+  }
+ ],
+ "c-forest-adv": [
+  {
+   "file": "assets/photos/zipline-1.jpg",
+   "small": "assets/photos/zipline-1-s.jpg",
+   "title": "New Hampshire-Zipline Sign (15119987228).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:New_Hampshire-Zipline_Sign_(15119987228).jpg",
+   "author": "Dennis G. Jarvis",
+   "license": "CC BY-SA 2.0"
+  }
+ ],
+ "c-sakurajima-guide": [
+  {
+   "file": "assets/photos/sakurajima-ferry-1.jpg",
+   "small": "assets/photos/sakurajima-ferry-1-s.jpg",
+   "title": "20100721 Sakurajima Ferry 4243.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20100721_Sakurajima_Ferry_4243.jpg",
+   "author": "Jakub Hałun",
+   "license": "CC BY-SA 3.0"
+  }
  ]
 }

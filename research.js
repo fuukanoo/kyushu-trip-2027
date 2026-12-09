@@ -209,7 +209,7 @@ window.CANDS = [
     "verdict": "○",
     "verdictLine": "柱状節理の断崖と真名井の滝が美しい神話の渓谷",
     "fit": ["貸しボートからの絶景鑑賞", "神話と神秘的な雰囲気に浸りたい", "遊歩道散策"],
-    "cautions": ["ボートは事前予約が必要", "周辺駐車場の混雑に注意"],
+    "cautions": ["ボートは事前予約が必要", "周辺駐車場の混雑に注意", "ボートは1隻4,000〜5,000円（30分・3人まで）。当日受付で混雑時は待ち時間あり"],
     "time": "所要 約2時間"
   },
   {
@@ -739,11 +739,7 @@ window.CANDS = [
       "ツアー予約が前提"
     ],
     "time": "所要 約2時間",
-    "sources": [
-      "tk-yuri-1",
-      "tk-yuri-2",
-      "tk-yoron"
-    ],
+    "sources": ["tk-yuri-1", "tk-yuri-2", "tk-yoron", "tk-yuri-snorkel", "tk-yuri-3"],
     "photo": "yurigahama"
   },
   {
@@ -796,9 +792,7 @@ window.CANDS = [
       "桜島フェリーか陸路の移動が要る"
     ],
     "time": "所要 約40分",
-    "sources": [
-      "tk-nakachaya"
-    ],
+    "sources": ["tk-nakachaya", "tk-sakurajima-fun"],
     "photo": "sakurajima-view"
   },
   {
@@ -920,6 +914,587 @@ window.CANDS = [
       "tk-balinokaze"
     ],
     "photo": "nichinan-coast"
+  },
+  {
+    "id": "areaone",
+    "cat": "hotel",
+    "city": "宮崎",
+    "name": "ホテルエリアワン宮崎",
+    "q": "ホテルエリアワン宮崎",
+    "lat": 31.916,
+    "lng": 131.434,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "○",
+    "verdictLine": "宮崎駅前でフリードリンク付き。駅近コスパ枠",
+    "fit": [
+      "駅近で移動が楽",
+      "宿費を抑えたい"
+    ],
+    "cautions": [
+      "料金は日程で変動"
+    ],
+    "time": "滞在",
+    "sources": [
+      "tk-areaone"
+    ],
+    "photo": "miyazaki-station"
+  },
+  {
+    "id": "green-hotel-miyazaki",
+    "cat": "hotel",
+    "city": "宮崎",
+    "name": "宮崎グリーンホテル",
+    "q": "宮崎グリーンホテル",
+    "lat": 31.912,
+    "lng": 131.423,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "○",
+    "verdictLine": "駐車代込み6,000円で泊まれたと紹介。車旅と相性が良い",
+    "fit": [
+      "レンタカー旅の拠点",
+      "駐車場込みで安い"
+    ],
+    "cautions": [
+      "料金は動画時点の情報"
+    ],
+    "time": "滞在",
+    "costs": [
+      {
+        "label": "1泊（駐車代込み）",
+        "jpy": 6000
+      }
+    ],
+    "sources": [
+      "tk-green-hotel"
+    ],
+    "photo": "hotel-room"
+  },
+  {
+    "id": "mango-hotel",
+    "cat": "hotel",
+    "city": "宮崎",
+    "name": "マンゴーホテル宮崎",
+    "q": "マンゴーホテル宮崎",
+    "lat": 31.908,
+    "lng": 131.419,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "△",
+    "verdictLine": "無人ホテルで子供向け設備が売り。男2人旅には合いにくい",
+    "fit": [
+      "とにかく安く泊まりたい"
+    ],
+    "cautions": [
+      "ファミリー向けの設備が中心"
+    ],
+    "time": "滞在",
+    "sources": [
+      "tk-mango-hotel"
+    ],
+    "photo": "hotel-room"
+  },
+  {
+    "id": "koko-hotel",
+    "cat": "hotel",
+    "city": "鹿児島",
+    "name": "KOKO HOTEL 鹿児島天文館",
+    "q": "KOKO HOTEL 鹿児島天文館",
+    "lat": 31.59,
+    "lng": 130.554,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "○",
+    "verdictLine": "天文館の新しめホテル。立地は文句なし",
+    "fit": [
+      "天文館の夜を楽しみたい",
+      "新しいホテルがいい"
+    ],
+    "cautions": [
+      "紹介動画はPR"
+    ],
+    "time": "滞在",
+    "sources": [
+      "tk-koko"
+    ],
+    "photo": "tenmonkan"
+  },
+  {
+    "id": "art-hotel-kagoshima",
+    "cat": "hotel",
+    "city": "鹿児島",
+    "name": "アートホテル鹿児島",
+    "q": "アートホテル鹿児島",
+    "lat": 31.575,
+    "lng": 130.548,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "◎",
+    "verdictLine": "「バグレートかも」と話題のコスパ穴場。保存数も多い",
+    "fit": [
+      "安くて広い部屋",
+      "桜島ビュー"
+    ],
+    "cautions": [
+      "天文館からは少し歩く"
+    ],
+    "time": "滞在",
+    "sources": [
+      "tk-art-hotel"
+    ],
+    "photo": "hotel-room"
+  },
+  {
+    "id": "plaza-tenmonkan",
+    "cat": "hotel",
+    "city": "鹿児島",
+    "name": "鹿児島プラザホテル天文館",
+    "q": "鹿児島プラザホテル天文館",
+    "lat": 31.591,
+    "lng": 130.556,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "◎",
+    "verdictLine": "立地最強で安いと評判。アイス・乳酸菌飲料が無料",
+    "fit": [
+      "天文館ど真ん中",
+      "夜の飲食に全振りしたい"
+    ],
+    "cautions": [
+      "人気で埋まりやすい"
+    ],
+    "time": "滞在",
+    "sources": [
+      "tk-plaza-tenmonkan"
+    ],
+    "photo": "tenmonkan"
+  },
+  {
+    "id": "kokoro-ibusuki",
+    "cat": "hotel",
+    "city": "指宿",
+    "name": "指宿こころの宿",
+    "q": "指宿こころの宿",
+    "lat": 31.237,
+    "lng": 130.646,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "◎",
+    "verdictLine": "素泊まり1万円以下と紹介された指宿のコスパ宿",
+    "fit": [
+      "指宿に泊まりたい",
+      "砂むしとセット"
+    ],
+    "cautions": [
+      "素泊まりプランの話。食事は別"
+    ],
+    "time": "滞在",
+    "sources": [
+      "tk-kokoro-ibusuki"
+    ],
+    "photo": "ibusuki-town"
+  },
+  {
+    "id": "ibusuki-seaside",
+    "cat": "hotel",
+    "city": "指宿",
+    "name": "指宿シーサイドホテル",
+    "q": "指宿シーサイドホテル",
+    "lat": 31.245,
+    "lng": 130.655,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "○",
+    "verdictLine": "海沿いのホテル。砂むし温泉も近い",
+    "fit": [
+      "海の見える宿",
+      "指宿らしい滞在"
+    ],
+    "cautions": [
+      "紹介は公式アカウントの動画"
+    ],
+    "time": "滞在",
+    "sources": [
+      "tk-ibusuki-seaside"
+    ],
+    "photo": "ibusuki-town"
+  },
+  {
+    "id": "kirishima-hotel",
+    "cat": "hotel",
+    "city": "霧島",
+    "name": "霧島ホテル",
+    "q": "霧島ホテル 硫黄谷",
+    "lat": 31.982,
+    "lng": 130.763,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "○",
+    "verdictLine": "硫黄谷庭園大浴場が名物。霧島温泉らしい大きな宿",
+    "fit": [
+      "温泉らしい温泉に入りたい",
+      "朝食バイキング"
+    ],
+    "cautions": [
+      "紹介動画はPR表記あり",
+      "大きな老舗ホテルで価格は中程度"
+    ],
+    "time": "滞在",
+    "sources": [
+      "tk-kirishima-hotel"
+    ],
+    "photo": "kirishima-onsen"
+  },
+  {
+    "id": "longbeach-amami",
+    "cat": "hotel",
+    "city": "奄美",
+    "name": "ゲストハウス奄美ロングビーチⅡ",
+    "q": "奄美ロングビーチ ゲストハウス",
+    "lat": 28.327,
+    "lng": 129.383,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "○",
+    "verdictLine": "大浜海浜公園の近く。夕陽と星空のゲストハウス",
+    "fit": [
+      "安く泊まりたい",
+      "海の近くの宿"
+    ],
+    "cautions": [
+      "ゲストハウス形式（相部屋の可能性）"
+    ],
+    "time": "滞在",
+    "sources": [
+      "tk-longbeach"
+    ],
+    "photo": "amami-beach"
+  },
+  {
+    "id": "en-hostel",
+    "cat": "hotel",
+    "city": "奄美",
+    "name": "en- Hostel & Café bar（奄美）",
+    "q": "en- Hostel 奄美",
+    "lat": 28.283,
+    "lng": 129.361,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "○",
+    "verdictLine": "名瀬のドミトリー。奄美で一番安く泊まれるクラス",
+    "fit": [
+      "宿費を最小化したい",
+      "旅人と交流したい"
+    ],
+    "cautions": [
+      "ドミトリー（相部屋）"
+    ],
+    "time": "滞在",
+    "sources": [
+      "tk-en-hostel"
+    ],
+    "photo": "dormitory"
+  },
+  {
+    "id": "namine",
+    "cat": "hotel",
+    "city": "奄美",
+    "name": "波音（はね）",
+    "q": "波音 龍郷町 宿 奄美",
+    "lat": 28.318,
+    "lng": 129.352,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "◎",
+    "verdictLine": "ご飯が美味しすぎると評判の宿。手作りの朝食が名物",
+    "fit": [
+      "食事で宿を選びたい",
+      "静かな集落の滞在"
+    ],
+    "cautions": [
+      "龍郷町芦徳。名瀬からは車で約20分"
+    ],
+    "time": "滞在",
+    "sources": [
+      "tk-namine"
+    ],
+    "photo": "amami-beach"
+  },
+  {
+    "id": "shima-hotel",
+    "cat": "hotel",
+    "city": "与論",
+    "name": "Shima Hotel（与論）",
+    "q": "Shima Hotel 与論島",
+    "lat": 27.045,
+    "lng": 128.415,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "○",
+    "verdictLine": "与論の春を感じる宿として紹介されたホテル",
+    "fit": [
+      "与論でちゃんとしたホテル",
+      "島内観光の拠点"
+    ],
+    "cautions": [
+      "料金は要確認"
+    ],
+    "time": "滞在",
+    "sources": [
+      "tk-shima-hotel"
+    ],
+    "photo": "yuri-beach"
+  },
+  {
+    "id": "pricia-yoron",
+    "cat": "hotel",
+    "city": "与論",
+    "name": "プリシアリゾートヨロン",
+    "q": "プリシアリゾートヨロン",
+    "lat": 27.057,
+    "lng": 128.402,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "△",
+    "verdictLine": "与論を代表するリゾートホテル。人気だが価格帯は高め",
+    "fit": [
+      "リゾートらしい滞在",
+      "ビーチ目の前"
+    ],
+    "cautions": [
+      "コスパ方針では奮発枠"
+    ],
+    "time": "滞在",
+    "sources": [
+      "tk-pricia"
+    ],
+    "photo": "resort-pool"
+  },
+  {
+    "id": "amada-yoron",
+    "cat": "hotel",
+    "city": "与論",
+    "name": "AMADA YORON",
+    "q": "AMADA YORON ヴィラ",
+    "lat": 27.038,
+    "lng": 128.438,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "△",
+    "verdictLine": "プール付きプライベートヴィラ。おしゃれだが高価格帯",
+    "fit": [
+      "ヴィラ貸し切り体験"
+    ],
+    "cautions": [
+      "2人では割高になりやすい"
+    ],
+    "time": "滞在",
+    "sources": [
+      "tk-amada"
+    ],
+    "photo": "resort-pool"
+  },
+  {
+    "id": "mangrove-canoe",
+    "cat": "spot",
+    "city": "奄美",
+    "name": "黒潮の森 マングローブカヌー",
+    "q": "マングローブカヌー 奄美 住用",
+    "lat": 28.267,
+    "lng": 129.386,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "◎",
+    "verdictLine": "世界遺産の原生林をカヌーで進む。奄美の体験の本命",
+    "fit": [
+      "男2人で漕ぐ体験",
+      "世界遺産の森"
+    ],
+    "cautions": [
+      "ツアー予約が前提",
+      "干満で時間帯が決まる"
+    ],
+    "time": "所要 約2時間",
+    "sources": [
+      "tk-mangrove"
+    ],
+    "photo": "mangrove-canoe"
+  },
+  {
+    "id": "umigame-snorkel",
+    "cat": "spot",
+    "city": "奄美",
+    "name": "海亀シュノーケリング（奄美）",
+    "q": "奄美 シュノーケリング 海亀 ツアー",
+    "lat": 28.43,
+    "lng": 129.69,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "◎",
+    "verdictLine": "ウミガメと泳げるツアー。泳げない人でも安心と紹介",
+    "fit": [
+      "海亀と泳ぎたい",
+      "奄美の海を満喫"
+    ],
+    "cautions": [
+      "ツアー予約が前提",
+      "3月はウェットスーツ着用"
+    ],
+    "time": "所要 約2.5時間",
+    "sources": [
+      "tk-umigame"
+    ],
+    "photo": "sea-turtle"
+  },
+  {
+    "id": "skindive-yoron",
+    "cat": "spot",
+    "city": "与論",
+    "name": "スキンダイブ与論",
+    "q": "スキンダイブ 与論 シュノーケリング",
+    "lat": 27.04,
+    "lng": 128.43,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "○",
+    "verdictLine": "与論の海でのスキンダイビング・シュノーケリング体験",
+    "fit": [
+      "与論の海に潜りたい",
+      "百合ヶ浜とセット"
+    ],
+    "cautions": [
+      "体験メニューと料金は要確認"
+    ],
+    "time": "所要 約2時間",
+    "sources": [
+      "tk-skindive"
+    ],
+    "photo": "sea-turtle"
+  },
+  {
+    "id": "surf-miyazaki",
+    "cat": "spot",
+    "city": "宮崎",
+    "name": "サーフィン体験（宮崎）",
+    "q": "宮崎 サーフィン 体験 レッスン",
+    "lat": 31.83,
+    "lng": 131.47,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "○",
+    "verdictLine": "サーフの聖地・宮崎で体験レッスン。青島エリアとセットで",
+    "fit": [
+      "サーフィン初挑戦",
+      "体を動かす体験"
+    ],
+    "cautions": [
+      "3月はウェットスーツ必須",
+      "波の状況しだい"
+    ],
+    "time": "所要 約2.5時間",
+    "sources": [
+      "tk-surf-1",
+      "tk-surf-2"
+    ],
+    "photo": "surfing-miyazaki"
+  },
+  {
+    "id": "aso-buggy",
+    "cat": "spot",
+    "city": "阿蘇",
+    "name": "阿蘇ネイチャーランド バギー体験",
+    "q": "阿蘇ネイチャーランド バギー",
+    "lat": 32.952,
+    "lng": 131.082,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "○",
+    "verdictLine": "免許不要のアドベンチャーバギー。男2人に刺さる体験",
+    "fit": [
+      "バギーで走りたい",
+      "阿蘇の大自然"
+    ],
+    "cautions": [
+      "阿蘇は今回のルート外。熊本入りの場合のみ"
+    ],
+    "time": "所要 約1時間",
+    "sources": [
+      "tk-buggy"
+    ],
+    "photo": "atv-buggy"
+  },
+  {
+    "id": "forest-adv",
+    "cat": "spot",
+    "city": "鹿児島",
+    "name": "フォレストアドベンチャー吹上浜（モバイルコース）",
+    "q": "フォレストアドベンチャー 吹上浜 イオンモール鹿児島",
+    "lat": 31.538,
+    "lng": 130.523,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "△",
+    "verdictLine": "イオンモール鹿児島のジップライン系コース。ついで枠",
+    "fit": [
+      "空き時間の体験",
+      "桜島を望みながら"
+    ],
+    "cautions": [
+      "本格体験というより手軽な枠"
+    ],
+    "time": "所要 約1時間",
+    "sources": [
+      "tk-forest-adv"
+    ],
+    "photo": "zipline"
+  },
+  {
+    "id": "sakurajima-guide",
+    "cat": "spot",
+    "city": "鹿児島",
+    "name": "桜島（フェリーで渡る）",
+    "q": "桜島 フェリー 観光",
+    "lat": 31.583,
+    "lng": 130.6,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "○",
+    "verdictLine": "フェリー15分で活火山の島へ。中茶屋公園とセットで",
+    "fit": [
+      "活火山を間近に",
+      "半日の寄り道"
+    ],
+    "cautions": [
+      "降灰の状況で体験が変わる"
+    ],
+    "time": "所要 約3時間",
+    "sources": [
+      "tk-sakurajima-fun"
+    ],
+    "photo": "sakurajima-ferry"
   }
 ];
 window.CSRC = {
@@ -1160,5 +1735,189 @@ window.CSRC = {
   "url": "https://www.tiktok.com/@_high_genkides/video/7504282647372352776",
   "title": "倉岳神社（天空の鳥居）",
   "author": "@_high_genkides"
+ },
+ "tk-areaone": {
+  "id": "tk-areaone",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@yasuo_ikarashi_photo/video/7660476389102996743",
+  "title": "ホテルエリアワン宮崎（駅前・フリードリンク付き）",
+  "author": "@yasuo_ikarashi_photo"
+ },
+ "tk-green-hotel": {
+  "id": "tk-green-hotel",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@miyazakisun/video/7595908705741327637",
+  "title": "宮崎グリーンホテル（駐車代込み6,000円）",
+  "author": "@miyazakisun"
+ },
+ "tk-mango-hotel": {
+  "id": "tk-mango-hotel",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@miyazakisun/video/7415890372657827088",
+  "title": "マンゴーホテル宮崎（無人ホテル）",
+  "author": "@miyazakisun"
+ },
+ "tk-koko": {
+  "id": "tk-koko",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@marron2111/video/7513936519535578375",
+  "title": "KOKO HOTEL 鹿児島天文館",
+  "author": "@marron2111",
+  "ad": true
+ },
+ "tk-art-hotel": {
+  "id": "tk-art-hotel",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@odango.journey/video/7673429235230330130",
+  "title": "アートホテル鹿児島（バグレートかも）",
+  "author": "@odango.journey"
+ },
+ "tk-plaza-tenmonkan": {
+  "id": "tk-plaza-tenmonkan",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@nandemokandemo/video/7432507265816464658",
+  "title": "鹿児島プラザホテル天文館（立地最強・アイス無料）",
+  "author": "@nandemokandemo"
+ },
+ "tk-kokoro-ibusuki": {
+  "id": "tk-kokoro-ibusuki",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@rikopin_travelog/video/7555798432351292680",
+  "title": "指宿こころの宿（素泊まり1万円以下）",
+  "author": "@rikopin_travelog"
+ },
+ "tk-ibusuki-seaside": {
+  "id": "tk-ibusuki-seaside",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@ibusuki_seaside/video/7640053999487536391",
+  "title": "指宿シーサイドホテル（公式の紹介動画）",
+  "author": "@ibusuki_seaside"
+ },
+ "tk-kirishima-hotel": {
+  "id": "tk-kirishima-hotel",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@mio_tkl/video/7696802351314767125",
+  "title": "霧島ホテル（硫黄谷の大浴場・朝食バイキング）",
+  "author": "@mio_tkl",
+  "ad": true
+ },
+ "tk-longbeach": {
+  "id": "tk-longbeach",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@shigetabi/video/7396552112882060562",
+  "title": "ゲストハウス奄美ロングビーチⅡ（夕陽と星空）",
+  "author": "@shigetabi"
+ },
+ "tk-en-hostel": {
+  "id": "tk-en-hostel",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@en_amamii/video/7335866129937616160",
+  "title": "en- Hostel & Café bar 奄美大島（ドミトリー）",
+  "author": "@en_amamii"
+ },
+ "tk-namine": {
+  "id": "tk-namine",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@viajero.kay/video/7709857586975100180",
+  "title": "波音（ご飯が美味しすぎる宿・龍郷町）",
+  "author": "@viajero.kay"
+ },
+ "tk-shima-hotel": {
+  "id": "tk-shima-hotel",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@shima_hotel/video/7598480427547921672",
+  "title": "Shima Hotel（与論島の宿）",
+  "author": "@shima_hotel"
+ },
+ "tk-pricia": {
+  "id": "tk-pricia",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@best_hotel_jp/video/7628845052059520264",
+  "title": "プリシアリゾートヨロン（与論を代表するリゾート）",
+  "author": "@best_hotel_jp"
+ },
+ "tk-amada": {
+  "id": "tk-amada",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@yumiyumi__49/video/7567763033301290260",
+  "title": "AMADA YORON（プール付きプライベートヴィラ）",
+  "author": "@yumiyumi__49"
+ },
+ "tk-mangrove": {
+  "id": "tk-mangrove",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@maki___w/video/7533810520781098248",
+  "title": "黒潮の森マングローブカヌー体験",
+  "author": "@maki___w"
+ },
+ "tk-umigame": {
+  "id": "tk-umigame",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@masa.1017/video/6830786380260445442",
+  "title": "海亀シュノーケリングツアー（泳げない人でも安心）",
+  "author": "@masa.1017"
+ },
+ "tk-yuri-snorkel": {
+  "id": "tk-yuri-snorkel",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@taro1784/video/7679788499666832660",
+  "title": "百合ヶ浜プライベートスノーケルツアー",
+  "author": "@taro1784"
+ },
+ "tk-yuri-3": {
+  "id": "tk-yuri-3",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@jacky_top_2022/video/7489829301882227973",
+  "title": "百合ヶ浜（与論島No.1観光スポット）",
+  "author": "@jacky_top_2022"
+ },
+ "tk-skindive": {
+  "id": "tk-skindive",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@skindive.yoron/video/7694627708004797714",
+  "title": "スキンダイブ与論（シュノーケリング体験）",
+  "author": "@skindive.yoron"
+ },
+ "tk-surf-1": {
+  "id": "tk-surf-1",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@marink_1230/video/7508323014912576775",
+  "title": "宮崎でのサーフィン体験",
+  "author": "@marink_1230"
+ },
+ "tk-surf-2": {
+  "id": "tk-surf-2",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@shiho_oct1new/video/7655166577029041415",
+  "title": "宮崎でサーフィンを始める（初心者の上達記録）",
+  "author": "@shiho_oct1new"
+ },
+ "tk-boat": {
+  "id": "tk-boat",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@rinaaaaa320/video/7623018820365536513",
+  "title": "高千穂峡ボート（30分・真名井の滝を間近に）",
+  "author": "@rinaaaaa320"
+ },
+ "tk-buggy": {
+  "id": "tk-buggy",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@kininarukumamoto/video/7714272208968748308",
+  "title": "阿蘇ネイチャーランドのバギー体験（免許不要）",
+  "author": "@kininarukumamoto"
+ },
+ "tk-forest-adv": {
+  "id": "tk-forest-adv",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@fa_fukiagehama/video/7710569889227885842",
+  "title": "フォレストアドベンチャー吹上浜（イオンモール鹿児島）",
+  "author": "@fa_fukiagehama"
+ },
+ "tk-sakurajima-fun": {
+  "id": "tk-sakurajima-fun",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@miyaaaaaaachi/video/7251896043221126402",
+  "title": "桜島での楽しみ方（観光・グルメまとめ）",
+  "author": "@miyaaaaaaachi"
  }
 };
