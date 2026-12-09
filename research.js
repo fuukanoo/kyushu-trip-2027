@@ -1608,6 +1608,44 @@ window.CANDS = [
  ],
  "photo": "mekkemon"
 }
+,
+{
+ "id": "yabukin",
+ "cat": "food",
+ "city": "桜島",
+ "name": "やぶ金（桜島フェリー船内）",
+ "q": "やぶ金 桜島フェリー",
+ "lat": 31.5905,
+ "lng": 130.5617,
+ "origins": [
+  "natsuki",
+  "classic"
+ ],
+ "verdict": "◎",
+ "verdictLine": "桜島フェリー名物のうどん。15分の船旅で食べ切る、鹿児島のソウルフード",
+ "fit": [
+  "乗ったらすぐ注文すれば提供は数分。桜島を眺めながら食べられる",
+  "やぶ金うどん¥500・ごぼ天¥750と安い"
+ ],
+ "cautions": [
+  "営業は夕方まで（鹿児島港発 平日〜16:40／桜島港発 〜17:05）。夜の便では食べられない",
+  "支払いは現金のみ",
+  "桜島（フェリーで渡る）とセットの体験"
+ ],
+ "time": "乗船中 約15分",
+ "costLine": "1人 ¥500〜1,000",
+ "costs": [
+  {
+   "label": "うどん1杯",
+   "jpy": 750
+  }
+ ],
+ "sources": [
+  "web-yabukin-portal",
+  "web-yabukin-tabelog"
+ ],
+ "photo": "yabukin"
+}
 ];
 window.CSRC = {
  "tk-ogura-1": {
@@ -2071,5 +2109,21 @@ window.CSRC = {
   "title": "廻る寿司めっけもん ドルフィンポート店（食べログ）",
   "author": "食べログ",
   "excerpt": "いづろ通駅から約450m。予算¥2,000〜2,999。予約不可"
+ },
+ "web-yabukin-portal": {
+  "id": "web-yabukin-portal",
+  "type": "web",
+  "url": "https://www.sakurajima.gr.jp/spot/4109.html",
+  "title": "やぶ金（桜島観光ポータル みんなの桜島）",
+  "author": "桜島観光ポータル",
+  "excerpt": "桜島フェリー船内のうどん・そば屋。鹿児島港発 平日8:00〜16:40／土日祝〜17:00、桜島港発 8:25〜17:05／〜17:30。無休"
+ },
+ "web-yabukin-tabelog": {
+  "id": "web-yabukin-tabelog",
+  "type": "web",
+  "url": "https://tabelog.com/kagoshima/A4601/A460101/46005615/",
+  "title": "やぶ金 桜島フェリー店（食べログ）",
+  "author": "食べログ",
+  "excerpt": "予算〜¥999。やぶ金そば¥550など。現金のみ・予約不可"
  }
 };
