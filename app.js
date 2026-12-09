@@ -1519,7 +1519,7 @@ const CANDS = window.CANDS || [];
 const CAND_BY = Object.fromEntries(CANDS.map((c) => [c.id, c]));
 const CSRC = window.CSRC || {};
 const RCATS = [['hotel', 'ホテル'], ['spot', 'スポット'], ['food', 'グルメ'], ['move', '移動']];
-const ORIGIN = { list: 'リスト', tiktok: '♪ TikTok', classic: '定番' };
+const ORIGIN = { list: 'リスト', tiktok: '♪ TikTok', classic: '定番', fukano: '深野' };
 function originBadges(c) { const os = (c && (c.origins || (c.origin ? [c.origin] : []))) || []; return os.filter((o) => ORIGIN[o]).map((o) => `<span class="org-b org-${esc(o)}">${esc(ORIGIN[o])}</span>`).join(''); }
 const STL = { '': '検討中', go: '採用', no: '見送り' };
 const VERD = { '◎': { t: '行く価値大', c: 'var(--red)' }, '○': { t: '条件付きでおすすめ', c: 'var(--gold)' }, '△': { t: '微妙', c: 'var(--ink-2)' }, '×': { t: '見送り推奨', c: 'var(--mute)' } };

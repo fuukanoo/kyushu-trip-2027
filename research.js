@@ -1506,8 +1506,9 @@ window.CANDS = [
  "lat": 26.2139,
  "lng": 127.6873,
  "origins": [
-  "tiktok"
- ],
+    "tiktok",
+    "fukano"
+   ],
  "verdict": "○",
  "verdictLine": "八重山そばの名店。石垣の人気店の味を那覇で食べられる",
  "fit": [
