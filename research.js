@@ -925,7 +925,9 @@ window.CANDS = [
       "tk-balinokaze"
     ],
     "photo": "nichinan-coast"
-  },
+  ,
+ "ratings": [{"count": 52, "score": 4.71, "src": "Airbnb"}, {"count": 55, "score": 9.2, "src": "Agoda"}]
+},
   {
     "id": "areaone",
     "cat": "hotel",
@@ -1189,7 +1191,10 @@ window.CANDS = [
       "tk-kirishima-hotel"
     ],
     "photo": "kirishima-onsen"
-  },
+  ,
+ "ratings": [{"count": 2522, "score": 4.5, "src": "じゃらん"}],
+ "voices": [{"src": "jalan-kirishima-hotel", "text": "温泉は特に庭園露天風呂が硫黄の香りのする白濁の湯で最高でした"}]
+},
   {
     "id": "longbeach-amami",
     "cat": "hotel",
@@ -1215,7 +1220,10 @@ window.CANDS = [
       "tk-longbeach"
     ],
     "photo": "amami-beach"
-  },
+  ,
+ "ratings": [{"count": 28, "score": 4.75, "src": "楽天トラベル"}],
+ "voices": [{"src": "rakuten-longbeach", "text": "朝食も手作りパンに手作りジャム 全て美味しく最高でした"}]
+},
   {
     "id": "en-hostel",
     "cat": "hotel",
@@ -1241,7 +1249,10 @@ window.CANDS = [
       "tk-en-hostel"
     ],
     "photo": "dormitory"
-  },
+  ,
+ "ratings": [{"count": 308, "score": 8.4, "src": "トリバゴ"}],
+ "voices": [{"src": "4travel-en", "text": "奄美の名瀬の中心地にあるホステル、カフェです。モーニングがホットサンド、ドリンクで600円でおすすめです。"}]
+},
   {
     "id": "namine",
     "cat": "hotel",
@@ -1267,7 +1278,10 @@ window.CANDS = [
       "tk-namine"
     ],
     "photo": "amami-beach"
-  },
+  ,
+ "ratings": [{"count": 127, "score": 9.1, "src": "Booking.com"}],
+ "voices": [{"src": "rakuten-namine", "text": "まず歩いてビーチまで50mくらいです。内海で静かな海ですぐ泳げます。"}]
+},
   {
     "id": "shima-hotel",
     "cat": "hotel",
@@ -1293,7 +1307,10 @@ window.CANDS = [
       "tk-shima-hotel"
     ],
     "photo": "yuri-beach"
-  },
+  ,
+ "ratings": [{"count": 2, "score": 5.0, "src": "Airbnb"}],
+ "voices": [{"src": "gurucomi-shima", "text": "とても広い建物ながら内部は全て清潔で素晴らしかったです。"}]
+},
   {
     "id": "pricia-yoron",
     "cat": "hotel",
@@ -1319,7 +1336,10 @@ window.CANDS = [
       "tk-pricia"
     ],
     "photo": "resort-pool"
-  },
+  ,
+ "ratings": [{"count": 8, "score": 3.7, "src": "じゃらん"}, {"count": 223, "score": 4.43, "src": "楽天トラベル"}],
+ "voices": [{"src": "jalan-pricia", "text": "朝食が、種類も多くてとても豪華で大満足でした。とても癒されました。"}]
+},
   {
     "id": "amada-yoron",
     "cat": "hotel",
@@ -1344,7 +1364,10 @@ window.CANDS = [
       "tk-amada"
     ],
     "photo": "resort-pool"
-  },
+  ,
+ "ratings": [{"count": 14, "score": 4.5, "src": "Googleマップ"}],
+ "voices": [{"src": "lemon8-amada", "text": "AMADAで過ごす時間は、非日常の中での至福の時間。"}]
+},
   {
     "id": "mangrove-canoe",
     "cat": "spot",
@@ -3680,5 +3703,12 @@ window.CSRC = {
  "jalan-kokoro-ibusuki": {"author": "じゃらんnet", "id": "jalan-kokoro-ibusuki", "title": "指宿こころの宿のクチコミ・評判（じゃらんnet）", "type": "web", "url": "https://www.jalan.net/yad362396/kuchikomi/"},
  "jalan-plaza-tenmonkan": {"author": "じゃらんnet", "id": "jalan-plaza-tenmonkan", "title": "かごしまプラザホテル天文館のクチコミ（じゃらんnet）", "type": "web", "url": "https://www.jalan.net/yad320449/kuchikomi/detail_15387592/"},
  "rakuten-mango": {"author": "楽天トラベル", "id": "rakuten-mango", "title": "マンゴーホテル宮崎のクチコミ・レビュー（楽天トラベル）", "type": "web", "url": "https://travel.rakuten.co.jp/HOTEL/191880/review.html"},
- "rakuten-richmond": {"author": "楽天トラベル", "id": "rakuten-richmond", "title": "リッチモンドホテル鹿児島金生町のクチコミ・レビュー（楽天トラベル）", "type": "web", "url": "https://travel.rakuten.co.jp/HOTEL/20548/review.html"}
+ "rakuten-richmond": {"author": "楽天トラベル", "id": "rakuten-richmond", "title": "リッチモンドホテル鹿児島金生町のクチコミ・レビュー（楽天トラベル）", "type": "web", "url": "https://travel.rakuten.co.jp/HOTEL/20548/review.html"},
+ "4travel-en": {"author": "フォートラベル", "id": "4travel-en", "title": "エン ホステル&カフェバーのクチコミ（フォートラベル）", "type": "web", "url": "https://4travel.jp/dm_shisetsu_tips/14749517"},
+ "gurucomi-shima": {"author": "グルコミ", "id": "gurucomi-shima", "title": "Shima Hotelの口コミ（グルコミ）", "type": "web", "url": "https://apese.net/?id=4244498"},
+ "jalan-kirishima-hotel": {"author": "じゃらんnet", "id": "jalan-kirishima-hotel", "title": "霧島ホテルのクチコミ（じゃらんnet）", "type": "web", "url": "https://www.jalan.net/yad311199/kuchikomi/detail_15401871/"},
+ "jalan-pricia": {"author": "じゃらんnet", "id": "jalan-pricia", "title": "プリシアリゾートヨロンのクチコミ・評判（じゃらんnet）", "type": "web", "url": "https://www.jalan.net/yad355880/kuchikomi/"},
+ "lemon8-amada": {"author": "Lemon8 @otonatabi_jpn", "id": "lemon8-amada", "title": "高級ヴィラ「AMADA」宿泊記", "type": "blog", "url": "https://www.lemon8-app.com/@otonatabi_jpn/7261316845679133189?region=jp"},
+ "rakuten-longbeach": {"author": "楽天トラベル", "id": "rakuten-longbeach", "title": "ゲストハウス奄美ロングビーチ２のクチコミ・レビュー（楽天トラベル）", "type": "web", "url": "https://travel.rakuten.co.jp/HOTEL/184271/review.html"},
+ "rakuten-namine": {"author": "楽天トラベル", "id": "rakuten-namine", "title": "波音＜奄美大島＞のクチコミ・レビュー（楽天トラベル）", "type": "web", "url": "https://travel.rakuten.co.jp/HOTEL/177024/review.html"}
 };
