@@ -486,7 +486,9 @@ window.CANDS = [
       "tk-karamen"
     ],
     "photo": "karamen"
-  },
+  ,
+ "ratings": [{"count": 255, "score": 3.16, "src": "食べログ"}]
+},
   {
     "id": "jidori-sumibi",
     "cat": "food",
@@ -567,7 +569,10 @@ window.CANDS = [
       "tk-naokichan"
     ],
     "photo": "nobeoka"
-  },
+  ,
+ "ratings": [{"count": 953, "score": 3.72, "src": "食べログ"}],
+ "voices": [{"src": "tabelog-naokichan", "text": "元祖チキン南蛮のお店という事でぜひ立寄りして食べようと思い、延岡へ立寄りました。"}]
+},
   {
     "id": "komurasaki",
     "cat": "food",
@@ -713,7 +718,10 @@ window.CANDS = [
       "tk-kokoro"
     ],
     "photo": "amami-food"
-  },
+  ,
+ "ratings": [{"count": 96, "score": 4.6, "src": "Googleマップ"}, {"count": 10, "score": 3.37, "src": "Yahoo!マップ"}],
+ "voices": [{"src": "yahoo-kokoro-amami", "text": "奄美大島に着いて、一軒目のお店でお邪魔しました。鶏飯屋さんで、お出汁がとても美味しくて"}]
+},
   {
     "id": "minatoya",
     "cat": "food",
@@ -1650,6 +1658,9 @@ window.CANDS = [
   "web-shimasoba-tabelog"
  ],
  "photo": "shimasoba"
+,
+ "ratings": [{"count": 75, "score": 4.2, "src": "Googleマップ"}, {"count": 20, "score": 4.24, "src": "Yahoo!マップ"}],
+ "voices": [{"src": "yahoo-shimasoba", "text": "初めてお邪魔しました。沖縄そばと違って細麺でコシのある八重山そば。豚骨が強めですがさっぱり味のお出汁、とても美味しかったです。"}]
 }
 ,
 {
@@ -2772,6 +2783,9 @@ window.CANDS = [
  "sources": [
   "tk-suenaga"
  ]
+,
+ "ratings": [{"count": 4, "score": 4.5, "src": "じゃらん"}, {"count": 136, "score": 4.2, "src": "Googleマップ"}],
+ "voices": [{"src": "jalan-suenaga", "text": "ランチでうかがいました。平日でもお客さんが多く、予約必須のお店です。"}]
 },
 {
  "id": "shukaku",
@@ -3831,5 +3845,9 @@ window.CSRC = {
  "jalan-ayamaru-rank": {"author": "rose♪", "title": "奄美大島の自然景観・絶景ランキング - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/ckg_100004/g1_22/"},
  "jalan-jomon-rvw": {"author": "るこ", "title": "縄文杉のクチコミ一覧 - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_46503ac2100008241/kuchikomi/"},
  "jalan-makishi-rvw": {"author": "マカプウちゃん", "title": "市場だけどビルにある - 第一牧志公設市場のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/gourmet/grm_guide000000161037/kuchikomi/0005838592/"},
- "jalan-tamatorizaki-rvw": {"author": "やまんぐ", "title": "景色サイコー - 玉取崎展望台のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_47207ad3350046216/kuchikomi/0005040441/"}
+ "jalan-tamatorizaki-rvw": {"author": "やまんぐ", "title": "景色サイコー - 玉取崎展望台のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_47207ad3350046216/kuchikomi/0005040441/"},
+ "jalan-suenaga": {"author": "じゃらんnet", "title": "味処すえなが - じゃらんnet", "type": "web", "url": "https://www.jalan.net/gourmet/grm_alikejpB000325206/"},
+ "tabelog-naokichan": {"author": "食べログ", "title": "直ちゃん（なおちゃん） - 延岡/食堂 | 食べログ", "type": "web", "url": "https://tabelog.com/miyazaki/A4505/A450501/45000063/"},
+ "yahoo-kokoro-amami": {"author": "Yahoo!マップ", "title": "鶏飯・島料理 こころ - Yahoo!マップ", "type": "web", "url": "https://map.yahoo.co.jp/v3/place/ynOcoyoUTTg"},
+ "yahoo-shimasoba": {"author": "Yahoo!マップ", "title": "島そば一番地 那覇店 - Yahoo!マップ", "type": "web", "url": "https://map.yahoo.co.jp/v3/place/NxknySaDOG-"}
 };
