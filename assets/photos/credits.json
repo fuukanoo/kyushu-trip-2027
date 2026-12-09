@@ -869,5 +869,270 @@
    "author": "s nak from japan",
    "license": "CC BY 2.0"
   }
+ ],
+ "c-nagabeta": [
+  {
+   "file": "assets/photos/nagabuta-kaishoro-1.jpg",
+   "small": "assets/photos/nagabuta-kaishoro-1-s.jpg",
+   "title": "Nagabeta Kaishoro Tidal Road, gaikan-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nagabeta_Kaishoro_Tidal_Road,_gaikan-1.jpg",
+   "author": "Saigen Jiro",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+   "file": "assets/photos/nagabuta-kaishoro-2.jpg",
+   "small": "assets/photos/nagabuta-kaishoro-2-s.jpg",
+   "title": "Nagabeta Kaishoro Tidal Road, gaikan-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nagabeta_Kaishoro_Tidal_Road,_gaikan-2.jpg",
+   "author": "Saigen Jiro",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  }
+ ],
+ "c-niko-tenbo": [
+  {
+   "file": "assets/photos/niko-tenbosho-1.jpg",
+   "small": "assets/photos/niko-tenbosho-1-s.jpg",
+   "title": "Ninaijima Islands, Oyanojima Island and Iwajima Island from Temmonkyo Bridge 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ninaijima_Islands,_Oyanojima_Island_and_Iwajima_Island_from_Temmonkyo_Bridge_1.jpg",
+   "author": "そらみみ",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "assets/photos/niko-tenbosho-2.jpg",
+   "small": "assets/photos/niko-tenbosho-2-s.jpg",
+   "title": "Ninaijima Islands, Oyanojima Island and Iwajima Island from Temmonkyo Bridge 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ninaijima_Islands,_Oyanojima_Island_and_Iwajima_Island_from_Temmonkyo_Bridge_2.jpg",
+   "author": "そらみみ",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+ ],
+ "c-jaxa": [
+  {
+   "file": "assets/photos/jaxa-space-center-1.jpg",
+   "small": "assets/photos/jaxa-space-center-1-s.jpg",
+   "title": "Tanegashima Space Center lighthouse (201402230009HQ).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tanegashima_Space_Center_lighthouse_(201402230009HQ).jpg",
+   "author": "Bill Ingalls",
+   "license": "Public domain",
+   "licenseUrl": ""
+  },
+  {
+   "file": "assets/photos/jaxa-space-center-2.jpg",
+   "small": "assets/photos/jaxa-space-center-2-s.jpg",
+   "title": "Global Precipitation Measurement (GPM) Mission (12812849445).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Global_Precipitation_Measurement_(GPM)_Mission_(12812849445).jpg",
+   "author": "Bill Ingalls",
+   "license": "Public domain",
+   "licenseUrl": ""
+  },
+  {
+   "file": "assets/photos/jaxa-space-center-3.jpg",
+   "small": "assets/photos/jaxa-space-center-3-s.jpg",
+   "title": "JAXA (39466042291).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:JAXA_(39466042291).jpg",
+   "author": "TAKA@P.P.R.S",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  }
+ ],
+ "c-kirishima-factory": [
+  {
+   "file": "assets/photos/kirishima-factory-garden-1.jpg",
+   "small": "assets/photos/kirishima-factory-garden-1-s.jpg",
+   "title": "Kirishima Shuzo 2013.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Kirishima_Shuzo_2013.JPG",
+   "author": "ja:User:Sanjo",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  }
+ ],
+ "c-takachiho": [
+  {
+   "file": "assets/photos/takachiho-gorge-1.jpg",
+   "small": "assets/photos/takachiho-gorge-1-s.jpg",
+   "title": "Takachiho Gorge (52133238863).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Takachiho_Gorge_(52133238863).jpg",
+   "author": "Raita Futo from Tokyo, Japan",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+   "file": "assets/photos/takachiho-gorge-2.jpg",
+   "small": "assets/photos/takachiho-gorge-2-s.jpg",
+   "title": "Takachiho Gorge (52133238733).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Takachiho_Gorge_(52133238733).jpg",
+   "author": "Raita Futo from Tokyo, Japan",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+   "file": "assets/photos/takachiho-gorge-3.jpg",
+   "small": "assets/photos/takachiho-gorge-3-s.jpg",
+   "title": "Takachiho Gorge (52133238898).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Takachiho_Gorge_(52133238898).jpg",
+   "author": "Raita Futo from Tokyo, Japan",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  }
+ ],
+ "c-aoshima-jinja": [
+  {
+   "file": "assets/photos/aoshima-shrine-1.jpg",
+   "small": "assets/photos/aoshima-shrine-1-s.jpg",
+   "title": "Forest in Aoshima Shrine 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Forest_in_Aoshima_Shrine_1.jpg",
+   "author": "そらみみ",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "assets/photos/aoshima-shrine-2.jpg",
+   "small": "assets/photos/aoshima-shrine-2-s.jpg",
+   "title": "Forest in Aoshima Shrine 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Forest_in_Aoshima_Shrine_2.jpg",
+   "author": "そらみみ",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "assets/photos/aoshima-shrine-3.jpg",
+   "small": "assets/photos/aoshima-shrine-3-s.jpg",
+   "title": "Forest in Aoshima Shrine 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Forest_in_Aoshima_Shrine_3.jpg",
+   "author": "そらみみ",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+ ],
+ "c-phoenix": [
+  {
+   "file": "assets/photos/michinoeki-phoenix-1.jpg",
+   "small": "assets/photos/michinoeki-phoenix-1-s.jpg",
+   "title": "Michinoeki Phoenix Miyazaki Japan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michinoeki_Phoenix_Miyazaki_Japan.jpg",
+   "author": "ja:User:Sanjo",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+   "file": "assets/photos/michinoeki-phoenix-2.jpg",
+   "small": "assets/photos/michinoeki-phoenix-2-s.jpg",
+   "title": "Michinoeki Phoenix.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michinoeki_Phoenix.jpg",
+   "author": "STA3816",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  }
+ ],
+ "c-sunmesse": [
+  {
+   "file": "assets/photos/sunmesse-nichinan-1.jpg",
+   "small": "assets/photos/sunmesse-nichinan-1-s.jpg",
+   "title": "日南太阳花园中的和平纪念碑.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E5%8D%97%E5%A4%AA%E9%98%B3%E8%8A%B1%E5%9B%AD%E4%B8%AD%E7%9A%84%E5%92%8C%E5%B9%B3%E7%BA%AA%E5%BF%B5%E7%A2%91.jpg",
+   "author": "Cukieiris",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+   "file": "assets/photos/sunmesse-nichinan-2.jpg",
+   "small": "assets/photos/sunmesse-nichinan-2-s.jpg",
+   "title": "日南太阳花园摩艾石像.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E5%8D%97%E5%A4%AA%E9%98%B3%E8%8A%B1%E5%9B%AD%E6%91%A9%E8%89%BE%E7%9F%B3%E5%83%8F.jpg",
+   "author": "Cukieiris",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  }
+ ],
+ "c-toimisaki": [
+  {
+   "file": "assets/photos/toi-misaki-1.jpg",
+   "small": "assets/photos/toi-misaki-1-s.jpg",
+   "title": "Misaki uma May 2014 4774.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Misaki_uma_May_2014_4774.jpg",
+   "author": "Koji Ishii",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+   "file": "assets/photos/toi-misaki-2.jpg",
+   "small": "assets/photos/toi-misaki-2-s.jpg",
+   "title": "Misaki uma May 2014 4897.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Misaki_uma_May_2014_4897.jpg",
+   "author": "Koji Ishii",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+   "file": "assets/photos/toi-misaki-3.jpg",
+   "small": "assets/photos/toi-misaki-3-s.jpg",
+   "title": "Misaki uma May 2014 5046.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Misaki_uma_May_2014_5046.jpg",
+   "author": "Koji Ishii",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  }
+ ],
+ "c-chiran": [
+  {
+   "file": "assets/photos/chiran-peace-museum-1.jpg",
+   "small": "assets/photos/chiran-peace-museum-1-s.jpg",
+   "title": "Chiran-cyō Gokoku jinja 001.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chiran-cy%C5%8D_Gokoku_jinja_001.jpg",
+   "author": "Naokijp",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "assets/photos/chiran-peace-museum-2.jpg",
+   "small": "assets/photos/chiran-peace-museum-2-s.jpg",
+   "title": "Chiran-cyō Gokoku jinja 002.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chiran-cy%C5%8D_Gokoku_jinja_002.jpg",
+   "author": "Naokijp",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "assets/photos/chiran-peace-museum-3.jpg",
+   "small": "assets/photos/chiran-peace-museum-3-s.jpg",
+   "title": "Chiran Peace Museum Barracks 001.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chiran_Peace_Museum_Barracks_001.jpg",
+   "author": "Naokijp",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+ ],
+ "c-senganen": [
+  {
+   "file": "assets/photos/sengan-en-1.jpg",
+   "small": "assets/photos/sengan-en-1-s.jpg",
+   "title": "Sengan-en Kyokusui Garden (Yoshino-chō, Kagoshima) VLux5 hdsr 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sengan-en_Kyokusui_Garden_(Yoshino-ch%C5%8D,_Kagoshima)_VLux5_hdsr_02.jpg",
+   "author": "Hyppolyte de Saint-Rambert",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "file": "assets/photos/sengan-en-2.jpg",
+   "small": "assets/photos/sengan-en-2-s.jpg",
+   "title": "Sengan-en Kyokusui Garden (Yoshino-chō, Kagoshima) VLux5 hdsr 17.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sengan-en_Kyokusui_Garden_(Yoshino-ch%C5%8D,_Kagoshima)_VLux5_hdsr_17.jpg",
+   "author": "Hyppolyte de Saint-Rambert",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "file": "assets/photos/sengan-en-3.jpg",
+   "small": "assets/photos/sengan-en-3-s.jpg",
+   "title": "Sengan-en Kyokusui Garden (Yoshino-chō, Kagoshima) VLux5 hdsr 33.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sengan-en_Kyokusui_Garden_(Yoshino-ch%C5%8D,_Kagoshima)_VLux5_hdsr_33.jpg",
+   "author": "Hyppolyte de Saint-Rambert",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  }
  ]
 }
