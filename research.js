@@ -417,7 +417,10 @@ window.CANDS = [
       "tk-ogura-2"
     ],
     "photo": "ogura"
-  },
+  ,
+ "ratings": [{"count": 2320, "score": 3.51, "src": "食べログ"}],
+ "voices": [{"src": "tabelog-ogura-rvw", "text": "「これが本当のチキン南蛮か！」と感動するほど、これまで食べたことのない最高に美味しい一皿でした"}]
+},
   {
     "id": "karamen",
     "cat": "food",
@@ -552,7 +555,10 @@ window.CANDS = [
       "tk-komurasaki"
     ],
     "photo": "komurasaki-ramen"
-  },
+  ,
+ "ratings": [{"count": 714, "score": 3.56, "src": "食べログ"}],
+ "voices": [{"src": "tabelog-komurasaki-rvw", "text": "透き通ったスープは豚骨ベースながら重たさがなく、あっさりとした優しい味わい"}]
+},
   {
     "id": "seraku",
     "cat": "food",
@@ -695,7 +701,10 @@ window.CANDS = [
       "tk-minatoya"
     ],
     "photo": "keihan"
-  },
+  ,
+ "ratings": [{"count": 46, "score": 4.2, "src": "Yahoo!マップ"}, {"count": 42, "score": 3.39, "src": "フォートラベル"}],
+ "voices": [{"src": "4travel-minatoya", "text": "コクのある濃い目のスープをかけていただく鶏飯は、もちろん美味しかったですが、鶏皮炙りがとっても美味しかったです"}]
+},
   {
     "id": "ayamaru",
     "cat": "spot",
@@ -1665,6 +1674,9 @@ window.CANDS = [
   "web-mekkemon-tabelog"
  ],
  "photo": "mekkemon"
+,
+ "ratings": [{"count": 275, "score": 3.63, "src": "食べログ"}, {"count": 2381, "score": 4.5, "src": "Googleマップ"}],
+ "voices": [{"src": "tabelog-mekkemon-rvw", "text": "平日夜だったが40分は待ったと思う。待っただけあって聞いたことのない魚がたくさん食べられた"}]
 }
 ,
 {
@@ -1702,6 +1714,9 @@ window.CANDS = [
   "web-yabukin-portal",
   "web-yabukin-tabelog"
  ]
+,
+ "ratings": [{"count": 66, "score": 3.45, "src": "フォートラベル"}, {"count": 87, "score": 3.94, "src": "Yahoo!マップ"}],
+ "voices": [{"src": "4travel-yabukin", "text": "柔らかめのうどんに透き通った黄金色のつゆは優しい味わい。きっと旅の思い出になりますよ"}]
 }
 ,
 {
@@ -3710,5 +3725,12 @@ window.CSRC = {
  "jalan-pricia": {"author": "じゃらんnet", "id": "jalan-pricia", "title": "プリシアリゾートヨロンのクチコミ・評判（じゃらんnet）", "type": "web", "url": "https://www.jalan.net/yad355880/kuchikomi/"},
  "lemon8-amada": {"author": "Lemon8 @otonatabi_jpn", "id": "lemon8-amada", "title": "高級ヴィラ「AMADA」宿泊記", "type": "blog", "url": "https://www.lemon8-app.com/@otonatabi_jpn/7261316845679133189?region=jp"},
  "rakuten-longbeach": {"author": "楽天トラベル", "id": "rakuten-longbeach", "title": "ゲストハウス奄美ロングビーチ２のクチコミ・レビュー（楽天トラベル）", "type": "web", "url": "https://travel.rakuten.co.jp/HOTEL/184271/review.html"},
- "rakuten-namine": {"author": "楽天トラベル", "id": "rakuten-namine", "title": "波音＜奄美大島＞のクチコミ・レビュー（楽天トラベル）", "type": "web", "url": "https://travel.rakuten.co.jp/HOTEL/177024/review.html"}
+ "rakuten-namine": {"author": "楽天トラベル", "id": "rakuten-namine", "title": "波音＜奄美大島＞のクチコミ・レビュー（楽天トラベル）", "type": "web", "url": "https://travel.rakuten.co.jp/HOTEL/177024/review.html"},
+ "4travel-minatoya": {"author": "フォートラベル", "title": "みなとや クチコミ・アクセス・周辺情報｜奄美大島 - フォートラベル", "type": "web", "url": "https://4travel.jp/dm_shisetsu/10194367"},
+ "4travel-yabukin": {"author": "フォートラベル", "title": "やぶ金 桜島フェリー店 クチコミ・アクセス・周辺情報｜鹿児島市 - フォートラベル", "type": "web", "url": "https://4travel.jp/dm_shisetsu/10732243"},
+ "tabelog-komurasaki": {"author": "食べログ", "title": "こむらさき 天文館店 - 天文館通/ラーメン | 食べログ", "type": "web", "url": "https://tabelog.com/kagoshima/A4601/A460101/46000032/"},
+ "tabelog-komurasaki-rvw": {"author": "レブルおじさん", "title": "『洗練された老舗の鹿児島ラーメン』by レブルおじさん : こむらさき 天文館店 [食べログ]", "type": "web", "url": "https://tabelog.com/kagoshima/A4601/A460101/46000032/dtlrvwlst/B529479917/"},
+ "tabelog-mekkemon-rvw": {"author": "717609", "title": "廻る寿司めっけもん ドルフィンポート店の口コミ by 717609 [食べログ]", "type": "web", "url": "https://tabelog.com/kagoshima/A4601/A460101/46014192/dtlrvwlst/B532789037/"},
+ "tabelog-ogura": {"author": "食べログ", "title": "味のおぐら 本店 - 宮崎/洋食 | 食べログ", "type": "web", "url": "https://tabelog.com/miyazaki/A4501/A450101/45000012/"},
+ "tabelog-ogura-rvw": {"author": "わっほいなべたろう", "title": "『これが本物か、、、想像を超える美味しさ』by わっほいなべたろう : 味のおぐら 本店 [食べログ]", "type": "web", "url": "https://tabelog.com/miyazaki/A4501/A450101/45000012/dtlrvwlst/B538309076/"}
 };
