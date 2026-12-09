@@ -1122,3 +1122,7 @@ body.sw-peek #sw { z-index: 55; }
 .org-tiktok { background: #22304A; color: #FFFDF6; border: 1px solid #22304A; }
 .org-classic { background: transparent; color: #5A6577; border: 1px solid #B9AE94; }
 .rv-vd .org-b { align-self: flex-start; margin-top: 2px; }
+
+.swc-orgs { position: absolute; top: 10px; left: 10px; display: flex; gap: 5px; z-index: 4; }
+.swc-orgs .org-b { margin-left: 0; font-size: 11px; padding: 3px 9px; box-shadow: 0 1px 5px rgba(20,26,40,.35); }
+.org-tiktok { background: #111111; border-color: #111111; }

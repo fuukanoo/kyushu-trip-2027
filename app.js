@@ -1444,8 +1444,8 @@ const CANDS = window.CANDS || [];
 const CAND_BY = Object.fromEntries(CANDS.map((c) => [c.id, c]));
 const CSRC = window.CSRC || {};
 const RCATS = [['hotel', 'ホテル'], ['spot', 'スポット'], ['food', 'グルメ'], ['move', '移動']];
-const ORIGIN = { list: 'リスト由来', tiktok: '♪ TikTok由来', classic: '定番' };
-function originBadge(c) { const o = c && c.origin; return o && ORIGIN[o] ? `<span class="org-b org-${esc(o)}">${esc(ORIGIN[o])}</span>` : ''; }
+const ORIGIN = { list: 'リスト', tiktok: '♪ TikTok', classic: '定番' };
+function originBadges(c) { const os = (c && (c.origins || (c.origin ? [c.origin] : []))) || []; return os.filter((o) => ORIGIN[o]).map((o) => `<span class="org-b org-${esc(o)}">${esc(ORIGIN[o])}</span>`).join(''); }
 const STL = { '': '検討中', go: '採用', no: '見送り' };
 const VERD = { '◎': { t: '行く価値大', c: 'var(--red)' }, '○': { t: '条件付きでおすすめ', c: 'var(--gold)' }, '△': { t: '微妙', c: 'var(--ink-2)' }, '×': { t: '見送り推奨', c: 'var(--mute)' } };
 const pickOf = (id) => ((S.data.picks || {})[id]) || {};
@@ -1598,7 +1598,7 @@ function candBody(c) {
     <div class="rv-seg" role="radiogroup" aria-label="ステータス">${['', 'go', 'no'].map((k) => `<button class="${k || 'mid'}" data-act="rv-st" data-id="${esc(c.id)}" data-st="${k}" aria-pressed="${st === k}">${STL[k]}</button>`).join('')}</div>
     ${st === 'go' ? adoptBox(c) : ''}
     ${st !== 'no' && typeof recBox === 'function' ? recBox(c) : ''}
-    <div class="rv-vd" style="--c:${v.c}"><b>${esc(c.verdict)}</b><div><strong>${esc(v.t)}</strong><span>${esc(c.verdictLine || '')}</span></div>${originBadge(c)}</div>
+    <div class="rv-vd" style="--c:${v.c}"><b>${esc(c.verdict)}</b><div><strong>${esc(v.t)}</strong><span>${esc(c.verdictLine || '')}</span></div>${originBadges(c)}</div>
     ${facts.length ? `<div class="rv-facts">${facts.map(([k, x]) => `<div><small>${k}</small><b>${esc(x)}</b></div>`).join('')}</div>` : ''}
     ${(c.fit || []).length || (c.cautions || []).length ? `<div class="rv-tags">${(c.fit || []).map((x) => `<span class="ok">${esc(x)}</span>`).join('')}${(c.cautions || []).map((x) => `<span class="ng">${I.alert}${esc(x)}</span>`).join('')}</div>` : ''}
     ${pz && pz.score ? `<div class="rv-sec rv-pz"><div class="rv-ah">${I.star}<span>2人に合うか</span><em>${personaDots(c)}</em></div>

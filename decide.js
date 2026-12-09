@@ -363,10 +363,10 @@ function swCard(c, depth) {
   const pz = c.persona ? ((c.persona.good || [])[0] || '') : ((c.fit || [])[0] || '');
   const cost = (c.costs || [])[0];
   return `<article class="swc" data-id="${esc(c.id)}" data-depth="${depth}" style="--d:${depth}">
-    <div class="swc-ph">${phs.length ? phs.map((x, i) => `<img src="${esc(i === pi ? x.file : x.small)}" alt="" class="${i === pi ? 'on' : ''}" draggable="false" ${depth > 1 ? 'loading="lazy"' : ''}>`).join('') : placeholder(c.name)}
+    <div class="swc-ph">${typeof originBadges === 'function' && originBadges(c) ? `<div class="swc-orgs">${originBadges(c)}</div>` : ''}${phs.length ? phs.map((x, i) => `<img src="${esc(i === pi ? x.file : x.small)}" alt="" class="${i === pi ? 'on' : ''}" draggable="false" ${depth > 1 ? 'loading="lazy"' : ''}>`).join('') : placeholder(c.name)}
       ${phs.length > 1 ? `<div class="swc-bars">${phs.map((_, i) => `<i class="${i === pi ? 'on' : ''}"></i>`).join('')}</div>` : ''}
       <span class="stamp go">採用</span><span class="stamp no">見送り</span>
-      <div class="swc-cap"><div class="swc-k"><span class="swc-cat">${esc((RCATS.find((x) => x[0] === c.cat) || [, ''])[1])} · ${esc(c.city)}</span>${typeof originBadge === 'function' ? originBadge(c) : ''}${tag}</div>
+      <div class="swc-cap"><div class="swc-k"><span class="swc-cat">${esc((RCATS.find((x) => x[0] === c.cat) || [, ''])[1])} · ${esc(c.city)}</span>${tag}</div>
         <h3>${esc(c.name)}</h3><p><b class="vd-s" style="--c:${v.c}">${esc(c.verdict)}</b>${esc(c.verdictLine || '')}</p></div></div>
     <div class="swc-b">
       <div class="swc-f">${cost ? `<div><small>${esc(cost.label.replace(/[（(].*$/, '').slice(0, 12))}</small><b class="num">${!cost.jpy && !cost.jpyMax ? '無料' : yen(cost.jpy) + (cost.jpyMax && cost.jpyMax !== cost.jpy ? '〜' : '') + '<small>/人</small>'}</b></div>` : ''}
