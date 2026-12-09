@@ -1643,8 +1643,7 @@ window.CANDS = [
  "sources": [
   "web-yabukin-portal",
   "web-yabukin-tabelog"
- ],
- "photo": "yabukin"
+ ]
 }
 ];
 window.CSRC = {
