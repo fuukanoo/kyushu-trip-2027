@@ -301,7 +301,7 @@ function normalize(d) {
   for (const k of ['hotels', 'spots', 'days', 'flights', 'budget', 'memos']) if (!Array.isArray(d[k])) d[k] = JSON.parse(JSON.stringify(seed[k]));
   d.trip = d.trip || seed.trip;
   d.walica = d.walica || seed.walica;
-  d.memoDoc = d.memoDoc || seed.memoDoc;
+  d.memoDoc = (seed && seed.memoDoc) || d.memoDoc;   // メモ用ドキュメントのURLはサイト側の設定（seed）を正とする
   const fix = (arr) => arr.forEach((x) => { if (!x.id) x.id = uid(); });
   ['hotels', 'spots', 'flights', 'budget', 'days', 'memos'].forEach((k) => fix(d[k]));
   d.days.forEach((day) => { if (!Array.isArray(day.items)) day.items = []; fix(day.items); });
