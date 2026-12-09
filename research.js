@@ -2336,6 +2336,8 @@ window.CANDS = [
    "src": "tk-chiyo"
   }
  ]
+,
+ "ratings": [{"count": 29, "score": 4.03, "src": "Yahoo!マップ"}]
 },
 {
  "id": "sanpei",
@@ -2381,6 +2383,8 @@ window.CANDS = [
    "src": "tk-sanpei"
   }
  ]
+,
+ "ratings": [{"count": 274, "score": 4.3, "src": "Googleマップ"}, {"count": 27, "score": 4.26, "src": "Yahoo!マップ"}]
 },
 {
  "id": "odashin",
@@ -2863,6 +2867,8 @@ window.CANDS = [
    "src": "tk-seto"
   }
  ]
+,
+ "ratings": [{"count": 203, "score": 4.4, "src": "Googleマップ"}]
 },
 {
  "id": "kichi",
