@@ -1496,6 +1496,42 @@ window.CANDS = [
     ],
     "photo": "sakurajima-ferry"
   }
+,
+{
+ "id": "shimasoba",
+ "cat": "food",
+ "city": "那覇",
+ "name": "島そば一番地（那覇店）",
+ "q": "島そば一番地 那覇 のうれんプラザ",
+ "lat": 26.2139,
+ "lng": 127.6873,
+ "origins": [
+  "tiktok"
+ ],
+ "verdict": "○",
+ "verdictLine": "八重山そばの名店。石垣の人気店の味を那覇で食べられる",
+ "fit": [
+  "八重山そばを手頃に（〜¥1,000）",
+  "のうれんプラザ（県民の台所）ついでに"
+ ],
+ "cautions": [
+  "那覇店は17:00閉店・金曜定休。3/9は10:20の便に間に合わないので、3/8の那覇着後が現実的",
+  "写真の立派な店構えは石垣本店（今回はルート外）。那覇店はのうれんプラザ2F"
+ ],
+ "time": "食事 約40分",
+ "costLine": "島そば 〜¥1,000",
+ "costs": [
+  {
+   "label": "食事1回",
+   "jpy": 1000
+  }
+ ],
+ "sources": [
+  "web-shimasoba-official",
+  "web-shimasoba-tabelog"
+ ],
+ "photo": "shimasoba"
+}
 ];
 window.CSRC = {
  "tk-ogura-1": {
@@ -1919,5 +1955,21 @@ window.CSRC = {
   "url": "https://www.tiktok.com/@miyaaaaaaachi/video/7251896043221126402",
   "title": "桜島での楽しみ方（観光・グルメまとめ）",
   "author": "@miyaaaaaaachi"
- }
+ },
+ "web-shimasoba-official": {
+ "id": "web-shimasoba-official",
+ "type": "web",
+ "url": "https://www.shimasoba-yaeyama.jp/naha",
+ "title": "島そば一番地 那覇店のご案内（公式）",
+ "author": "公式サイト",
+ "excerpt": "のうれんプラザ2F。10:30〜17:00（L.O.16:45）、金曜定休。製麺所直営の無添加・自家製麺の八重山そば"
+},
+ "web-shimasoba-tabelog": {
+ "id": "web-shimasoba-tabelog",
+ "type": "web",
+ "url": "https://tabelog.com/okinawa/A4701/A470101/47021185/",
+ "title": "島そば一番地 那覇店（食べログ）",
+ "author": "食べログ",
+ "excerpt": "牧志駅から徒歩約11分。那覇市樋川2-3-1 のうれんプラザ2F"
+}
 };

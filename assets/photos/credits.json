@@ -839,5 +839,15 @@
    "author": "Jakub Hałun",
    "license": "CC BY-SA 3.0"
   }
+ ],
+ "c-shimasoba": [
+  {
+   "file": "assets/photos/shimasoba-photo.jpg",
+   "small": "assets/photos/shimasoba-photo-s.jpg",
+   "title": "Yaeyama-soba, Ishigaki, Japan.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Yaeyama-soba,_Ishigaki,_Japan.JPG",
+   "author": "(WT-shared) Shoestring at wts.wikivoyage",
+   "license": "CC BY-SA 4.0"
+  }
  ]
 }
