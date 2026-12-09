@@ -1284,5 +1284,189 @@
    "author": "",
    "license": ""
   }
+ ],
+ "c-plarail-gh": [
+  {
+   "file": "assets/photos/plarail-gh-photo.jpg",
+   "small": "assets/photos/plarail-gh-photo-s.jpg",
+   "title": "プラレールゲストハウス宮崎 外観（看板）",
+   "page": "https://apese.net/?id=5572634",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/plarail-gh-photo2.jpg",
+   "small": "assets/photos/plarail-gh-photo2-s.jpg",
+   "title": "同ゲストハウス プラレールのレイアウト",
+   "page": "https://zaubee.com/category/villa-in-shimoharacho-49adhkg6",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-areaone": [
+  {
+   "file": "assets/photos/areaone-photo.jpg",
+   "small": "assets/photos/areaone-photo-s.jpg",
+   "title": "ホテルエリアワン宮崎シティ 外観",
+   "page": "https://www.jtb.co.jp/kokunai-hotel/htl/8506A37/photo/?room=1&roomassign=m2&dateunspecified=1&staynight=2&hotellistsort=low&area=A11&suggestkeyword=%E4%B9%9D%E5%B7%9E&multiarea=A11",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/areaone-photo2.jpg",
+   "small": "assets/photos/areaone-photo2-s.jpg",
+   "title": "ホテルエリアワン宮崎シティ 入口",
+   "page": "https://www.jalan.net/yad327835/",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/areaone-photo3.jpg",
+   "small": "assets/photos/areaone-photo3-s.jpg",
+   "title": "ホテルエリアワン宮崎シティ 夕景",
+   "page": "https://fact.selhaz.com/%ed%98%b8%ed%85%94-%ec%97%90%ec%96%b4%eb%a6%ac%ec%96%b4%ec%9b%90-%eb%af%b8%ec%95%bc%ec%9e%90%ed%82%a4-%ec%8b%9c%ed%8b%b0-%ec%86%94%ec%a7%81%ed%9b%84%ea%b8%b0-%ec%84%9c%eb%b9%84%ec%8a%a4%ea%b0%80/",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-green-hotel-miyazaki": [
+  {
+   "file": "assets/photos/green-hotel-miyazaki-photo.jpg",
+   "small": "assets/photos/green-hotel-miyazaki-photo-s.jpg",
+   "title": "宮崎グリーンホテル 看板と建物（楽天トラベル）",
+   "page": "https://travel.rakuten.co.jp/HOTEL/37519/37519.html",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-mango-hotel": [
+  {
+   "file": "assets/photos/mango-hotel-photo.jpg",
+   "small": "assets/photos/mango-hotel-photo-s.jpg",
+   "title": "マンゴーホテル宮崎 外観",
+   "page": "https://www.mapple.net/region/a0704010100/hotel/?page=3",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/mango-hotel-photo2.jpg",
+   "small": "assets/photos/mango-hotel-photo2-s.jpg",
+   "title": "マンゴーホテル宮崎 外観（看板）",
+   "page": "https://www.travelated.com/japan/miyazaki-city/miyazaki-mango-hotel",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/mango-hotel-photo3.jpg",
+   "small": "assets/photos/mango-hotel-photo3-s.jpg",
+   "title": "マンゴーホテル宮崎 駐車場側",
+   "page": "https://dayoff.co.kr/hotels/미야자키-망고-호텔-101095114/",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-koko-hotel": [
+  {
+   "file": "assets/photos/koko-hotel-photo.jpg",
+   "small": "assets/photos/koko-hotel-photo-s.jpg",
+   "title": "KOKO HOTEL 鹿児島天文館 入口",
+   "page": "https://www.nta.co.jp/jr/shinkansen/otoku/osaka_kagoshima/",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/koko-hotel-photo2.jpg",
+   "small": "assets/photos/koko-hotel-photo2-s.jpg",
+   "title": "KOKO HOTEL 鹿児島天文館 外観",
+   "page": "https://www.orion-tour.co.jp/orion/air/hotel/koko_kagoshimatenmonkan",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/koko-hotel-photo3.jpg",
+   "small": "assets/photos/koko-hotel-photo3-s.jpg",
+   "title": "KOKO HOTEL 鹿児島天文館 エントランス",
+   "page": "https://www.aeoncompass.com/hotel/list/46/46201",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-art-hotel-kagoshima": [
+  {
+   "file": "assets/photos/art-hotel-kagoshima-photo.jpg",
+   "small": "assets/photos/art-hotel-kagoshima-photo-s.jpg",
+   "title": "アートホテル鹿児島と桜島",
+   "page": "https://joldhi.com/?shop/items/Q46114242316/",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/art-hotel-kagoshima-photo2.jpg",
+   "small": "assets/photos/art-hotel-kagoshima-photo2-s.jpg",
+   "title": "アートホテル鹿児島 外観",
+   "page": "https://www.kagoshima-yokanavi.jp/cvb/facility",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/art-hotel-kagoshima-photo3.jpg",
+   "small": "assets/photos/art-hotel-kagoshima-photo3-s.jpg",
+   "title": "アートホテル鹿児島 全景",
+   "page": "https://www.ikyu.com/zh-tw/spot/lm083926/t4337/",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-plaza-tenmonkan": [
+  {
+   "file": "assets/photos/plaza-tenmonkan-photo.jpg",
+   "small": "assets/photos/plaza-tenmonkan-photo-s.jpg",
+   "title": "鹿児島プラザホテル天文館 入口（夜）",
+   "page": "https://www.kag-plaza.co.jp/",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/plaza-tenmonkan-photo2.jpg",
+   "small": "assets/photos/plaza-tenmonkan-photo2-s.jpg",
+   "title": "プラザホテル天文館 エントランス",
+   "page": "https://www.wingontravel.com/hotel/detail?CityID=735&HotelID=705539&bid=15&cid=5&did=153018929_Udon+noodle+Tsuru+to+Kame",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/plaza-tenmonkan-photo3.jpg",
+   "small": "assets/photos/plaza-tenmonkan-photo3-s.jpg",
+   "title": "プラザホテル天文館 看板",
+   "page": "https://www.wingontravel.com/hotel/detail?CityID=735&HotelID=705539&bid=15&cid=5&did=153018929_Udon+noodle+Tsuru+to+Kame",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-kokoro-ibusuki": [
+  {
+   "file": "assets/photos/kokoro-ibusuki-photo.jpg",
+   "small": "assets/photos/kokoro-ibusuki-photo-s.jpg",
+   "title": "指宿こころの宿 外観",
+   "page": "http://kagobura.net",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/kokoro-ibusuki-photo2.jpg",
+   "small": "assets/photos/kokoro-ibusuki-photo2-s.jpg",
+   "title": "指宿こころの宿 全景",
+   "page": "https://www.jtb.co.jp/kokunai-hotel/htl/8621A08/plan/?hotellistsort=review&room=1&roomassign=m2&dateunspecified=1&staynight=1&traveldays=2&area=46&tycode=onsn_80&suggestkeyword=%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C&multiarea=46",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/kokoro-ibusuki-photo3.jpg",
+   "small": "assets/photos/kokoro-ibusuki-photo3-s.jpg",
+   "title": "指宿こころの宿 夜景",
+   "page": "https://kagoshima.onpara.jp/special/award_2025/",
+   "author": "",
+   "license": ""
+  }
  ]
 }
