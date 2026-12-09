@@ -886,7 +886,9 @@ window.CANDS = [
     "time": "所要 約40分",
     "sources": ["tk-nakachaya", "tk-sakurajima-fun"],
     "photo": "sakurajima-view"
-  },
+  ,
+ "voices": [{"src": "4travel-nakachaya", "text": "霧島市福山町にある展望公園で、桜島の景色が一望できます。鹿児島湾と桜島の景色が美しく、晴れた日にはお勧めの絶景スポットです。"}]
+},
   {
     "id": "plarail-gh",
     "cat": "hotel",
@@ -1539,7 +1541,10 @@ window.CANDS = [
       "tk-skindive"
     ],
     "photo": "sea-turtle"
-  },
+  ,
+ "ratings": [{"count": 3, "score": 5.0, "src": "Googleマップ"}],
+ "voices": [{"src": "apese-skindive", "text": "与論島最終日にて午前中、海中神殿のツアーをお願いしました。結論とても楽しくとても有意義な時間でした！！"}]
+},
   {
     "id": "surf-miyazaki",
     "cat": "spot",
@@ -1593,7 +1598,10 @@ window.CANDS = [
       "tk-buggy"
     ],
     "photo": "atv-buggy"
-  },
+  ,
+ "ratings": [{"count": 150, "score": 4.2, "src": "じゃらん"}],
+ "voices": [{"src": "jalan-aso-buggy-rvw", "text": "阿蘇の大自然をバキーで走るなんて行って乗って風を感じる経験。ワオーの連続でした。"}]
+},
   {
     "id": "forest-adv",
     "cat": "spot",
@@ -1619,7 +1627,10 @@ window.CANDS = [
       "tk-forest-adv"
     ],
     "photo": "zipline"
-  },
+  ,
+ "ratings": [{"count": 52, "score": 4.8, "src": "Googleマップ"}],
+ "voices": [{"src": "apese-forest-adv", "text": "8歳の息子と来ました☺️自然の中で親子して汗を流しました💦スタッフも丁寧に教えてくれるので心配無く楽しめました✨"}]
+},
   {
     "id": "sakurajima-guide",
     "cat": "spot",
@@ -3883,5 +3894,9 @@ window.CSRC = {
  "jalan-phoenix-rvw": {"author": "なおりん", "title": "道の駅 フェニックスのクチコミ一覧 - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_45201aa1032043640/kuchikomi/page_2/"},
  "hotpepper-seraku-rvw": {"author": "あらた", "title": "世楽 セイラの口コミ | ホットペッパーグルメ", "type": "web", "url": "https://www.hotpepper.jp/strJ004470451/report/detail_om0033733677_rn20261110A02686/"},
  "tabelog-sogen-rvw": {"author": "食いしん坊公務員", "title": "炭火串処 そうげん（宗玄）の口コミ - 食べログ", "type": "web", "url": "https://tabelog.com/miyazaki/A4501/A450101/45004688/dtlrvwlst/B518535819/"},
- "yahoo-kura-ramen": {"author": "Yahoo!マップ", "title": "黒豚ラーメン蔵 - Yahoo!マップ", "type": "web", "url": "https://map.yahoo.co.jp/v3/place/GI3yqYyKruM"}
+ "yahoo-kura-ramen": {"author": "Yahoo!マップ", "title": "黒豚ラーメン蔵 - Yahoo!マップ", "type": "web", "url": "https://map.yahoo.co.jp/v3/place/GI3yqYyKruM"},
+ "4travel-nakachaya": {"author": "フォートラベル", "title": "中茶屋公園 クチコミ・アクセス・周辺情報｜フォートラベル", "type": "web", "url": "https://4travel.jp/dm_shisetsu/11362640"},
+ "apese-forest-adv": {"author": "グルコミ", "title": "フォレストアドベンチャー・吹上浜 - グルコミ", "type": "web", "url": "https://apese.net/?id=10730429"},
+ "apese-skindive": {"author": "グルコミ", "title": "スキンダイブ与論 - グルコミ", "type": "web", "url": "https://apese.net/?id=5624638"},
+ "jalan-aso-buggy-rvw": {"author": "やまんば", "title": "阿蘇を体感するならバキー - 阿蘇ネイチャーランドのクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_43422ca3370051120/kuchikomi/0005924536/"}
 };
