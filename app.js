@@ -376,15 +376,19 @@ function renderPlan() {
     <div class="link">${I.plane}</div>
     <div class="stop"><span class="dot"></span><span class="lbl">東京</span></div></div>`;
 
+  const decidedH = (h) => { const c = candOf(h, true); return !c || (pickOf(c.id).st || '') === 'go'; };
+  const decidedHotels = d.hotels.filter(decidedH);
   const hotelsBy = cities.map((c) => {
-    const hs = d.hotels.filter((h) => h.city === c).sort((a, b) => (b.fav ? 1 : 0) - (a.fav ? 1 : 0));
+    const hs = decidedHotels.filter((h) => h.city === c).sort((a, b) => (b.fav ? 1 : 0) - (a.fav ? 1 : 0));
     if (!hs.length) return '';
     return `<div class="sub" style="--c:${cityColor(c)}"><i></i>${esc(c)} · ${nightsOf(c)}泊</div>
       <div class="cards hotels">${hs.map(hotelCard).join('')}</div>`;
   }).join('');
-  const others = d.hotels.filter((h) => !cities.includes(h.city));
+  const others = decidedHotels.filter((h) => !cities.includes(h.city));
 
-  const spots = d.spots.map((s) => {
+  const decidedS = (s) => { const c = candOf(s); if (!c) return true; if ((pickOf(c.id).st || '') === 'go') return true; return d.days.some((dy) => dy.items.some((it) => it.cand === c.id)); };
+  const decidedSpots = d.spots.filter(decidedS);
+  const spots = decidedSpots.map((s) => {
     const p = placeOf(s);
     return `<article class="card" data-act="open" data-kind="spot" data-id="${esc(s.id)}">
       ${carousel(s.name, p, '(min-width:720px) 220px, 50vw')}${edbar('spot', s.id)}
@@ -418,14 +422,20 @@ function renderPlan() {
       <div style="font-size:12px;color:#5A6577;margin-top:4px;line-height:1.6">まだ確定ではないルート案。本体＋屋久島＋奄美の行程と、迷っている点</div>
       <div style="font-size:12px;font-weight:700;margin-top:6px;color:#C73E2C">開く →</div></a>
   </div></section>
-  <section class="blk" id="hotels"><div class="h2row"><h2>ホテル</h2><small>1人あたり</small></div>
-    ${hotelsBy}${others.length ? `<div class="cards hotels">${others.map(hotelCard).join('')}</div>` : ''}
+  <section class="blk" id="flow"><div class="flow">
+    <button data-act="tab" data-tab="review"><b>${CANDS.length}</b><span>候補</span></button><i>→</i>
+    <button data-act="goto-review" data-f="go"><b>${CANDS.filter((c) => (pickOf(c.id).st || '') === 'go').length}</b><span>採用</span></button><i>→</i>
+    <button data-act="tab" data-tab="shiori"><b>${d.days.filter((dy) => dy.items.length).length}</b><span>しおり日数</span></button>
+  </div><p class="flow-cap">検討で決める → ここに決まったものだけが並ぶ → しおりで日にちへ</p></section>
+
+  <section class="blk" id="hotels"><div class="h2row"><h2>ホテル</h2><small>決まった宿だけ · 1人あたり</small></div>
+    ${decidedHotels.length ? `${hotelsBy}${others.length ? `<div class="cards hotels">${others.map(hotelCard).join('')}</div>` : ''}` : `<div class="empty-go"><p>まだ決まっていません</p><button data-act="goto-review" data-k="hotel">検討で宿を決める →</button></div>`}
     ${addbtn('hotel', 'ホテルを追加')}
     <div class="sum"><span>本命の合計</span><b>${yen(favTotal(d))}<small style="font-size:12px;color:var(--mute)">/人</small></b></div>
   </section>
 
-  <section class="blk" id="spots"><div class="h2row"><h2>スポット</h2><small>${d.spots.length}か所</small></div>
-    <div class="cards two">${spots}</div>${addbtn('spot', 'スポットを追加')}</section>
+  <section class="blk" id="spots"><div class="h2row"><h2>スポット</h2><small>行くと決めたもの · ${decidedSpots.length}か所</small></div>
+    ${decidedSpots.length ? `<div class="cards two">${spots}</div>` : `<div class="empty-go"><p>まだ決まっていません</p><button data-act="goto-review" data-k="spot">検討で行く場所を決める →</button></div>`}${addbtn('spot', 'スポットを追加')}</section>
 
   <section class="blk" id="flights"><div class="h2row"><h2>フライト</h2></div>
     <div class="tickets">${flights}</div>${addbtn('flight', 'フライトを追加')}</section>
@@ -1825,6 +1835,7 @@ document.addEventListener('click', (e) => {
   }
   if (a === 'day-map') return dayMap();
   if (a === 'rv-cat') { S.rcat = el.dataset.k; S.rfilter = 'all'; buzz(); return render(); }
+  if (a === 'goto-review') { if (el.dataset.k) { S.rcat = el.dataset.k; S.rfilter = 'all'; } if (el.dataset.f) S.rfilter = el.dataset.f; buzz(); return setTab('review'); }
   if (a === 'rv-open' || a === 'rv-open-c') { if (e.target.closest('.nav')) return; if (a === 'rv-open-c') closeSheet(); return openCand(el.dataset.id); }
   if (a === 'rv-cmp') { buzz(); return openCompare(el.dataset.city); }
   if (a === 'rv-st') { const id = el.dataset.id, st = el.dataset.st, cur = pickOf(id).st || ''; if (st === cur) return; if (st === 'go') return adoptFromList(id); if (!st || cur === 'go') { if (cur === 'go' && st === 'no') { unpick(id, ''); reject(id); return toast('見送りにしました（しおりからも外しました）'); } return unpick(id); } reject(id); return toast('見送りにしました'); }

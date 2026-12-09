@@ -1147,3 +1147,13 @@ body.sw-peek #sw { z-index: 55; }
 .memo-sync .dot { width: 8px; height: 8px; border-radius: 50%; background: currentColor; flex: none; }
 .memo-sync.saving .dot { animation: pulse 1s infinite; }
 .memo-scroll { overflow-y: auto; max-height: 58vh; }
+
+.flow { display: flex; align-items: stretch; gap: 8px; }
+.flow button { flex: 1; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 10px 4px; display: flex; flex-direction: column; align-items: center; gap: 1px; cursor: pointer; font: inherit; color: var(--ink); box-shadow: var(--shadow); }
+.flow button b { font-size: 20px; font-weight: 800; }
+.flow button span { font-size: 11px; color: var(--mute); font-weight: 700; }
+.flow i { align-self: center; color: var(--mute); font-style: normal; font-weight: 800; }
+.flow-cap { margin-top: 9px; font-size: 11.5px; color: var(--mute); text-align: center; }
+.empty-go { border: 1.5px dashed rgba(30,43,74,.3); border-radius: 14px; padding: 18px 14px; text-align: center; }
+.empty-go p { color: var(--mute); font-size: 13px; font-weight: 700; margin-bottom: 10px; }
+.empty-go button { background: var(--ink); color: #fff; border: none; border-radius: 999px; padding: 9px 18px; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
