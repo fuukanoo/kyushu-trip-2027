@@ -2030,6 +2030,8 @@ window.CANDS = [
  "sources": [
   "tk-umami"
  ]
+,
+ "ratings": [{"count": 78, "score": 4.2, "src": "Googleマップ"}]
 },
 {
  "id": "choji-matsuyama",
@@ -2240,6 +2242,9 @@ window.CANDS = [
  "sources": [
   "tk-senberoya"
  ]
+,
+ "ratings": [{"count": 7, "score": 3.31, "src": "食べログ"}, {"count": 7, "score": 4.7, "src": "Googleマップ"}],
+ "voices": [{"src": "yahoo-senberoya", "text": "これぞ完璧なるせんべろ。お酒3杯とアテ一品"}]
 },
 {
  "id": "shochu-roka",
@@ -2552,6 +2557,8 @@ window.CANDS = [
    "src": "tk-michishirube"
   }
  ]
+,
+ "ratings": [{"count": 990, "score": 4.5, "src": "Googleマップ"}]
 },
 {
  "id": "enjoy-yatai",
@@ -2762,6 +2769,8 @@ window.CANDS = [
    "src": "tk-shukaku"
   }
  ]
+,
+ "ratings": [{"count": 189, "score": 4.6, "src": "Googleマップ"}, {"count": 21, "score": 4.06, "src": "Yahoo!マップ"}]
 },
 {
  "id": "kokutei",
@@ -2893,6 +2902,8 @@ window.CANDS = [
  "sources": [
   "tk-kichi"
  ]
+,
+ "ratings": [{"count": 4, "score": 4.5, "src": "Googleマップ"}]
 },
 {
  "id": "makishi-market",
@@ -3749,5 +3760,6 @@ window.CSRC = {
  "jalan-mangrove-chaya-rvw": {"author": "shiro", "title": "マングローブ茶屋のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_guide000000185784/kuchikomi/0005859307/"},
  "jalan-yoron-bbc-rvw": {"author": "み", "title": "ウミガメ - ヨロン島ビーチボーイクラブのクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_guide000000200191/kuchikomi/0005681613/"},
  "jalan-yurigahama": {"author": "じゃらんnet", "title": "百合ヶ浜 アクセス・営業時間・料金情報 - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_46535ab2052043768/"},
- "jalan-yurigahama-rvw": {"author": "yasuaki", "title": "360度絶景の露天風呂 - 百合ヶ浜のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_46535ab2052043768/kuchikomi/0005043920/"}
+ "jalan-yurigahama-rvw": {"author": "yasuaki", "title": "360度絶景の露天風呂 - 百合ヶ浜のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_46535ab2052043768/kuchikomi/0005043920/"},
+ "yahoo-senberoya": {"author": "Yahoo!マップ", "title": "せんべろ屋 - 宮崎市中央通/居酒屋 | Yahoo!マップ", "type": "web", "url": "https://map.yahoo.co.jp/v3/place/KQrOFIaiP3c"}
 };
