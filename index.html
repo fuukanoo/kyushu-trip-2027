@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,500;9..40,700&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="style.css?v=1210d">
+<link rel="stylesheet" href="style.css?v=1210e">
 <script>try{if(localStorage.getItem('kyushu-gate-v1'))document.documentElement.classList.add('unlocked')}catch(e){}</script>
 </head>
 <body>
@@ -33,7 +33,6 @@
     <button role="tab" data-act="tab" data-tab="plan" aria-selected="true">計画</button>
     <button role="tab" data-act="tab" data-tab="review" aria-selected="false">検討</button>
     <button role="tab" data-act="tab" data-tab="shiori" aria-selected="false">しおり</button>
-    <button role="tab" data-act="tab" data-tab="memo" aria-selected="false">メモ</button>
   </div>
   <button class="fx-btn" id="fx-btn" data-act="fx" aria-label="通貨換算（円にすると）"></button>
   <a href="flights.html" style="align-self:center;margin-left:8px;padding:7px 14px;border-radius:999px;font-size:12.5px;font-weight:800;text-decoration:none;white-space:nowrap;background:#22304A;color:#F5EFE2">✈ 飛行機</a>
@@ -57,6 +56,7 @@
 </div>
 
 <button class="fab" id="fab-edit" data-act="toggle-edit" aria-label="編集"></button>
+<button class="fab" id="fab-memo" data-act="memo-open" aria-label="メモを開く">✎ メモ</button>
 <a class="fab" id="fab-walica" target="_blank" rel="noopener"></a>
 <div id="toast" role="status"></div>
 <div id="sheet" hidden></div>
@@ -72,7 +72,7 @@
 <script src="guide.js?v=1209c"></script>
 <script src="research.js?v=1209i"></script>
 <script src="weather.js?v=1209c"></script>
-<script src="app.js?v=1210d" defer></script>
+<script src="app.js?v=1210e" defer></script>
 <script src="decide.js?v=1209g" defer></script>
 </body>
 </html>

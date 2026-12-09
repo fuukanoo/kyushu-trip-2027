@@ -52,19 +52,18 @@ img { display: block; }
 .top::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--line); opacity: 0; transition: opacity .2s; }
 .top.scrolled::after { opacity: 1; }
 .seg {
-  position: relative; display: grid; grid-template-columns: repeat(4, 1fr);
-  background: rgba(30, 43, 74, .07); border-radius: 999px; padding: 4px; width: min(400px, 100%);
+  position: relative; display: grid; grid-template-columns: repeat(3, 1fr);
+  background: rgba(30, 43, 74, .07); border-radius: 999px; padding: 4px; width: min(320px, 100%);
 }
 .seg button { position: relative; z-index: 1; height: 38px; border-radius: 999px; font-weight: 700; font-size: 15px; color: var(--ink-2); transition: color .25s var(--ease); }
 .seg button[aria-selected="true"] { color: var(--ink); font-weight: 800; }
 .seg .thumb {
-  position: absolute; top: 4px; bottom: 4px; left: 4px; width: calc((100% - 8px) / 4);
+  position: absolute; top: 4px; bottom: 4px; left: 4px; width: calc((100% - 8px) / 3);
   background: var(--card); border-radius: 999px; box-shadow: 0 1px 3px rgba(30,43,74,.14), 0 4px 10px rgba(30,43,74,.06);
   transition: transform .45s var(--spring);
 }
 .seg[data-tab="review"] .thumb { transform: translateX(100%); }
 .seg[data-tab="shiori"] .thumb { transform: translateX(200%); }
-.seg[data-tab="memo"] .thumb { transform: translateX(300%); }
 .sync { position: absolute; right: 18px; top: calc(env(safe-area-inset-top, 0px) + 27px); width: 8px; height: 8px; border-radius: 50%; background: var(--teal); opacity: .5; transition: background .2s; }
 .sync.saving { background: var(--gold); opacity: 1; animation: pulse 1s infinite; }
 .sync.off { background: var(--mute); }
@@ -728,7 +727,7 @@ html.ap-on body { overflow: hidden; }
 .pp-flows .flow-cta { margin: 0; }
 .st-more { grid-column: 1 / -1; position: relative; z-index: 1; margin-top: 10px; }
 .st-more .verdict, .st-more .cmp { margin-top: 0; }
-@media (max-width: 480px) { .seg { width: min(340px, calc(100% - 104px)); } .seg button { font-size: 13.5px; } }
+@media (max-width: 480px) { .seg { width: min(320px, calc(100% - 104px)); } }
 
 /* ============ 検討（FOLLOWUP-7）手本: Airbnb ウィッシュリスト＋Notion のステータス ============ */
 .rv-cats { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin: 0 -2px 4px; padding: 2px; }
@@ -1141,3 +1140,10 @@ body.sw-peek #sw { z-index: 55; }
 .memo-add { width: 100%; height: 50px; border: 1.5px dashed rgba(30,43,74,.35); border-radius: 14px; background: rgba(30,43,74,.04); color: var(--ink); font: inherit; font-weight: 700; font-size: 14.5px; cursor: pointer; }
 .memo-add:active { transform: scale(.98); }
 .memo-doc { display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 14px; font-size: 12.5px; font-weight: 600; color: var(--ink-2); text-decoration: none; }
+
+#fab-memo { right: 16px; bottom: calc(var(--safe-b) + 82px); background: var(--ink); color: #fff; border: none; cursor: pointer; font: inherit; }
+.memo-sync { display: flex; align-items: center; gap: 7px; font-size: 12.5px; font-weight: 700; color: var(--teal); background: rgba(46,125,112,.09); border-radius: 10px; padding: 8px 12px; margin-bottom: 12px; }
+.memo-sync.saving { color: #8A6D1F; background: rgba(201,162,39,.13); }
+.memo-sync .dot { width: 8px; height: 8px; border-radius: 50%; background: currentColor; flex: none; }
+.memo-sync.saving .dot { animation: pulse 1s infinite; }
+.memo-scroll { overflow-y: auto; max-height: 58vh; }

@@ -663,14 +663,13 @@ ${label}`;
 function render(dir) {
   const main = $('#main');
   const y = window.scrollY;
-  main.innerHTML = S.tab === 'plan' ? renderPlan() : S.tab === 'review' ? renderReview() : S.tab === 'memo' ? renderMemo() : renderShiori();
+  main.innerHTML = S.tab === 'plan' ? renderPlan() : S.tab === 'review' ? renderReview() : renderShiori();
   if (dir) { const v = main.firstElementChild; if (dir < 0) v.classList.add('left'); } else main.firstElementChild.style.animation = 'none';
   if (!dir) window.scrollTo(0, y);
   $('#seg').dataset.tab = S.tab;
   document.querySelectorAll('#seg button').forEach((b) => b.setAttribute('aria-selected', b.dataset.tab === S.tab));
   $('#fab-walica').href = S.data.walica; $('#pn-walica').href = S.data.walica;
   bindCarousels();
-  if (S.tab === 'memo') wireMemo();
   // 開いている詳細・空港モードも最新のデータで描き直す
   if (S.ctx && S.ctx.flight) { const f = S.data.flights.find((x) => x.id === S.ctx.flight); if (f) { const st = $('#pn-body').scrollTop; $('#pn-body').innerHTML = flightBody(f); $('#pn-body').scrollTop = st; } else closePanel(); }
   if (S.ctx && S.ctx.flow) { const fl = flowOf(S.ctx.flow); if (fl) { const st = $('#pn-body').scrollTop; $('#pn-body').innerHTML = flowBody(fl); $('#pn-body').scrollTop = st; } }
@@ -695,10 +694,9 @@ function bindCarousels() {
 /* ================= メモ ================= */
 let memoTimer = null;
 function memoWhen(ts) { if (!ts) return ''; const d = new Date(ts); return (d.getMonth() + 1) + '/' + d.getDate() + ' ' + String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0'); }
-function renderMemo() {
+function memoCardsHTML() {
   const ms = S.data.memos || [];
-  return `<div class="view">
-    <section class="blk"><div class="h2row"><h2>メモ</h2><span class="memo-head-sub">書いたら自動で保存・共有されます</span></div>
+  return `
     ${ms.map((m) => `<div class="memo-card" data-mid="${esc(m.id)}">
       <input class="memo-title" type="text" placeholder="タイトル" value="${esc(m.title || '')}">
       <textarea class="memo-body" placeholder="メモを書く…">${esc(m.body || '')}</textarea>
@@ -706,17 +704,31 @@ function renderMemo() {
       <button class="memo-del" data-mid="${esc(m.id)}">削除</button></div>
     </div>`).join('')}
     <button class="memo-add" id="memo-add">＋ メモを追加</button>
-    ${S.data.memoDoc ? `<a class="memo-doc" href="${esc(S.data.memoDoc)}" target="_blank" rel="noopener">✎ 大きな資料は Googleドキュメントで開く</a>` : ''}
-    </section>
-  </div>`;
+    ${S.data.memoDoc ? `<a class="memo-doc" href="${esc(S.data.memoDoc)}" target="_blank" rel="noopener">✎ 大きな資料は Googleドキュメントで開く</a>` : ''}`;
+}
+function memoSyncLabel() {
+  const el = $('#memo-sync'); if (!el) return;
+  const last = Math.max(0, ...(S.data.memos || []).map((m) => m.updatedAt || 0));
+  el.classList.remove('saving');
+  el.innerHTML = '<span class="dot"></span>✓ 2人に共有されています' + (last ? '（最終更新 ' + memoWhen(last) + '）' : '');
+}
+function openMemo() {
+  const sh = $('#sheet');
+  sh.innerHTML = `<div class="sh"><div class="cmp-h"><h3>✎ メモ</h3><button class="iconbtn" data-act="sheet-close" aria-label="閉じる">${I.x}</button></div>
+    <div class="memo-sync" id="memo-sync"></div>
+    <div class="memo-scroll">${memoCardsHTML()}</div></div>`;
+  sh.hidden = false;
+  memoSyncLabel();
+  wireMemo();
 }
 async function saveMemos() {
   setSync('saving');
+  const el = $('#memo-sync'); if (el) { el.classList.add('saving'); el.innerHTML = '<span class="dot"></span>保存中…'; }
   try {
     const latest = normalize(await store.load());
     latest.memos = S.data.memos; latest.updatedAt = Date.now();
-    await store.save(latest); S.data = latest; cache(); setSync('ok');
-  } catch (e) { console.error(e); setSync('off'); toast('メモを保存できませんでした', true); }
+    await store.save(latest); S.data = latest; cache(); setSync('ok'); memoSyncLabel();
+  } catch (e) { console.error(e); setSync('off'); toast('メモを保存できませんでした', true); memoSyncLabel(); }
 }
 function wireMemo() {
   document.querySelectorAll('.memo-card').forEach((card) => {
@@ -732,20 +744,20 @@ function wireMemo() {
     const del = card.querySelector('.memo-del');
     del.addEventListener('click', () => {
       if (!del.classList.contains('armed')) { del.classList.add('armed'); del.textContent = 'もう一度押すと削除'; setTimeout(() => { del.classList.remove('armed'); del.textContent = '削除'; }, 2600); return; }
-      S.data.memos = S.data.memos.filter((x) => x.id !== id); saveMemos(); render();
+      S.data.memos = S.data.memos.filter((x) => x.id !== id); saveMemos(); openMemo();
     });
   });
   const add = $('#memo-add');
   if (add) add.addEventListener('click', () => {
     const m = { id: uid(), title: '', body: '', updatedAt: Date.now() };
-    (S.data.memos = S.data.memos || []).push(m); saveMemos(); render();
+    (S.data.memos = S.data.memos || []).push(m); saveMemos(); openMemo();
     setTimeout(() => { const el = document.querySelector('.memo-card[data-mid="' + m.id + '"] .memo-title'); if (el) el.focus(); }, 60);
   });
 }
 
 function setTab(tab, push = true) {
   if (tab === S.tab) return;
-  const TO = { plan: 0, review: 1, shiori: 2, memo: 3 };
+  const TO = { plan: 0, review: 1, shiori: 2 };
   const dir = TO[tab] > TO[S.tab] ? 1 : -1;
   S.tab = tab; buzz();
   render(dir);
@@ -1841,6 +1853,7 @@ document.addEventListener('click', (e) => {
   if (a === 'add') return openForm(el.dataset.kind, null, el.dataset.day);
   if (a === 'del') return armDelete(el);
   if (a === 'sheet-close') return closeSheet();
+  if (a === 'memo-open') return openMemo();
   if (a === 'opt') {
     const g = el.parentElement;
     if (g.dataset.bool) el.setAttribute('aria-pressed', el.getAttribute('aria-pressed') !== 'true');
@@ -1953,7 +1966,7 @@ async function boot() {
   // 初期タブ: URL > 旅行中なら今日のしおり > 計画
   const [h, hd] = location.hash.slice(1).split('/');
   const t = todayStr();
-  if (h === 'shiori' || h === 'plan' || h === 'review' || h === 'memo') { S.tab = h; if (hd) S.day = hd; } else if (t >= S.data.trip.start && t <= S.data.trip.end) S.tab = 'shiori';
+  if (h === 'shiori' || h === 'plan' || h === 'review') { S.tab = h; if (hd) S.day = hd; } else if (h === 'memo') { setTimeout(openMemo, 350); } else if (t >= S.data.trip.start && t <= S.data.trip.end) S.tab = 'shiori';
   render();
   // 為替: 起動時に1回取り直す（ストアの応答を待たずに並行で。取れたら円表示を描き直す。取れなければ保存済みレートのまま）
   loadFx(true).then((fx) => { if (fx.live && $('#sheet').hidden) render(); });
