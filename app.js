@@ -1535,7 +1535,7 @@ function candPlace(c) {
 function candOf(it, hotel) {
   if (!it) return null;
   if (it.cand && CAND_BY[it.cand]) return CAND_BY[it.cand];
-  const byName = CANDS.find((x) => x.name === it.name && (hotel ? x.cat === 'hotel' : x.cat !== 'hotel'));
+  const byName = CANDS.find((x) => x.name === it.name);
   if (byName) return byName;
   const lib = libPlace(it.name); if (!lib) return null;
   const order = hotel ? ['hotel'] : ['spot', 'food'];
@@ -1975,7 +1975,7 @@ async function boot() {
   renderFab();
   S.data = normalize(cached() || JSON.parse(JSON.stringify(window.SEED)));
   // 写真クレジット
-  try { S.credits = await (await fetch('assets/photos/credits.json')).json(); } catch (e) { S.credits = {}; }
+  try { S.credits = await (await fetch('assets/photos/credits.json', { cache: 'no-store' })).json(); } catch (e) { S.credits = {}; }
   // 初期タブ: URL > 旅行中なら今日のしおり > 計画
   const [h, hd] = location.hash.slice(1).split('/');
   const t = todayStr();
