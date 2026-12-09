@@ -2296,5 +2296,101 @@
    "author": "",
    "license": ""
   }
+ ],
+ "c-chabana-kaigan": [
+  {
+   "file": "assets/photos/chabana-kaigan-photo.jpg",
+   "small": "assets/photos/chabana-kaigan-photo-s.jpg",
+   "title": "茶花海岸 ビーチ全景",
+   "page": "https://ameblo.jp/original-travel-map/entry-12956115592.html",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/chabana-kaigan-photo2.jpg",
+   "small": "assets/photos/chabana-kaigan-photo2-s.jpg",
+   "title": "茶花海岸 湾の眺め",
+   "page": "https://ameblo.jp/original-travel-map/entry-12956115592.html",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/chabana-kaigan-photo3.jpg",
+   "small": "assets/photos/chabana-kaigan-photo3-s.jpg",
+   "title": "茶花海岸 海沿いの道",
+   "page": "https://ameblo.jp/original-travel-map/entry-12956115592.html",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-southern-cross": [
+  {
+   "file": "assets/photos/southern-cross-photo.jpg",
+   "small": "assets/photos/southern-cross-photo-s.jpg",
+   "title": "サザンクロスセンター 入口",
+   "page": "https://4travel.jp/travelogue/12020781",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/southern-cross-photo2.jpg",
+   "small": "assets/photos/southern-cross-photo2-s.jpg",
+   "title": "サザンクロスセンター 夕景",
+   "page": "https://ameblo.jp/original-travel-map/entry-12957071363.html",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/southern-cross-photo3.jpg",
+   "small": "assets/photos/southern-cross-photo3-s.jpg",
+   "title": "サザンクロスセンター 展望塔",
+   "page": "https://www.wbf.co.jp/kyushu/yoron/",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-hyokin": [
+  {
+   "file": "assets/photos/hyokin-photo.jpg",
+   "small": "assets/photos/hyokin-photo-s.jpg",
+   "title": "居酒屋ひょうきん 店頭",
+   "page": "https://tabicoffret.com/article/80870/",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/hyokin-photo2.jpg",
+   "small": "assets/photos/hyokin-photo2-s.jpg",
+   "title": "ひょうきん カウンター",
+   "page": "https://tabelog.com/kagoshima/C46535/rstLst/cond03-02-00/?sk=%E9%A3%9B%E9%A8%A8%20%E5%AF%8C%E5%B1%B1%E7%9C%8C%E5%AF%8C%E5%B1%B1%E5%B8%82",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-ichoki-villa": [
+  {
+   "file": "assets/photos/ichoki-villa-photo.jpg",
+   "small": "assets/photos/ichoki-villa-photo-s.jpg",
+   "title": "イチョーキヴィラ コテージ群",
+   "page": "https://www.mapple.net/region/a0705011400/hotel/",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/ichoki-villa-photo2.jpg",
+   "small": "assets/photos/ichoki-villa-photo2-s.jpg",
+   "title": "イチョーキヴィラ 客室棟",
+   "page": "https://www.jtb.co.jp/kokunai-hotel/htl/8635A12/review/",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/ichoki-villa-photo3.jpg",
+   "small": "assets/photos/ichoki-villa-photo3-s.jpg",
+   "title": "イチョーキヴィラ 敷地",
+   "page": "https://www.rurubu.travel/cottagemp/region/japan/kagoshima",
+   "author": "",
+   "license": ""
+  }
  ]
 }
