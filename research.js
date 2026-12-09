@@ -442,7 +442,10 @@ window.CANDS = [
     "fit": ["宮崎エリアへの迅速な着発", "空港内での名物料理や特産品購入"],
     "cautions": ["混雑時間帯は駐車場や搭乗手続きに時間を要する"],
     "time": "所要 約45分"
-  },
+  ,
+ "ratings": [{"count": 328, "score": 4.04, "src": "フォートラベル"}, {"count": 3451, "score": 4.1, "src": "Googleマップ"}],
+ "voices": [{"src": "4travel-miyazaki-airport", "text": "小じんまりとしたローカル空港ゆえに迷わない！"}]
+},
   {
     "id": "ogura",
     "cat": "food",
@@ -710,7 +713,10 @@ window.CANDS = [
       "tk-dondon"
     ],
     "photo": "ijuuin-ramen"
-  },
+  ,
+ "ratings": [{"count": 8, "score": 3.03, "src": "Yahoo!マップ"}],
+ "voices": [{"src": "yahoo-dondon", "text": "ドライブイン的なラーメン屋さんのいで立ち。行かない選択は無い。"}]
+},
   {
     "id": "kokoro-amami",
     "cat": "food",
@@ -862,7 +868,10 @@ window.CANDS = [
       "tk-kokusai-3"
     ],
     "photo": "kokusai-dori"
-  },
+  ,
+ "ratings": [{"count": 5057, "score": 4.1, "src": "じゃらん"}, {"count": 1434, "score": 4.2, "src": "Googleマップ"}],
+ "voices": [{"src": "jalan-kokusai-rvw", "text": "沖縄市内の一番有名かつ大きな通りです。お土産物屋さんや、雑貨屋さん、飲食店など、ここに来れば大体のものが揃います。"}]
+},
   {
     "id": "nakachaya",
     "cat": "spot",
@@ -1656,7 +1665,10 @@ window.CANDS = [
       "tk-sakurajima-fun"
     ],
     "photo": "sakurajima-ferry"
-  }
+  ,
+ "ratings": [{"count": 2312, "score": 4.3, "src": "じゃらん"}],
+ "voices": [{"src": "jalan-sakurajima-rvw", "text": "フェリーですぐに桜島に到着。徒歩圏で行きやすいスポットとして、桜島ビジターセンターでは、火山の成り立ちや防災を学べるし"}]
+}
 ,
 {
  "id": "shimasoba",
@@ -2705,6 +2717,9 @@ window.CANDS = [
  "sources": [
   "tk-enjoy"
  ]
+,
+ "ratings": [{"count": 28, "score": 4.8, "src": "Googleマップ"}],
+ "voices": [{"src": "kyt-enjoy", "text": "どちらもしっかりと存在感がある中、ゆずの爽やかな香りも口の中に広がって、飲みやすい一杯でした！"}]
 },
 {
  "id": "panakin",
@@ -3914,5 +3929,10 @@ window.CSRC = {
  "apese-area13": {"author": "グルコミ", "title": "アミューズメントバー エリア13鹿児島店 - グルコミ", "type": "web", "url": "https://apese.net/?id=10244115"},
  "blog-blossom": {"author": "那覇で食べ飲み日記２", "title": "寿司の食べられるＢａｒ ＢＬＯＳＳＯＭ〈ブロッサム〉", "type": "blog", "url": "https://hachi1967.ti-da.net/e12842006.html"},
  "hotpepper-minatohare": {"author": "てるぼうず", "title": "日南海鮮とちきん南蛮 みなと晴れの口コミ | ホットペッパーグルメ", "type": "web", "url": "https://www.hotpepper.jp/strJ004660214/report/"},
- "tabelog-ocean-rvw": {"author": "Ash1000", "title": "『再訪問』by Ash1000 : オーシャングッドテーブル 久茂地 - 食べログ", "type": "web", "url": "https://tabelog.com/okinawa/A4701/A470101/47033615/dtlrvwlst/B517196755/"}
+ "tabelog-ocean-rvw": {"author": "Ash1000", "title": "『再訪問』by Ash1000 : オーシャングッドテーブル 久茂地 - 食べログ", "type": "web", "url": "https://tabelog.com/okinawa/A4701/A470101/47033615/dtlrvwlst/B517196755/"},
+ "4travel-miyazaki-airport": {"author": "salsalady", "title": "宮崎空港 (宮崎ブーゲンビリア空港) クチコミ・アクセス・周辺情報｜フォートラベル", "type": "web", "url": "https://4travel.jp/dm_shisetsu/10603761"},
+ "jalan-kokusai-rvw": {"author": "やま", "title": "沖縄、国際通り！ - 国際通りのクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_47201aj2200024177/kuchikomi/0001116704/"},
+ "jalan-sakurajima-rvw": {"author": "サボりん", "title": "桜島のクチコミ一覧 - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_46302ab2010003929/kuchikomi/"},
+ "kyt-enjoy": {"author": "KYT鹿児島讀賣テレビ", "title": "かごしまソロ活 #215 EN-JOY(エンジョイ)", "type": "web", "url": "https://www.kyt-tv.com/sorokatsu/20250814-215/"},
+ "yahoo-dondon": {"author": "Yahoo!マップ", "title": "どんどんラーメン - Yahoo!マップ", "type": "web", "url": "https://map.yahoo.co.jp/v3/place/EXJNiYT6S2E"}
 };
