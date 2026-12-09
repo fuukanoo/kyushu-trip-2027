@@ -756,7 +756,10 @@ window.CANDS = [
     "time": "所要 約2時間",
     "sources": ["tk-yuri-1", "tk-yuri-2", "tk-yoron", "tk-yuri-snorkel", "tk-yuri-3"],
     "photo": "yurigahama"
-  },
+  ,
+ "ratings": [{"count": 123, "score": 4.6, "src": "じゃらん"}],
+ "voices": [{"src": "jalan-yurigahama-rvw", "text": "今までで一番のパウダービーチに海の透明度"}]
+},
   {
     "id": "kokusai-dori",
     "cat": "spot",
@@ -1403,7 +1406,10 @@ window.CANDS = [
       "tk-mangrove"
     ],
     "photo": "mangrove-canoe"
-  },
+  ,
+ "ratings": [{"count": 198, "score": 4.4, "src": "じゃらん"}, {"count": 275, "score": 4.58, "src": "VELTRA"}],
+ "voices": [{"src": "jalan-mangrove-chaya-rvw", "text": "川下りとマングローブカヌーの両方を楽しむことができ、奄美を満喫できました。ガイドさんも親切でした"}]
+},
   {
     "id": "umigame-snorkel",
     "cat": "spot",
@@ -1430,7 +1436,10 @@ window.CANDS = [
       "tk-umigame"
     ],
     "photo": "sea-turtle"
-  },
+  ,
+ "ratings": [{"count": 25, "score": 4.8, "src": "奄美ツアーズ"}, {"count": 13, "score": 4.7, "src": "じゃらん"}],
+ "voices": [{"src": "jalan-yoron-bbc-rvw", "text": "ちゃんとウミガメのお食事を間近で見れることができました"}]
+},
   {
     "id": "skindive-yoron",
     "cat": "spot",
@@ -1973,6 +1982,8 @@ window.CANDS = [
  "sources": [
   "tk-umami"
  ]
+,
+ "voices": [{"src": "4travel-sakaemachi", "text": "いや～ノスタルジー漂っていてとってもいい雰囲気。市場内の狭い路地には気楽に入れる屋台のような店がずらり"}]
 },
 {
  "id": "stand-umami",
@@ -3732,5 +3743,11 @@ window.CSRC = {
  "tabelog-komurasaki-rvw": {"author": "レブルおじさん", "title": "『洗練された老舗の鹿児島ラーメン』by レブルおじさん : こむらさき 天文館店 [食べログ]", "type": "web", "url": "https://tabelog.com/kagoshima/A4601/A460101/46000032/dtlrvwlst/B529479917/"},
  "tabelog-mekkemon-rvw": {"author": "717609", "title": "廻る寿司めっけもん ドルフィンポート店の口コミ by 717609 [食べログ]", "type": "web", "url": "https://tabelog.com/kagoshima/A4601/A460101/46014192/dtlrvwlst/B532789037/"},
  "tabelog-ogura": {"author": "食べログ", "title": "味のおぐら 本店 - 宮崎/洋食 | 食べログ", "type": "web", "url": "https://tabelog.com/miyazaki/A4501/A450101/45000012/"},
- "tabelog-ogura-rvw": {"author": "わっほいなべたろう", "title": "『これが本物か、、、想像を超える美味しさ』by わっほいなべたろう : 味のおぐら 本店 [食べログ]", "type": "web", "url": "https://tabelog.com/miyazaki/A4501/A450101/45000012/dtlrvwlst/B538309076/"}
+ "tabelog-ogura-rvw": {"author": "わっほいなべたろう", "title": "『これが本物か、、、想像を超える美味しさ』by わっほいなべたろう : 味のおぐら 本店 [食べログ]", "type": "web", "url": "https://tabelog.com/miyazaki/A4501/A450101/45000012/dtlrvwlst/B538309076/"},
+ "4travel-sakaemachi": {"author": "toshibaa45", "title": "『昭和～な飲み屋街』by toshibaa45｜栄町市場のクチコミ - フォートラベル", "type": "web", "url": "https://4travel.jp/dm_shisetsu_tips/14953776"},
+ "amamitour-yoron-snorkel": {"author": "奄美ツアーズ", "title": "百合ヶ浜とウミガメ遭遇率約95%の皆田海岸近海シュノーケリングツアー | 奄美ツアーズ", "type": "web", "url": "https://amami-tour.com/plan/yoron-snorkeling245"},
+ "jalan-mangrove-chaya-rvw": {"author": "shiro", "title": "マングローブ茶屋のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_guide000000185784/kuchikomi/0005859307/"},
+ "jalan-yoron-bbc-rvw": {"author": "み", "title": "ウミガメ - ヨロン島ビーチボーイクラブのクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_guide000000200191/kuchikomi/0005681613/"},
+ "jalan-yurigahama": {"author": "じゃらんnet", "title": "百合ヶ浜 アクセス・営業時間・料金情報 - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_46535ab2052043768/"},
+ "jalan-yurigahama-rvw": {"author": "yasuaki", "title": "360度絶景の露天風呂 - 百合ヶ浜のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_46535ab2052043768/kuchikomi/0005043920/"}
 };
