@@ -1540,6 +1540,14 @@ const stOfP = (who, id) => (picksOf(who)[id] || {}).st || '';
 const bothGo = (id) => stOfP('natsuki', id) === 'go' && stOfP('yudai', id) === 'go';
 const combSt = (id) => { const n = stOfP('natsuki', id), y = stOfP('yudai', id); if (n === 'go' && y === 'go') return 'match'; if (n === 'go' || y === 'go') return 'half'; if (n === 'no' && y === 'no') return 'no'; return ''; };
 function setPickIn(d, who, id, entry) { d.picksBy = d.picksBy || { natsuki: {}, yudai: {} }; d.picksBy[who] = d.picksBy[who] || {}; if (entry) d.picksBy[who][id] = entry; else delete d.picksBy[who][id]; }
+const TAG_RULES = [['せんべろ', ['せんべろ', 'センベロ']], ['ディープ', ['ディープ', '歓楽街', '下町']], ['地元民御用達', ['地元']], ['B級グルメ', ['B級']], ['ソウルフード', ['ソウルフード']], ['昭和レトロ', ['昭和', 'レトロ']], ['市場', ['市場']], ['商店街', ['商店街']], ['フェリー', ['フェリー']], ['温泉', ['温泉', '砂むし', '露天']], ['絶景', ['絶景', 'パノラマ', '一望']], ['無料', ['無料']], ['行列あり', ['行列', '待ち時間']], ['現金のみ', ['現金のみ']], ['地魚', ['地魚']], ['回転寿司', ['回転寿司']], ['郷土の味', ['郷土', '鶏飯', '冷や汁', 'チキン南蛮', '辛麺']], ['海の体験', ['シュノーケル', 'カヌー', 'ダイビング', 'サーフィン', 'スキンダイブ']], ['山の体験', ['縄文杉', 'トレッキング', '登山', 'バギー', 'ジップ']], ['神社', ['神社', '神宮']], ['離島', ['離島']], ['一棟貸し', ['一棟貸し']], ['ゲストハウス', ['ゲストハウス', 'ホステル']], ['駅近', ['駅近', '駅前', '駅直結', '駅から']], ['海が見える', ['オーシャンビュー', '海が見える']], ['立ち食い', ['立ち食い']], ['船内グルメ', ['船内']], ['要予約', ['予約必須', '要予約']], ['売り切れ注意', ['売り切れ']], ['大衆酒場', ['大衆酒場', '大衆食堂', '食堂']], ['屋台', ['屋台']], ['スナック', ['スナック']], ['バー街', ['バー街']]];
+function tagsOf(c) {
+  const out = [...(c.tags || [])];
+  const txt = [c.name, c.verdictLine || '', ...(c.fit || []), ...(c.cautions || [])].join(' ');
+  for (const [t, keys] of TAG_RULES) { if (out.length >= 5) break; if (!out.includes(t) && keys.some((k) => txt.includes(k))) out.push(t); }
+  return out.slice(0, 5);
+}
+const tagChips = (c) => { const ts = tagsOf(c); return ts.length ? `<p class="tagrow">${ts.map((t) => `<span class="tag">#${esc(t)}</span>`).join('')}</p>` : ''; };
 const duoChips = (c) => `<span class="duo">${PEOPLE.map(([k, nm]) => { const s = stOfP(k, c.id); return `<span class="pp ${s || 'yet'}${k === ME ? ' me' : ''}">${nm}<b>${s === 'go' ? '採用' : s === 'no' ? '見送り' : '未'}</b></span>`; }).join('')}</span>`;
 const candPh = (c) => (S.credits['c-' + c.id] ? 'c-' + c.id : (c.placeKey && S.credits[c.placeKey] ? c.placeKey : null));
 function candPlace(c) {
@@ -1584,7 +1592,7 @@ function candCard(c, mode) {
       <span class="vd" style="--c:${v.c}" title="${esc(v.t)}">${esc(c.verdict)}</span>
       ${originBadges(c) ? `<span class="rv-orgs">${originBadges(c)}</span>` : ''}
       ${combSt(c.id) === 'match' ? '<span class="rv-seal" title="2人とも採用">一致</span>' : combSt(c.id) === 'half' ? '<span class="rv-st half">片方だけ採用</span>' : combSt(c.id) === 'no' ? '<span class="rv-st no">見送り</span>' : ''}${nophoto ? '<span class="rv-st nophoto">写真なし・未完成</span>' : ''}</div>
-    <div class="meta"><h3>${esc(c.name)}</h3><p>${esc(c.verdictLine || '')}</p>
+    <div class="meta"><h3>${esc(c.name)}</h3><p>${esc(c.verdictLine || '')}</p>${tagChips(c)}
       ${c.costLine ? `<p class="rv-cost num">${esc(c.costLine)}</p>` : ''}<p class="rv-duo">${duoChips(c)}</p>${done ? `<p class="rv-done">${done}</p>` : ''}${night}${!done && st !== 'no' && typeof recChip === 'function' ? recChip(c) : ''}${act}</div></article>`;
 }
 
@@ -1699,7 +1707,7 @@ function candBody(c) {
     <p class="rv-duo big">${duoChips(c)}${bothGo(c.id) ? '<em class="duo-note go">2人とも採用 ＝ 決定</em>' : combSt(c.id) === 'half' ? '<em class="duo-note">片方だけ採用 · 相談中</em>' : ''}</p>
     ${bothGo(c.id) ? adoptBox(c) : ''}
     ${st !== 'no' && typeof recBox === 'function' ? recBox(c) : ''}
-    <div class="rv-vd" style="--c:${v.c}"><b>${esc(c.verdict)}</b><div><strong>${esc(v.t)}</strong><span>${esc(c.verdictLine || '')}</span></div>${originBadges(c)}</div>
+    <div class="rv-vd" style="--c:${v.c}"><b>${esc(c.verdict)}</b><div><strong>${esc(v.t)}</strong><span>${esc(c.verdictLine || '')}</span></div>${originBadges(c)}</div>${tagChips(c)}
     ${facts.length ? `<div class="rv-facts">${facts.map(([k, x]) => `<div><small>${k}</small><b>${esc(x)}</b></div>`).join('')}</div>` : ''}
     ${(c.fit || []).length || (c.cautions || []).length ? `<div class="rv-tags">${(c.fit || []).map((x) => `<span class="ok">${esc(x)}</span>`).join('')}${(c.cautions || []).map((x) => `<span class="ng">${I.alert}${esc(x)}</span>`).join('')}</div>` : ''}
     ${pz && pz.score ? `<div class="rv-sec rv-pz"><div class="rv-ah">${I.star}<span>2人に合うか</span><em>${personaDots(c)}</em></div>
@@ -1710,6 +1718,7 @@ function candBody(c) {
       <ul class="rv-voices pit">${c.pitfalls.map((x) => `<li><span>${esc(x.text)}</span>${srcBtn(x.src)}</li>`).join('')}</ul></div>` : ''}
     ${(c.voices || []).length ? `<div class="rv-sec"><div class="rv-ah">${I.steps}<span>実体験の声</span><em>${c.voices.length}件 · ${exp}件の発信から</em></div>
       <ul class="rv-voices">${c.voices.map((x) => `<li><span>${esc(x.text)}</span>${srcBtn(x.src)}</li>`).join('')}</ul></div>` : ''}
+    <a class="rv-off" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c.q || c.name)}" target="_blank" rel="noopener"><i>G</i><span>Googleマップで口コミ・写真を見る</span><small>地図・評価・口コミ</small>${I.ext}</a>
     ${c.official ? `<a class="rv-off" href="${esc(c.official)}" target="_blank" rel="noopener"><i>公</i><span>公式サイト</span><small>${esc((() => { try { return new URL(c.official).hostname.replace(/^www\./, ''); } catch (e) { return ''; } })())}</small>${I.ext}</a>` : ''}
     ${srcs.length ? `<div class="rv-sec"><div class="rv-ah">${I.img}<span>出典</span><em>${srcs.length}件 · 横にスワイプ</em></div>
       <div class="sc-strip">${srcs.map((s) => srcCard(s, c)).join('')}</div></div>` : ''}

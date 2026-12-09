@@ -767,6 +767,11 @@ html.ap-on body { overflow: hidden; }
 .who-sw button[aria-selected="true"] { background: var(--navy); color: #fff; box-shadow: 0 1px 3px rgba(30,43,74,.25); }
 .duo-sum { margin-top: 8px; font-size: 12.5px; color: var(--ink-2); }
 .duo-sum b { color: var(--red); }
+.tagrow { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+.tag { font-size: 11px; font-weight: 700; color: var(--teal); background: rgba(38,92,86,.08); padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.swc-b .tagrow { margin: 0 0 8px; }
+.rv-d .tagrow { margin: 8px 0 2px; }
+.rv-d .tag { font-size: 12px; padding: 3px 10px; }
 .rv-card.st-no .car { filter: grayscale(.85) opacity(.6); }
 .rv-card.st-no .meta { opacity: .55; }
 .rv-card .meta p { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
