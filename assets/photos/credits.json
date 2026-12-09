@@ -1468,5 +1468,111 @@
    "author": "",
    "license": ""
   }
+ ],
+ "c-ibusuki-seaside": [
+  {
+   "file": "assets/photos/ibusuki-seaside-photo.jpg",
+   "small": "assets/photos/ibusuki-seaside-photo-s.jpg",
+   "title": "指宿シーサイドホテル 外観とプール",
+   "page": "https://www.jtrip.co.jp/hotel/46011/area/koj/",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/ibusuki-seaside-photo2.jpg",
+   "small": "assets/photos/ibusuki-seaside-photo2-s.jpg",
+   "title": "指宿シーサイドホテル 看板と建物",
+   "page": "https://5chsoku.blog.jp/?p=4606",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-longbeach-amami": [
+  {
+   "file": "assets/photos/longbeach-amami-photo.jpg",
+   "small": "assets/photos/longbeach-amami-photo-s.jpg",
+   "title": "ゲストハウス奄美ロングビーチ 看板（夜）",
+   "page": "https://www.rurubu.travel/ryokan-smoke-area/region/japan/kagoshima",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/longbeach-amami-photo2.jpg",
+   "small": "assets/photos/longbeach-amami-photo2-s.jpg",
+   "title": "ゲストハウス奄美ロングビーチ 外観",
+   "page": "https://www.japanican.com/hotel/japan/amamioshima/amami-long-beach",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-en-hostel": [
+  {
+   "file": "assets/photos/en-hostel-photo.jpg",
+   "small": "assets/photos/en-hostel-photo-s.jpg",
+   "title": "en- Hostel & Café bar 入口（夜）",
+   "page": "https://www.his-vacation.com/hotel/1006180/",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/en-hostel-photo2.jpg",
+   "small": "assets/photos/en-hostel-photo2-s.jpg",
+   "title": "en- Hostel & Café bar 外観",
+   "page": "https://mishoran.com/column/%E5%A5%84%E7%BE%8Ede%E3%83%AF%E3%83%BC%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3/",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/en-hostel-photo3.jpg",
+   "small": "assets/photos/en-hostel-photo3-s.jpg",
+   "title": "en- Hostel & Café bar 店頭",
+   "page": "http://r.gnavi.co.jp/et14cj3e0000/",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-shima-hotel": [
+  {
+   "file": "assets/photos/shima-hotel-photo.jpg",
+   "small": "assets/photos/shima-hotel-photo-s.jpg",
+   "title": "Shima Hotel 与論 空撮",
+   "page": "https://www.chillnn.com/ja/171886b0e48115/",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/shima-hotel-photo2.jpg",
+   "small": "assets/photos/shima-hotel-photo2-s.jpg",
+   "title": "Shima Hotel 与論 空撮（海側）",
+   "page": "https://www.chillnn.com/ja/171886b0e48115",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/shima-hotel-photo3.jpg",
+   "small": "assets/photos/shima-hotel-photo3-s.jpg",
+   "title": "Shima Hotel 与論 空撮レビュー記事",
+   "page": "https://jacky.top/yoron/hotel/shima-hotel-review",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-amada-yoron": [
+  {
+   "file": "assets/photos/amada-yoron-photo.jpg",
+   "small": "assets/photos/amada-yoron-photo-s.jpg",
+   "title": "AMADA YORON プール付きヴィラ",
+   "page": "https://wanderboat.ai/hotels/japan/yoron/amada/E7sUD2KPRb-W9vBjGxazuA",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/amada-yoron-photo2.jpg",
+   "small": "assets/photos/amada-yoron-photo2-s.jpg",
+   "title": "与論のビーチ（AMADA公式サイト）",
+   "page": "https://amada-yoron.com/",
+   "author": "",
+   "license": ""
+  }
  ]
 }
