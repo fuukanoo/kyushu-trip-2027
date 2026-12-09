@@ -96,5 +96,9 @@ window.SEED = {
   flights: [],
   budget: [],
   walica: "https://walica.jp/group/01M9D8DXB38NENVA4P9JCVT83Z",
-  memoDoc: "https://docs.google.com/document/d/1XkG9ThMOthspjUcuqMqpzL4Poj-p31V0sMnGaCODEiI/edit?usp=sharing"
+  memoDoc: "https://docs.google.com/document/d/1XkG9ThMOthspjUcuqMqpzL4Poj-p31V0sMnGaCODEiI/edit?usp=sharing",
+  memos: [
+    { id: "memo-welcome", title: "なんでもメモ", body: "気づいたこと、調べたこと、決めたことをここに。書いたら自動で保存されて、2人に共有されます。", updatedAt: 0 },
+    { id: "memo-shopping", title: "買い物・お土産", body: "", updatedAt: 0 }
+  ]
 };
