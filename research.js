@@ -1570,6 +1570,44 @@ window.CANDS = [
  ],
  "photo": "tamatorizaki"
 }
+,
+{
+ "id": "mekkemon",
+ "cat": "food",
+ "city": "鹿児島",
+ "name": "廻る寿司めっけもん（ドルフィンポート店）",
+ "q": "めっけもん ドルフィンポート 鹿児島",
+ "lat": 31.589,
+ "lng": 130.5635,
+ "origins": [
+  "natsuki",
+  "classic"
+ ],
+ "verdict": "◎",
+ "verdictLine": "鹿児島発の人気回転寿司。地魚が安くてうまいと評判の店",
+ "fit": [
+  "鹿児島の地魚を手頃に（1皿154円〜）",
+  "予算は1人¥2,000〜3,000ほど"
+ ],
+ "cautions": [
+  "人気店で昼は行列・待ち時間あり",
+  "昼15:00まで・夜17:00からの中休み制",
+  "中央駅店・城西店など市内に複数店舗あり"
+ ],
+ "time": "食事 約1時間",
+ "costLine": "1人 ¥2,000〜3,000",
+ "costs": [
+  {
+   "label": "食事1回",
+   "jpy": 2500
+  }
+ ],
+ "sources": [
+  "web-mekkemon-official",
+  "web-mekkemon-tabelog"
+ ],
+ "photo": "mekkemon"
+}
 ];
 window.CSRC = {
  "tk-ogura-1": {
@@ -2017,5 +2055,21 @@ window.CSRC = {
   "title": "玉取崎展望台（おきなわ物語）",
   "author": "沖縄観光情報",
   "excerpt": "石垣市伊原間。平久保半島の付け根から最北端の平久保崎まで一望。駐車場無料、24時間開放"
+ },
+ "web-mekkemon-official": {
+  "id": "web-mekkemon-official",
+  "type": "web",
+  "url": "https://www.jf-group.co.jp/brand/mekkemon/mekkemon-shops/",
+  "title": "めっけもん 店舗・営業時間一覧（公式）",
+  "author": "公式サイト",
+  "excerpt": "ドルフィンポート店は鹿児島市住吉町10-1。昼11:00〜15:00／夜17:00〜21:00。中央駅店・城西店・国分店など"
+ },
+ "web-mekkemon-tabelog": {
+  "id": "web-mekkemon-tabelog",
+  "type": "web",
+  "url": "https://tabelog.com/kagoshima/A4601/A460101/46014192/",
+  "title": "廻る寿司めっけもん ドルフィンポート店（食べログ）",
+  "author": "食べログ",
+  "excerpt": "いづろ通駅から約450m。予算¥2,000〜2,999。予約不可"
  }
 };
