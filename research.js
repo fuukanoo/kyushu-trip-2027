@@ -557,7 +557,10 @@ window.CANDS = [
       "tk-sogen"
     ],
     "photo": "yakitori"
-  },
+  ,
+ "ratings": [{"count": 103, "score": 3.52, "src": "食べログ"}, {"count": 19, "score": 4.01, "src": "Yahoo!マップ"}],
+ "voices": [{"src": "tabelog-sogen-rvw", "text": "焼鳥最高です。是非レバーを食べてみて下さい。"}]
+},
   {
     "id": "naokichan",
     "cat": "food",
@@ -643,7 +646,10 @@ window.CANDS = [
       "tk-seraku"
     ],
     "photo": "kurobuta-shabu"
-  },
+  ,
+ "ratings": [{"count": 18, "score": 3.17, "src": "食べログ"}, {"count": 10, "score": 4.4, "src": "ホットペッパーグルメ"}, {"count": 52, "score": 4.5, "src": "Googleマップ"}],
+ "voices": [{"src": "hotpepper-seraku-rvw", "text": "接客から食事まで本当に良かったです！"}]
+},
   {
     "id": "kura-ramen",
     "cat": "food",
@@ -669,7 +675,10 @@ window.CANDS = [
       "tk-kura"
     ],
     "photo": "kirishima-ramen"
-  },
+  ,
+ "ratings": [{"count": 30, "score": 3.53, "src": "Yahoo!マップ"}, {"count": 323, "score": 3.5, "src": "Googleマップ"}],
+ "voices": [{"src": "yahoo-kura-ramen", "text": "黒豚という看板に期待して、チャーシューに救われた一杯"}]
+},
   {
     "id": "dondon",
     "cat": "food",
@@ -2712,6 +2721,8 @@ window.CANDS = [
  "sources": [
   "tk-panakin"
  ]
+,
+ "ratings": [{"count": 27, "score": 4.7, "src": "ホットペッパーグルメ"}, {"count": 11, "score": 4.9, "src": "Googleマップ"}]
 },
 {
  "id": "dakkiya",
@@ -3869,5 +3880,8 @@ window.CSRC = {
  "jalan-jaxa-rvw": {"author": "かほ", "title": "入館無料の体感施設 - 宇宙科学技術館のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_46502cc3290032295/kuchikomi/0004032744/"},
  "jalan-kirishima-factory-rvw": {"author": "こーみ", "title": "焼酎のできる過程が知れました - 霧島ファクトリーガーデンのクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_45202ae3342036854/kuchikomi/0005566815/"},
  "jalan-kuratake-rvw": {"author": "みやびひめ", "title": "倉岳神社のクチコミ一覧 - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_43527ag2130140220/kuchikomi/"},
- "jalan-phoenix-rvw": {"author": "なおりん", "title": "道の駅 フェニックスのクチコミ一覧 - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_45201aa1032043640/kuchikomi/page_2/"}
+ "jalan-phoenix-rvw": {"author": "なおりん", "title": "道の駅 フェニックスのクチコミ一覧 - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_45201aa1032043640/kuchikomi/page_2/"},
+ "hotpepper-seraku-rvw": {"author": "あらた", "title": "世楽 セイラの口コミ | ホットペッパーグルメ", "type": "web", "url": "https://www.hotpepper.jp/strJ004470451/report/detail_om0033733677_rn20261110A02686/"},
+ "tabelog-sogen-rvw": {"author": "食いしん坊公務員", "title": "炭火串処 そうげん（宗玄）の口コミ - 食べログ", "type": "web", "url": "https://tabelog.com/miyazaki/A4501/A450101/45004688/dtlrvwlst/B518535819/"},
+ "yahoo-kura-ramen": {"author": "Yahoo!マップ", "title": "黒豚ラーメン蔵 - Yahoo!マップ", "type": "web", "url": "https://map.yahoo.co.jp/v3/place/GI3yqYyKruM"}
 };
