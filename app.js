@@ -1540,6 +1540,7 @@ function candCard(c, mode) {
   return `<article class="card rv-card ${st ? 'st-' + st : ''}" data-act="rv-open" data-id="${esc(c.id)}">
     <div style="position:relative">${carousel(c.name, p, '(min-width:720px) 220px, 50vw')}
       <span class="vd" style="--c:${v.c}" title="${esc(v.t)}">${esc(c.verdict)}</span>
+      ${originBadges(c) ? `<span class="rv-orgs">${originBadges(c)}</span>` : ''}
       ${st === 'go' ? '<span class="rv-seal" title="採用">採用</span>' : st ? `<span class="rv-st ${st}">${STL[st]}</span>` : ''}${nophoto ? '<span class="rv-st nophoto">写真なし・未完成</span>' : ''}</div>
     <div class="meta"><h3>${esc(c.name)}</h3><p>${esc(c.verdictLine || '')}</p>
       ${c.costLine ? `<p class="rv-cost num">${esc(c.costLine)}</p>` : ''}${done ? `<p class="rv-done">${done}</p>` : ''}${night}${!done && st !== 'no' && typeof recChip === 'function' ? recChip(c) : ''}${act}</div></article>`;
@@ -1554,7 +1555,8 @@ function renderReview() {
   const nUndec = CANDS.filter((c) => !stOf(c)).length;
   // 採用・見送りの数は全カテゴリ通し（一覧も全カテゴリを並べる）
   const cnt = (k) => (k === 'all' ? all.length : CANDS.filter((c) => stOf(c) === k).length);
-  const cityGroups = (list, mode) => ['熊本', '宮崎', '鹿児島', '種子島', '屋久島', '奄美', '沖縄'].filter((ct) => list.some((c) => c.city === ct)).map((ct) => {
+  const CITY_ORDER = ['熊本', '宮崎', '鹿児島', '天文館', '日置', '桜島', '種子島', '屋久島', '奄美', '与論島', '沖縄', '那覇'];
+  const cityGroups = (list, mode) => [...CITY_ORDER.filter((ct) => list.some((c) => c.city === ct)), ...[...new Set(list.map((c) => c.city).filter(Boolean))].filter((ct) => !CITY_ORDER.includes(ct))].map((ct) => {
     const cs = list.filter((c) => c.city === ct);
     return `<div class="rv-grp"><div class="sub" style="--c:${cityColor(ct)}"><i></i>${esc(ct)} · ${cs.length}</div>
       ${mode ? '' : `<button class="rv-cmp" data-act="rv-cmp" data-city="${esc(ct)}">比べる${I.r}</button>`}</div>
