@@ -165,7 +165,7 @@ function scoreDay(c, a, di) {
 /* おすすめ日。{ kind: 'in'|'day'|'any'|'none'|'hotel'|'move', di, at, why[], alts[], nos[] } */
 let REC_CACHE = { k: null, m: {} };
 function recOf(c) {
-  const key = S.data.updatedAt + '|' + S.data.days.map((d) => d.items.length).join(',') + '|' + JSON.stringify(S.data.picks || {}).length;
+  const key = S.data.updatedAt + '|' + S.data.days.map((d) => d.items.length).join(',') + '|' + JSON.stringify(S.data.picksBy || {}).length;
   if (REC_CACHE.k !== key) REC_CACHE = { k: key, m: {} };
   if (REC_CACHE.m[c.id]) return REC_CACHE.m[c.id];
   return (REC_CACHE.m[c.id] = computeRec(c));
@@ -235,13 +235,19 @@ function insertItem(dd, it) {
 function adopt(id, dayIdx) {
   const c = CAND_BY[id]; if (!c) return null;
   const prev = { ...(pickOf(id)) }, undo = { id, prev, st: 'go' };
+  if (stOfP(OTHER(), id) !== 'go') {
+    save((d) => { setPickIn(d, ME, id, { st: 'go', at: Date.now() }); }, '');
+    return { ...undo, half: true };
+  }
+  undo.finalized = true;
   const r = recOf(c);
   if (c.cat === 'hotel') {
     const curFav = S.data.hotels.find((x) => x.city === c.city && x.fav);
     const own = hotelOfCand(c), hid = own ? own.id : uid();
     undo.prevInn = curFav ? curFav.id : null; undo.madeHotel = own ? null : hid;
     save((d) => {
-      d.picks = d.picks || {}; d.picks[id] = { ...(d.picks[id] || {}), st: 'go', at: Date.now(), prevInn: undo.prevInn, madeHotel: undo.madeHotel || undefined };
+      setPickIn(d, ME, id, { st: 'go', at: Date.now() });
+      d.finalized = d.finalized || {}; d.finalized[id] = { prevInn: undo.prevInn, madeHotel: undo.madeHotel || undefined, at: Date.now() };
       let h = d.hotels.find((x) => x.id === hid);
       if (!h) {
         h = { id: hid, name: c.name, city: c.city, area: c.areaName || '', nights: c.city === 'マカオ' ? 1 : 3, price: STAY[id] || 0, memo: '料金は目安', cand: id };
@@ -261,7 +267,8 @@ function adopt(id, dayIdx) {
     undo.added = { dayId: day.id, itemId: item.id };
   }
   save((d) => {
-    d.picks = d.picks || {}; d.picks[id] = { ...(d.picks[id] || {}), st: 'go', at: Date.now() };
+    setPickIn(d, ME, id, { st: 'go', at: Date.now() });
+    d.finalized = d.finalized || {}; d.finalized[id] = { at: Date.now() };
     if (item) { const dd = d.days.find((x) => x.id === undo.added.dayId); if (dd && !dd.items.some((x) => x.id === item.id)) insertItem(dd, { ...item }); }
   }, '');
   return { ...undo, where: { di: r.kind === 'in' ? r.di : di, inAlready: r.kind === 'in', at: item ? item.time : '', rec: r } };
@@ -282,35 +289,41 @@ function moveAdopted(id, newDi, undo) {
   return it;
 }
 /* 検討中に戻す（見送り・採用の取り消し）。採用ならしおりからも外す */
+function unfinalize(d, id, c) {
+  const fin = (d.finalized || {})[id]; if (!fin) return false;
+  d.days.forEach((dd) => { dd.items = dd.items.filter((x) => x.cand !== id); });
+  if (c.cat === 'hotel') {
+    if (fin.madeHotel) d.hotels = d.hotels.filter((x) => x.id !== fin.madeHotel);
+    if (fin.prevInn && d.hotels.some((x) => x.id === fin.prevInn)) d.hotels.forEach((x) => { if (x.city === c.city) x.fav = x.id === fin.prevInn; });
+  }
+  delete d.finalized[id];
+  return true;
+}
 function unpick(id, msg) {
   const c = CAND_BY[id]; if (!c) return;
   const pk = pickOf(id);
+  let wasFin = false;
   save((d) => {
-    d.picks = d.picks || {}; const p0 = d.picks[id] || {};
-    if (p0.st === 'go') {
-      d.days.forEach((dd) => { dd.items = dd.items.filter((x) => x.cand !== id); });
-      if (c.cat === 'hotel') {
-        if (p0.madeHotel) d.hotels = d.hotels.filter((x) => x.id !== p0.madeHotel);
-        if (p0.prevInn && d.hotels.some((x) => x.id === p0.prevInn)) d.hotels.forEach((x) => { if (x.city === c.city) x.fav = x.id === p0.prevInn; });
-      }
-    }
-    d.picks[id] = { at: Date.now() };
-  }, msg || (pk.st === 'go' ? '採用を取り消しました（しおりからも外しました）' : '検討中に戻しました'));
+    if (pk.st === 'go') wasFin = unfinalize(d, id, c);
+    setPickIn(d, ME, id, { at: Date.now() });
+  }, msg || (pk.st === 'go' ? (wasFin ? '採用を取り消しました（しおりからも外しました）' : '採用を取り消しました') : '検討中に戻しました'));
 }
 function reject(id) {
   const prev = { ...(pickOf(id)) };
-  save((d) => { d.picks = d.picks || {}; d.picks[id] = { ...(d.picks[id] || {}), st: 'no', at: Date.now() }; }, '');
+  save((d) => { if (prev.st === 'go') unfinalize(d, id, CAND_BY[id]); setPickIn(d, ME, id, { st: 'no', at: Date.now() }); }, '');
   return { id, prev, st: 'no' };
 }
 /* アンドゥ: 直前の判断を取り消して検討中へ */
 function undoLast(u) {
   const c = CAND_BY[u.id]; if (!c) return;
   save((d) => {
-    d.picks = d.picks || {}; d.picks[u.id] = { ...u.prev, at: Date.now() }; if (!u.prev.st) delete d.picks[u.id].st;
-    delete d.picks[u.id].prevInn; delete d.picks[u.id].madeHotel;
-    if (u.added) d.days.forEach((dd) => { dd.items = dd.items.filter((x) => x.cand !== u.id); });
-    if (u.madeHotel) d.hotels = d.hotels.filter((x) => x.id !== u.madeHotel);
-    if (c.cat === 'hotel' && u.st === 'go' && u.prevInn) d.hotels.forEach((x) => { if (x.city === c.city) x.fav = x.id === u.prevInn; });
+    if (u.prev && u.prev.st) setPickIn(d, ME, u.id, { st: u.prev.st, at: Date.now() }); else setPickIn(d, ME, u.id, null);
+    if (u.finalized) {
+      if (d.finalized) delete d.finalized[u.id];
+      if (u.added) d.days.forEach((dd) => { dd.items = dd.items.filter((x) => x.cand !== u.id); });
+      if (u.madeHotel) d.hotels = d.hotels.filter((x) => x.id !== u.madeHotel);
+      if (c.cat === 'hotel' && u.prevInn) d.hotels.forEach((x) => { if (x.city === c.city) x.fav = x.id === u.prevInn; });
+    }
   }, '1つ戻しました');
 }
 
@@ -396,11 +409,11 @@ function drawSwipe() {
   const stack = deck.length ? deck.slice(0, 3).map((c, i) => swCard(c, i)).reverse().join('')
     : `<div class="sw-done"><div class="sw-done-i">${I.check}</div><h3>${inCat.length ? '全部決めました' : '候補がありません'}</h3>
         <p class="num">採用 ${nGo} · 見送り ${nNo}</p>
-        <button class="rv-big" data-act="sw-list" data-f="go">採用した候補を見る</button>
+        <button class="rv-big" data-act="sw-list" data-f="match">2人とも採用した候補を見る</button>
         ${nNo ? `<button class="cel-link" data-act="sw-list" data-f="no">見送りを見返す${I.r}</button>` : ''}</div>`;
   el.innerHTML = `<div class="sw-wrap">
     <div class="sw-top"><button class="iconbtn" data-act="sw-close" aria-label="閉じる">${I.x}</button>
-      <div class="sw-prog"><div class="sw-pt"><b class="num">残り ${deck.length}</b><span class="num">判断済み ${done} · 採用 ${nGo}</span></div><div class="sw-bar"><i style="width:${inCat.length ? done / inCat.length * 100 : 0}%"></i></div></div></div>
+      <div class="sw-prog"><div class="sw-pt"><b class="num">残り ${deck.length}</b><span class="num">${esc(ME_NAME())}の判断 · 判断済み ${done} · 採用 ${nGo}</span></div><div class="sw-bar"><i style="width:${inCat.length ? done / inCat.length * 100 : 0}%"></i></div></div></div>
     <nav class="rv-cats sw-cats" role="tablist">${cats}</nav>
     <div class="sw-stack">${stack}</div>
     <div class="sw-btns">
@@ -475,7 +488,7 @@ function fly(card, dir, dy = 0) {
 function decide(id, dir) {
   const c = CAND_BY[id]; if (!c) return;
   let u;
-  if (dir > 0) { u = adopt(id); SW.hist.push(u); drawSwipe(); celebrate(u, { next: true }); }
+  if (dir > 0) { u = adopt(id); SW.hist.push(u); drawSwipe(); if (u && u.half) toast(`採用 · ${c.name.slice(0, 14)}（${OTHER_NAME()}の判断待ち）`); else celebrate(u, { next: true }); }
   else { u = reject(id); SW.hist.push(u); drawSwipe(); toast(`見送り · ${c.name.slice(0, 14)}`); }
   if (SW.hist.length > 30) SW.hist.shift();
 }
@@ -497,7 +510,7 @@ function swInfo() {
 }
 
 /* 一覧から採用・取り消し（詳細パネル・採用/見送り一覧） */
-function adoptFromList(id) { const u = adopt(id); if (u) celebrate(u); }
+function adoptFromList(id) { const u = adopt(id); if (!u) return; if (u.half) toast(`採用にしました（${OTHER_NAME()}の判断待ち）`); else celebrate(u); }
 
 document.addEventListener('click', (e) => {
   const el = e.target.closest('[data-act]'); if (!el) return;

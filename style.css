@@ -746,6 +746,27 @@ html.ap-on body { overflow: hidden; }
 .rv-st.go { background: var(--teal); color: #fff; }
 .rv-st.no { color: var(--mute); }
 .rv-st.nophoto { top: auto; bottom: 8px; right: 8px; color: var(--red); }
+.rv-st.half { background: var(--gold); color: #fff; }
+.rv-gohead .rv-st.half { position: static; box-shadow: none; }
+.rv-duo { margin-top: 6px; }
+.duo { display: inline-flex; gap: 5px; flex-wrap: wrap; }
+.pp { font-size: 10.5px; font-weight: 700; padding: 2.5px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--mute); background: var(--card); }
+.pp b { margin-left: 4px; font-weight: 900; }
+.pp.go { background: var(--red); border-color: var(--red); color: #fff; }
+.pp.no { background: var(--paper-2); color: var(--mute); }
+.pp.me { box-shadow: 0 0 0 1.5px var(--gold); }
+.rv-duo.big { display: flex; align-items: center; gap: 10px; margin: 10px 0 2px; }
+.duo-note { font-style: normal; font-size: 12px; font-weight: 800; color: var(--gold); }
+.duo-note.go { color: var(--red); }
+.rv-seg-who { font-size: 12px; font-weight: 700; color: var(--mute); margin-bottom: 6px; }
+.who-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
+.who-row > span { font-size: 12.5px; font-weight: 800; color: var(--ink-2); }
+.who-row small { font-size: 11.5px; color: var(--mute); }
+.who-sw { display: inline-flex; background: var(--paper-2); border-radius: 10px; padding: 3px; gap: 2px; }
+.who-sw button { height: 30px; padding: 0 16px; border-radius: 8px; font-size: 13.5px; font-weight: 800; color: var(--ink-2); }
+.who-sw button[aria-selected="true"] { background: var(--navy); color: #fff; box-shadow: 0 1px 3px rgba(30,43,74,.25); }
+.duo-sum { margin-top: 8px; font-size: 12.5px; color: var(--ink-2); }
+.duo-sum b { color: var(--red); }
 .rv-card.st-no .car { filter: grayscale(.85) opacity(.6); }
 .rv-card.st-no .meta { opacity: .55; }
 .rv-card .meta p { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
@@ -1121,7 +1142,7 @@ body.sw-peek #sw { z-index: 55; }
 .org-list { background: #F1E7CB; color: #7A5E14; border: 1px solid #D9C68F; }
 .org-tiktok { background: #22304A; color: #FFFDF6; border: 1px solid #22304A; }
 .org-classic { background: transparent; color: #5A6577; border: 1px solid #B9AE94; }
-.org-fukano { background: var(--red); color: #fff; }
+.org-natsuki { background: var(--red); color: #fff; }
 .rv-vd .org-b { align-self: flex-start; margin-top: 2px; }
 
 .swc-orgs { position: absolute; top: 10px; left: 10px; display: flex; gap: 5px; z-index: 4; }

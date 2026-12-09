@@ -1507,7 +1507,7 @@ window.CANDS = [
  "lng": 127.6873,
  "origins": [
     "tiktok",
-    "fukano"
+    "natsuki"
    ],
  "verdict": "○",
  "verdictLine": "八重山そばの名店。石垣の人気店の味を那覇で食べられる",
@@ -1544,7 +1544,7 @@ window.CANDS = [
  "lng": 124.2128,
  "origins": [
   "tiktok",
-  "fukano",
+  "natsuki",
   "classic"
  ],
  "verdict": "○",

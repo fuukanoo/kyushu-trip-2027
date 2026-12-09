@@ -300,6 +300,11 @@ function normalize(d) {
   const seed = window.SEED;
   for (const k of ['hotels', 'spots', 'days', 'flights', 'budget', 'memos']) if (!Array.isArray(d[k])) d[k] = JSON.parse(JSON.stringify(seed[k]));
   d.trip = d.trip || seed.trip;
+  if (!d.picksBy || typeof d.picksBy !== 'object') d.picksBy = { natsuki: d.picks || {}, yudai: {} };
+  if (!d.picksBy.natsuki) d.picksBy.natsuki = {};
+  if (!d.picksBy.yudai) d.picksBy.yudai = {};
+  if (!d.finalized || typeof d.finalized !== 'object') d.finalized = {};
+  delete d.picks;
   d.walica = d.walica || seed.walica;
   d.memoDoc = (seed && seed.memoDoc) || d.memoDoc;   // メモ用ドキュメントのURLはサイト側の設定（seed）を正とする
   const fix = (arr) => arr.forEach((x) => { if (!x.id) x.id = uid(); });
@@ -376,7 +381,7 @@ function renderPlan() {
     <div class="link">${I.plane}</div>
     <div class="stop"><span class="dot"></span><span class="lbl">東京</span></div></div>`;
 
-  const decidedH = (h) => { const c = candOf(h, true); return !c || (pickOf(c.id).st || '') === 'go'; };
+  const decidedH = (h) => { const c = candOf(h, true); return !c || bothGo(c.id); };
   const decidedHotels = d.hotels.filter(decidedH);
   const hotelsBy = cities.map((c) => {
     const hs = decidedHotels.filter((h) => h.city === c).sort((a, b) => (b.fav ? 1 : 0) - (a.fav ? 1 : 0));
@@ -386,7 +391,7 @@ function renderPlan() {
   }).join('');
   const others = decidedHotels.filter((h) => !cities.includes(h.city));
 
-  const decidedS = (s) => { const c = candOf(s); if (!c) return true; if ((pickOf(c.id).st || '') === 'go') return true; return d.days.some((dy) => dy.items.some((it) => it.cand === c.id)); };
+  const decidedS = (s) => { const c = candOf(s); if (!c) return true; if (bothGo(c.id)) return true; return d.days.some((dy) => dy.items.some((it) => it.cand === c.id)); };
   const decidedSpots = d.spots.filter(decidedS);
   const spots = decidedSpots.map((s) => {
     const p = placeOf(s);
@@ -424,9 +429,9 @@ function renderPlan() {
   </div></section>
   <section class="blk" id="flow"><div class="flow">
     <button data-act="tab" data-tab="review"><b>${CANDS.length}</b><span>候補</span></button><i>→</i>
-    <button data-act="goto-review" data-f="go"><b>${CANDS.filter((c) => (pickOf(c.id).st || '') === 'go').length}</b><span>採用</span></button><i>→</i>
+    <button data-act="goto-review" data-f="match"><b>${CANDS.filter((c) => bothGo(c.id)).length}</b><span>一致</span></button><i>→</i>
     <button data-act="tab" data-tab="shiori"><b>${d.days.filter((dy) => dy.items.length).length}</b><span>しおり日数</span></button>
-  </div><p class="flow-cap">検討で決める → ここに決まったものだけが並ぶ → しおりで日にちへ</p></section>
+  </div><p class="flow-cap">検討で2人の採用が一致したら、ここに並ぶ → しおりで日にちへ</p></section>
 
   <section class="blk" id="hotels"><div class="h2row"><h2>ホテル</h2><small>決まった宿だけ · 1人あたり</small></div>
     ${decidedHotels.length ? `${hotelsBy}${others.length ? `<div class="cards hotels">${others.map(hotelCard).join('')}</div>` : ''}` : `<div class="empty-go"><p>まだ決まっていません</p><button data-act="goto-review" data-k="hotel">検討で宿を決める →</button></div>`}
@@ -1519,11 +1524,23 @@ const CANDS = window.CANDS || [];
 const CAND_BY = Object.fromEntries(CANDS.map((c) => [c.id, c]));
 const CSRC = window.CSRC || {};
 const RCATS = [['hotel', 'ホテル'], ['spot', 'スポット'], ['food', 'グルメ'], ['move', '移動']];
-const ORIGIN = { list: 'リスト', tiktok: '♪ TikTok', classic: '定番', fukano: '深野' };
+const ORIGIN = { list: 'リスト', tiktok: '♪ TikTok', classic: '定番', natsuki: 'なつき' };
 function originBadges(c) { const os = (c && (c.origins || (c.origin ? [c.origin] : []))) || []; return os.filter((o) => ORIGIN[o]).map((o) => `<span class="org-b org-${esc(o)}">${esc(ORIGIN[o])}</span>`).join(''); }
 const STL = { '': '検討中', go: '採用', no: '見送り' };
 const VERD = { '◎': { t: '行く価値大', c: 'var(--red)' }, '○': { t: '条件付きでおすすめ', c: 'var(--gold)' }, '△': { t: '微妙', c: 'var(--ink-2)' }, '×': { t: '見送り推奨', c: 'var(--mute)' } };
-const pickOf = (id) => ((S.data.picks || {})[id]) || {};
+const PEOPLE = [['natsuki', 'なつき'], ['yudai', 'ゆうだい']];
+let ME = 'natsuki'; try { ME = localStorage.getItem('kyushu-me') || 'natsuki'; } catch (e) { /* ignore */ }
+if (!PEOPLE.some(([k]) => k === ME)) ME = 'natsuki';
+const ME_NAME = () => (PEOPLE.find(([k]) => k === ME) || [])[1] || '';
+const OTHER = () => (ME === 'natsuki' ? 'yudai' : 'natsuki');
+const OTHER_NAME = () => (PEOPLE.find(([k]) => k === OTHER()) || [])[1] || '';
+const picksOf = (who) => ((S.data.picksBy || {})[who] || {});
+const pickOf = (id) => picksOf(ME)[id] || {};
+const stOfP = (who, id) => (picksOf(who)[id] || {}).st || '';
+const bothGo = (id) => stOfP('natsuki', id) === 'go' && stOfP('yudai', id) === 'go';
+const combSt = (id) => { const n = stOfP('natsuki', id), y = stOfP('yudai', id); if (n === 'go' && y === 'go') return 'match'; if (n === 'go' || y === 'go') return 'half'; if (n === 'no' && y === 'no') return 'no'; return ''; };
+function setPickIn(d, who, id, entry) { d.picksBy = d.picksBy || { natsuki: {}, yudai: {} }; d.picksBy[who] = d.picksBy[who] || {}; if (entry) d.picksBy[who][id] = entry; else delete d.picksBy[who][id]; }
+const duoChips = (c) => `<span class="duo">${PEOPLE.map(([k, nm]) => { const s = stOfP(k, c.id); return `<span class="pp ${s || 'yet'}${k === ME ? ' me' : ''}">${nm}<b>${s === 'go' ? '採用' : s === 'no' ? '見送り' : '未'}</b></span>`; }).join('')}</span>`;
 const candPh = (c) => (S.credits['c-' + c.id] ? 'c-' + c.id : (c.placeKey && S.credits[c.placeKey] ? c.placeKey : null));
 function candPlace(c) {
   const lib = c.placeKey && PLACE_BY_K[c.placeKey], ph = candPh(c);
@@ -1566,9 +1583,9 @@ function candCard(c, mode) {
     <div style="position:relative">${carousel(c.name, p, '(min-width:720px) 220px, 50vw')}
       <span class="vd" style="--c:${v.c}" title="${esc(v.t)}">${esc(c.verdict)}</span>
       ${originBadges(c) ? `<span class="rv-orgs">${originBadges(c)}</span>` : ''}
-      ${st === 'go' ? '<span class="rv-seal" title="採用">採用</span>' : st ? `<span class="rv-st ${st}">${STL[st]}</span>` : ''}${nophoto ? '<span class="rv-st nophoto">写真なし・未完成</span>' : ''}</div>
+      ${combSt(c.id) === 'match' ? '<span class="rv-seal" title="2人とも採用">一致</span>' : combSt(c.id) === 'half' ? '<span class="rv-st half">片方だけ採用</span>' : combSt(c.id) === 'no' ? '<span class="rv-st no">見送り</span>' : ''}${nophoto ? '<span class="rv-st nophoto">写真なし・未完成</span>' : ''}</div>
     <div class="meta"><h3>${esc(c.name)}</h3><p>${esc(c.verdictLine || '')}</p>
-      ${c.costLine ? `<p class="rv-cost num">${esc(c.costLine)}</p>` : ''}${done ? `<p class="rv-done">${done}</p>` : ''}${night}${!done && st !== 'no' && typeof recChip === 'function' ? recChip(c) : ''}${act}</div></article>`;
+      ${c.costLine ? `<p class="rv-cost num">${esc(c.costLine)}</p>` : ''}<p class="rv-duo">${duoChips(c)}</p>${done ? `<p class="rv-done">${done}</p>` : ''}${night}${!done && st !== 'no' && typeof recChip === 'function' ? recChip(c) : ''}${act}</div></article>`;
 }
 
 function renderReview() {
@@ -1576,8 +1593,8 @@ function renderReview() {
   const all = CANDS.filter((c) => c.cat === cat);
   const vo = { '◎': 0, '○': 1, '△': 2, '×': 3 };
   const byV = (a, b) => vo[a.verdict] - vo[b.verdict];
-  const stOf = (c) => pickOf(c.id).st || '';
-  const nUndec = CANDS.filter((c) => !stOf(c)).length;
+  const stOf = (c) => combSt(c.id);
+  const nUndec = CANDS.filter((c) => !pickOf(c.id).st).length;
   // 採用・見送りの数は全カテゴリ通し（一覧も全カテゴリを並べる）
   const cnt = (k) => (k === 'all' ? all.length : CANDS.filter((c) => stOf(c) === k).length);
   const CITY_ORDER = ['熊本', '宮崎', '鹿児島', '天文館', '日置', '桜島', '種子島', '屋久島', '奄美', '与論島', '沖縄', '那覇'];
@@ -1588,28 +1605,31 @@ function renderReview() {
       <div class="cards two rv">${cs.map((c) => candCard(c, mode)).join('')}</div>`;
   }).join('');
   let body;
-  if (f === 'go' || f === 'no') {
+  if (f !== 'all') {
     const list = CANDS.filter((c) => stOf(c) === f).sort(byV);
     body = list.length ? RCATS.filter(([k]) => list.some((c) => c.cat === k)).map(([k, l]) => {
       const cs = list.filter((c) => c.cat === k);
       return `<div class="rv-grp"><div class="sub rv-catsub"><i></i>${esc(l)} · ${cs.length}</div></div><div class="cards two rv">${cs.map((c) => candCard(c, f)).join('')}</div>`;
-    }).join('') : `<p class="rv-empty">${f === 'go' ? '採用した候補はまだありません' : '見送りにした候補はありません'}</p>`;
+    }).join('') : `<p class="rv-empty">${f === 'match' ? '2人とも採用した候補はまだありません' : f === 'half' ? '片方だけ採用の候補はありません' : '2人とも見送りにした候補はありません'}</p>`;
   } else {
-    const go = all.filter((c) => stOf(c) === 'go').sort(byV), mid = all.filter((c) => !stOf(c)).sort(byV), no = all.filter((c) => stOf(c) === 'no');
-    body = (go.length ? `<div class="rv-gohead"><span class="rv-seal sm">採用</span><b>採用済み · ${go.length}</b><button class="rv-cmp" data-act="rv-filter" data-f="go">一覧${I.r}</button></div><div class="cards two rv rv-golist">${go.map((c) => candCard(c)).join('')}</div>` : '')
+    const go = all.filter((c) => stOf(c) === 'match').sort(byV), half = all.filter((c) => stOf(c) === 'half').sort(byV), mid = all.filter((c) => !stOf(c)).sort(byV), no = all.filter((c) => stOf(c) === 'no');
+    body = (go.length ? `<div class="rv-gohead"><span class="rv-seal sm">一致</span><b>2人とも採用 · ${go.length}</b><button class="rv-cmp" data-act="rv-filter" data-f="match">一覧${I.r}</button></div><div class="cards two rv rv-golist">${go.map((c) => candCard(c)).join('')}</div>` : '')
+      + (half.length ? `<div class="rv-gohead"><span class="rv-st half">片方だけ</span><b>片方だけ採用 · ${half.length}（相談中）</b><button class="rv-cmp" data-act="rv-filter" data-f="half">一覧${I.r}</button></div><div class="cards two rv">${half.map((c) => candCard(c)).join('')}</div>` : '')
       + cityGroups(mid)
-      + (no.length ? `<button class="rv-norow" data-act="rv-filter" data-f="no"><span>見送り ${no.length}件</span><em>見返す・検討中に戻す</em>${I.r}</button>` : '');
+      + (no.length ? `<button class="rv-norow" data-act="rv-filter" data-f="no"><span>2人とも見送り ${no.length}件</span><em>見返す・検討中に戻す</em>${I.r}</button>` : '');
   }
-  const nGo = CANDS.filter((c) => stOf(c) === 'go').length;
+  const nGo = CANDS.filter((c) => stOf(c) === 'match').length;
   const nSrc = Object.keys(CSRC).length;
-  const thumbs = CANDS.filter((c) => !stOf(c)).slice(0, 3).map((c) => photosOf(candPlace(c))[0]).filter(Boolean);
+  const thumbs = CANDS.filter((c) => !pickOf(c.id).st).slice(0, 3).map((c) => photosOf(candPlace(c))[0]).filter(Boolean);
   return `<div class="view review">
-    <section class="blk rv-top"><div class="h2row"><h2>検討</h2><small>${CANDS.length}候補 · 採用 ${nGo}</small></div>
+    <section class="blk rv-top"><div class="h2row"><h2>検討</h2><small>${CANDS.length}候補 · 一致 ${nGo}</small></div>
+      <div class="who-row"><span>スワイプする人</span><div class="who-sw">${PEOPLE.map(([k, nm]) => `<button data-act="me-set" data-who="${k}" aria-selected="${ME === k}">${nm}</button>`).join('')}</div><small>この端末では「${esc(ME_NAME())}」として記録します</small></div>
+      <p class="duo-sum">${PEOPLE.map(([k, nm]) => `${nm} 採用 ${CANDS.filter((c) => stOfP(k, c.id) === 'go').length}`).join(' · ')} · <b>一致 ${nGo}</b> · 片方だけ ${CANDS.filter((c) => combSt(c.id) === 'half').length}</p>
       <button class="sw-hero" data-act="sw-open" data-k="all" ${nUndec ? '' : 'disabled'}>
         <span class="sw-fan">${thumbs.map((x, i) => `<i style="--i:${i}">${imgTag(x, '', '80px')}</i>`).join('')}</span>
-        <span class="sw-ht"><b>スワイプで決める</b><small>${nUndec ? `残り ${nUndec}件 · 右で採用 左で見送り` : '全部決まりました'}</small></span>${I.r}</button>
+        <span class="sw-ht"><b>スワイプで決める</b><small>${nUndec ? `残り ${nUndec}件（${esc(ME_NAME())}の未判定） · 右で採用 左で見送り` : '全部決まりました'}</small></span>${I.r}</button>
       <nav class="rv-cats" role="tablist">${RCATS.map(([k, l]) => { const n = CANDS.filter((c) => c.cat === k).length; return n ? `<button role="tab" data-act="rv-cat" data-k="${k}" aria-selected="${k === cat && f === 'all'}">${l}<small class="num">${n}</small></button>` : ''; }).join('')}</nav>
-      <div class="rv-filt" role="tablist">${[['all', 'すべて'], ['go', '採用'], ['no', '見送り']].map(([k, l]) => `<button data-act="rv-filter" data-f="${k}" aria-selected="${f === k}" class="${k}">${l}<small class="num">${cnt(k)}</small></button>`).join('')}</div>
+      <div class="rv-filt" role="tablist">${[['all', 'すべて'], ['match', '一致'], ['half', '片方だけ'], ['no', '見送り']].map(([k, l]) => `<button data-act="rv-filter" data-f="${k}" aria-selected="${f === k}" class="${k}">${l}<small class="num">${cnt(k)}</small></button>`).join('')}</div>
       ${body || '<p class="rv-empty">候補はまだありません</p>'}
     </section>
     <p class="rv-legend">${Object.entries(VERD).map(([k, v]) => `<span><i style="--c:${v.c}">${k}</i>${v.t}</span>`).join('')}</p>
@@ -1674,8 +1694,10 @@ function candBody(c) {
     ['部屋', c.rooms], ['朝食', c.breakfast], ['チェックイン', c.checkin], ['デポジット', c.deposit]].filter((x) => x[1]).map(([k, x]) => [k, typeof x === 'string' ? x : (x.text || x.note || JSON.stringify(x))]);
   const pz = c.persona;
   return `<div class="rv-d">
+    <p class="rv-seg-who">${esc(ME_NAME())}の判断（もう1人の判断も下に出ます）</p>
     <div class="rv-seg" role="radiogroup" aria-label="ステータス">${['', 'go', 'no'].map((k) => `<button class="${k || 'mid'}" data-act="rv-st" data-id="${esc(c.id)}" data-st="${k}" aria-pressed="${st === k}">${STL[k]}</button>`).join('')}</div>
-    ${st === 'go' ? adoptBox(c) : ''}
+    <p class="rv-duo big">${duoChips(c)}${bothGo(c.id) ? '<em class="duo-note go">2人とも採用 ＝ 決定</em>' : combSt(c.id) === 'half' ? '<em class="duo-note">片方だけ採用 · 相談中</em>' : ''}</p>
+    ${bothGo(c.id) ? adoptBox(c) : ''}
     ${st !== 'no' && typeof recBox === 'function' ? recBox(c) : ''}
     <div class="rv-vd" style="--c:${v.c}"><b>${esc(c.verdict)}</b><div><strong>${esc(v.t)}</strong><span>${esc(c.verdictLine || '')}</span></div>${originBadges(c)}</div>
     ${facts.length ? `<div class="rv-facts">${facts.map(([k, x]) => `<div><small>${k}</small><b>${esc(x)}</b></div>`).join('')}</div>` : ''}
@@ -1719,7 +1741,7 @@ function loadEmbed(sid) {
 /* ---------- 比較（手本: Airbnb のウィッシュリスト比較） ---------- */
 function openCompare(city) {
   const cat = S.rcat || 'hotel';
-  const cs = CANDS.filter((c) => c.cat === cat && c.city === city && pickOf(c.id).st !== 'no');
+  const cs = CANDS.filter((c) => c.cat === cat && c.city === city && combSt(c.id) !== 'no');
   const rows = [
     ['判定', (c) => `<b class="vd-s" style="--c:${(VERD[c.verdict] || VERD['○']).c}">${esc(c.verdict)}</b> ${esc(c.verdictLine || '')}`],
     ['費用', (c) => `<b class="num">${esc(c.costLine || '')}</b>`],
@@ -1739,7 +1761,7 @@ function openCompare(city) {
 /* ---------- 共有ストアへの反映 ---------- */
 async function setCandStatus(id, st) {
   buzz();
-  await commit((d) => { d.picks = d.picks || {}; d.picks[id] = { ...(d.picks[id] || {}), st, at: Date.now() }; if (!st) delete d.picks[id].st; }, st === 'go' ? '採用にしました' : st === 'no' ? '見送りにしました' : '検討中に戻しました');
+  await commit((d) => { const e = { ...(picksOf(ME)[id] || {}), st, at: Date.now() }; if (!st) delete e.st; setPickIn(d, ME, id, e); }, st === 'go' ? '採用にしました' : st === 'no' ? '見送りにしました' : '検討中に戻しました');
 }
 async function toggleCandDay(id, dayId) {
   const c = CAND_BY[id]; if (!c) return;
@@ -1837,6 +1859,7 @@ document.addEventListener('click', (e) => {
   }
   if (a === 'day-map') return dayMap();
   if (a === 'rv-cat') { S.rcat = el.dataset.k; S.rfilter = 'all'; buzz(); return render(); }
+  if (a === 'me-set') { ME = el.dataset.who; try { localStorage.setItem('kyushu-me', ME); } catch (e) { /* ignore */ } buzz(); return render(); }
   if (a === 'goto-review') { if (el.dataset.k) { S.rcat = el.dataset.k; S.rfilter = 'all'; } if (el.dataset.f) S.rfilter = el.dataset.f; buzz(); return setTab('review'); }
   if (a === 'rv-open' || a === 'rv-open-c') { if (e.target.closest('.nav')) return; if (a === 'rv-open-c') closeSheet(); return openCand(el.dataset.id); }
   if (a === 'rv-cmp') { buzz(); return openCompare(el.dataset.city); }
