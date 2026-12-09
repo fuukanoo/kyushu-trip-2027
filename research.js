@@ -27,7 +27,10 @@ window.CANDS = [
     "fit": ["アクセス良好な拠点確保", "夜の繁華街散策や食事を楽しみたい", "観光・ビジネス利用"],
     "cautions": ["駐車場利用時は事前確認が望ましい"],
     "time": "滞在"
-  },
+  ,
+ "ratings": [{"count": 3068, "score": 4.4, "src": "じゃらん"}, {"count": 5819, "score": 4.36, "src": "楽天トラベル"}],
+ "voices": [{"src": "rakuten-richmond", "text": "贅沢な朝食で大変満足出来ました。"}]
+},
   {
     "id": "kumamoto-airport",
     "cat": "move",
@@ -240,7 +243,10 @@ window.CANDS = [
     "fit": ["宿泊費用を抑えたい", "温泉施設と食事を近場で済ませたい", "青島海岸へのアクセス重視"],
     "cautions": ["ドミトリータイプと個室タイプがあるため部屋種別の確認が必要"],
     "time": "滞在"
-  },
+  ,
+ "ratings": [{"count": 449, "score": 4.2, "src": "じゃらん"}],
+ "voices": [{"src": "jalan-aoshima-hostel", "text": "海が見えてきれいな部屋でした。お風呂がツルツルでとても気持ち良かったです。3回入りました。"}]
+},
   {
     "id": "aoshima",
     "cat": "spot",
@@ -827,7 +833,9 @@ window.CANDS = [
       "tk-plarail"
     ],
     "photo": "miyazaki-city-night"
-  },
+  ,
+ "ratings": [{"count": 249, "score": 8.3, "src": "Agoda"}, {"count": 206, "score": 7.8, "src": "Expedia"}]
+},
   {
     "id": "tsutaya-ryokan",
     "cat": "hotel",
@@ -881,7 +889,10 @@ window.CANDS = [
       "tk-kai-2"
     ],
     "photo": "kirishima-onsen"
-  },
+  ,
+ "ratings": [{"count": 525, "score": 4.4, "src": "じゃらん"}],
+ "voices": [{"src": "jalan-kai-kirishima", "text": "特に良かった点は、部屋から噴煙が上がる桜島が見えること。宿泊した４日間、見飽きることがなかったです。"}]
+},
   {
     "id": "balinokaze",
     "cat": "hotel",
@@ -940,7 +951,10 @@ window.CANDS = [
       "tk-areaone"
     ],
     "photo": "miyazaki-station"
-  },
+  ,
+ "ratings": [{"count": 69, "score": 4.1, "src": "じゃらん"}, {"count": 1436, "score": 4.08, "src": "楽天トラベル"}],
+ "voices": [{"src": "jalan-areaone", "text": "繁華街から少し離れていて周囲は静かです。離れているといっても歩いて飲みに行ける距離です。"}]
+},
   {
     "id": "green-hotel-miyazaki",
     "cat": "hotel",
@@ -972,7 +986,10 @@ window.CANDS = [
       "tk-green-hotel"
     ],
     "photo": "hotel-room"
-  },
+  ,
+ "ratings": [{"count": 159, "score": 4.3, "src": "じゃらん"}],
+ "voices": [{"src": "jalan-green-miyazaki", "text": "ただ寝るだけだと思ってとにかく安いところを探していました。そしたらすごく広いお部屋にびっくりしました！"}]
+},
   {
     "id": "mango-hotel",
     "cat": "hotel",
@@ -997,7 +1014,10 @@ window.CANDS = [
       "tk-mango-hotel"
     ],
     "photo": "hotel-room"
-  },
+  ,
+ "ratings": [{"count": 183, "score": 4.13, "src": "楽天トラベル"}, {"count": 87, "score": 4.0, "src": "じゃらん"}],
+ "voices": [{"src": "rakuten-mango", "text": "お部屋も清潔で一番良かったのは、靴を脱いで部屋にあがるので大変清潔だと思いました"}]
+},
   {
     "id": "koko-hotel",
     "cat": "hotel",
@@ -1023,7 +1043,10 @@ window.CANDS = [
       "tk-koko"
     ],
     "photo": "tenmonkan"
-  },
+  ,
+ "ratings": [{"count": 705, "score": 4.1, "src": "じゃらん"}],
+ "voices": [{"src": "jalan-koko", "text": "繁華街の真ん中なので食事には困らない所です"}, {"src": "jalan-koko", "text": "新しく綺麗で、立地もよいホテルで、このお値段で泊まれたので満足度です。"}]
+},
   {
     "id": "art-hotel-kagoshima",
     "cat": "hotel",
@@ -1049,7 +1072,10 @@ window.CANDS = [
       "tk-art-hotel"
     ],
     "photo": "hotel-room"
-  },
+  ,
+ "ratings": [{"count": 150, "score": 4.0, "src": "じゃらん"}, {"count": 3304, "score": 4.15, "src": "楽天トラベル"}],
+ "voices": [{"src": "jalan-art-kagoshima", "text": "各部屋の大きな窓から何時でも見える桜島と錦江湾のロケーションは最高！"}]
+},
   {
     "id": "plaza-tenmonkan",
     "cat": "hotel",
@@ -1075,7 +1101,10 @@ window.CANDS = [
       "tk-plaza-tenmonkan"
     ],
     "photo": "tenmonkan"
-  },
+  ,
+ "ratings": [{"count": 3858, "score": 4.5, "src": "じゃらん"}],
+ "voices": [{"src": "jalan-plaza-tenmonkan", "text": "夜カレーも嬉しく、朝食が充実していて部屋もゆっくりでき、近隣店舗も多く、非常に満足度の高いホテルです。"}]
+},
   {
     "id": "kokoro-ibusuki",
     "cat": "hotel",
@@ -1101,7 +1130,10 @@ window.CANDS = [
       "tk-kokoro-ibusuki"
     ],
     "photo": "ibusuki-town"
-  },
+  ,
+ "ratings": [{"count": 1499, "score": 4.1, "src": "じゃらん"}],
+ "voices": [{"src": "jalan-kokoro-ibusuki", "text": "食事も、料理がとても丁寧な仕事だと感じさせてくれる物ばかりで感動しました。"}]
+},
   {
     "id": "ibusuki-seaside",
     "cat": "hotel",
@@ -1127,7 +1159,10 @@ window.CANDS = [
       "tk-ibusuki-seaside"
     ],
     "photo": "ibusuki-town"
-  },
+  ,
+ "ratings": [{"count": 1025, "score": 3.8, "src": "じゃらん"}],
+ "voices": [{"src": "jalan-ibusuki-seaside", "text": "部屋からみられる日の出が最高!!!"}]
+},
   {
     "id": "kirishima-hotel",
     "cat": "hotel",
@@ -3634,5 +3669,16 @@ window.CSRC = {
   "author": "@snack_joie",
   "excerpt": "ニシタチのスナックのお客様から聞いた居酒屋ランキングTOP5",
   "likes": "いいね698"
- }
+ },
+ "jalan-aoshima-hostel": {"author": "じゃらんnet", "id": "jalan-aoshima-hostel", "title": "青島フィッシャーマンズビーチサイドホステル＆スパのクチコミ・評判（じゃらんnet）", "type": "web", "url": "https://www.jalan.net/yad331902/kuchikomi/"},
+ "jalan-areaone": {"author": "じゃらんnet", "id": "jalan-areaone", "title": "ホテルエリアワン宮崎のクチコミ（じゃらんnet）", "type": "web", "url": "https://www.jalan.net/yad322369/kuchikomi/detail_15436670/"},
+ "jalan-art-kagoshima": {"author": "じゃらんnet", "id": "jalan-art-kagoshima", "title": "アートホテル鹿児島のクチコミ・評判（じゃらんnet）", "type": "web", "url": "https://www.jalan.net/yad388632/kuchikomi/"},
+ "jalan-green-miyazaki": {"author": "じゃらんnet", "id": "jalan-green-miyazaki", "title": "宮崎グリーンホテルのクチコミ・評判（じゃらんnet）", "type": "web", "url": "https://www.jalan.net/yad398510/kuchikomi/"},
+ "jalan-ibusuki-seaside": {"author": "じゃらんnet", "id": "jalan-ibusuki-seaside", "title": "指宿のホテルランキング（じゃらんnet）", "type": "web", "url": "https://www.jalan.net/ranking/hotel/SML_460505.html"},
+ "jalan-kai-kirishima": {"author": "じゃらんnet", "id": "jalan-kai-kirishima", "title": "星野リゾート 界 霧島のクチコミ・評判（じゃらんnet）", "type": "web", "url": "https://www.jalan.net/yad360245/kuchikomi/"},
+ "jalan-koko": {"author": "じゃらんnet", "id": "jalan-koko", "title": "KOKO HOTEL 鹿児島天文館のクチコミ・評判（じゃらんnet）", "type": "web", "url": "https://www.jalan.net/yad370718/kuchikomi/"},
+ "jalan-kokoro-ibusuki": {"author": "じゃらんnet", "id": "jalan-kokoro-ibusuki", "title": "指宿こころの宿のクチコミ・評判（じゃらんnet）", "type": "web", "url": "https://www.jalan.net/yad362396/kuchikomi/"},
+ "jalan-plaza-tenmonkan": {"author": "じゃらんnet", "id": "jalan-plaza-tenmonkan", "title": "かごしまプラザホテル天文館のクチコミ（じゃらんnet）", "type": "web", "url": "https://www.jalan.net/yad320449/kuchikomi/detail_15387592/"},
+ "rakuten-mango": {"author": "楽天トラベル", "id": "rakuten-mango", "title": "マンゴーホテル宮崎のクチコミ・レビュー（楽天トラベル）", "type": "web", "url": "https://travel.rakuten.co.jp/HOTEL/191880/review.html"},
+ "rakuten-richmond": {"author": "楽天トラベル", "id": "rakuten-richmond", "title": "リッチモンドホテル鹿児島金生町のクチコミ・レビュー（楽天トラベル）", "type": "web", "url": "https://travel.rakuten.co.jp/HOTEL/20548/review.html"}
 };
