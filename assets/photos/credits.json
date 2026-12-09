@@ -3,29 +3,10 @@
   {
    "file": "assets/photos/kumamoto-airport-1.jpg",
    "small": "assets/photos/kumamoto-airport-1-s.jpg",
-   "title": "230707-M-EL839-1006 - Resolute Dragon 23 CPX Deployment.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:230707-M-EL839-1006_-_Resolute_Dragon_23_CPX_Deployment.jpg",
-   "author": "1st Lt. Kazuma Engelkemier",
-   "license": "Public domain",
-   "licenseUrl": ""
-  },
-  {
-   "file": "assets/photos/kumamoto-airport-2.jpg",
-   "small": "assets/photos/kumamoto-airport-2-s.jpg",
-   "title": "Kumamoto airport 20220909091756 (52648266766).jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Kumamoto_airport_20220909091756_(52648266766).jpg",
-   "author": "inunami",
-   "license": "CC BY 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
-  },
-  {
-   "file": "assets/photos/kumamoto-airport-3.jpg",
-   "small": "assets/photos/kumamoto-airport-3-s.jpg",
-   "title": "Kumamoto airport 20220909094102 (52648265146).jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Kumamoto_airport_20220909094102_(52648265146).jpg",
-   "author": "inunami",
-   "license": "CC BY 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+   "title": "Kumamoto Airport 2023.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Kumamoto_Airport_2023.JPG",
+   "author": "hyolee2",
+   "license": "CC BY-SA 4.0"
   }
  ],
  "kusasenri": [
@@ -304,29 +285,10 @@
   {
    "file": "assets/photos/kirishima-jingu-1.jpg",
    "small": "assets/photos/kirishima-jingu-1-s.jpg",
-   "title": "Kirishima-Jingu Station (Exterior).jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Kirishima-Jingu_Station_(Exterior).jpg",
-   "author": "Fred Cherrygarden",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
-  },
-  {
-   "file": "assets/photos/kirishima-jingu-2.jpg",
-   "small": "assets/photos/kirishima-jingu-2-s.jpg",
    "title": "Kirishima-Jingu Front.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:Kirishima-Jingu_Front.jpg",
    "author": "MaedaAkihiko",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  {
-   "file": "assets/photos/kirishima-jingu-3.jpg",
-   "small": "assets/photos/kirishima-jingu-3-s.jpg",
-   "title": "Jingu bridge of Kirishima-jingū (Kirishima, Kagoshima) VLux5 hdsr 01.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Jingu_bridge_of_Kirishima-jing%C5%AB_(Kirishima,_Kagoshima)_VLux5_hdsr_01.jpg",
-   "author": "Hyppolyte de Saint-Rambert",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+   "license": "CC BY-SA 4.0"
   }
  ],
  "sengan-en": [
@@ -748,36 +710,6 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   }
  ],
- "c-ogura": [
-  {
-   "file": "assets/photos/ogura-1.jpg",
-   "small": "assets/photos/ogura-1-s.jpg",
-   "title": "Chicken nanban jetalone in Tsukishima, Tokyo.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Chicken_nanban_jetalone_in_Tsukishima,_Tokyo.jpg",
-   "author": "{{{photographer}}} from Okinawan and Kyusyu restaurant Diamo",
-   "license": "CC BY 2.0"
-  }
- ],
- "c-karamen": [
-  {
-   "file": "assets/photos/karamen-1.jpg",
-   "small": "assets/photos/karamen-1-s.jpg",
-   "title": "Karamen (Spicy noodles) of Kochiya Restaurant.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Karamen_(Spicy_noodles)_of_Kochiya_Restaurant.jpg",
-   "author": "そらみみ",
-   "license": "CC BY-SA 4.0"
-  }
- ],
- "c-jidori-sumibi": [
-  {
-   "file": "assets/photos/jidori-1.jpg",
-   "small": "assets/photos/jidori-1-s.jpg",
-   "title": "Charcoal-grilled chicken bowl of Sukiya.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Charcoal-grilled_chicken_bowl_of_Sukiya.jpg",
-   "author": "毒島みるく",
-   "license": "CC0"
-  }
- ],
  "c-sogen": [
   {
    "file": "assets/photos/yakitori-1.jpg",
@@ -786,16 +718,6 @@
    "page": "https://commons.wikimedia.org/wiki/File:DSCF0302_Skewers_of_marinated_squid_grilling_over_glowing_charcoal_embers.jpg",
    "author": "PattayaPatrol",
    "license": "CC BY-SA 4.0"
-  }
- ],
- "c-naokichan": [
-  {
-   "file": "assets/photos/nobeoka-1.jpg",
-   "small": "assets/photos/nobeoka-1-s.jpg",
-   "title": "ギンカガミ caught in Miyazaki Nobeoka.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:%E3%82%AE%E3%83%B3%E3%82%AB%E3%82%AC%E3%83%9F_caught_in_Miyazaki_Nobeoka.jpg",
-   "author": "Syced",
-   "license": "CC0"
   }
  ],
  "c-komurasaki": [
@@ -808,16 +730,6 @@
    "license": "CC BY 3.0"
   }
  ],
- "c-seraku": [
-  {
-   "file": "assets/photos/kurobuta-shabu-1.jpg",
-   "small": "assets/photos/kurobuta-shabu-1-s.jpg",
-   "title": "HK 鰂魚涌 Quarry Bay 康怡廣場 Kornhill Plaza Shabu Sai Restaurant 火鍋 hot pot diner January 2019 SSG pork fillets.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:HK_%E9%B0%82%E9%AD%9A%E6%B6%8C_Quarry_Bay_%E5%BA%B7%E6%80%A1%E5%BB%A3%E5%A0%B4_Kornhill_Plaza_Shabu_Sai_Restaurant_%E7%81%AB%E9%8D%8B_hot_pot_diner_January_2019_SSG_pork_fillets.jpg",
-   "author": "Buaismoo",
-   "license": "CC BY-SA 4.0"
-  }
- ],
  "c-kura-ramen": [
   {
    "file": "assets/photos/kirishima-ramen-1.jpg",
@@ -828,44 +740,24 @@
    "license": "CC BY-SA 2.0"
   }
  ],
- "c-dondon": [
-  {
-   "file": "assets/photos/ijuuin-ramen-1.jpg",
-   "small": "assets/photos/ijuuin-ramen-1-s.jpg",
-   "title": "Ikkousha tonkotsu bowl.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Ikkousha_tonkotsu_bowl.jpg",
-   "author": "Wesoree",
-   "license": "CC BY-SA 4.0"
-  }
- ],
- "c-kokoro-amami": [
-  {
-   "file": "assets/photos/amami-food-1.jpg",
-   "small": "assets/photos/amami-food-1-s.jpg",
-   "title": "Habu-Sake in Amami-Oshima.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Habu-Sake_in_Amami-Oshima.jpg",
-   "author": "Ozizo",
-   "license": "Public domain"
-  }
- ],
  "c-minatoya": [
   {
-   "file": "assets/photos/keihan-1.jpg",
-   "small": "assets/photos/keihan-1-s.jpg",
-   "title": "Keihan Bus Kadoma Branch.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Keihan_Bus_Kadoma_Branch.jpg",
-   "author": "Mr.ちゅらさん",
-   "license": "CC BY-SA 4.0"
+   "file": "assets/photos/minatoya-photo.jpg",
+   "small": "assets/photos/minatoya-photo-s.jpg",
+   "title": "Chicken soup rice 鶏飯定食 (2038424703).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chicken_soup_rice_%E9%B6%8F%E9%A3%AF%E5%AE%9A%E9%A3%9F_(2038424703).jpg",
+   "author": "Yamaguchi Yoshiaki from Japan",
+   "license": "CC BY-SA 2.0"
   }
  ],
  "c-ayamaru": [
   {
-   "file": "assets/photos/ayamaru-1.jpg",
-   "small": "assets/photos/ayamaru-1-s.jpg",
-   "title": "Papoea 's in een vlakte bij het Amaroe-meer in de Vogelkop, KITLV 98457.tiff",
-   "page": "https://commons.wikimedia.org/wiki/File:Papoea_%27s_in_een_vlakte_bij_het_Amaroe-meer_in_de_Vogelkop,_KITLV_98457.tiff",
-   "author": "AnonymousUnknown author",
-   "license": "CC BY 4.0"
+   "file": "assets/photos/ayamaru-photo.jpg",
+   "small": "assets/photos/ayamaru-photo-s.jpg",
+   "title": "あやまる岬公園 - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E3%81%82%E3%82%84%E3%81%BE%E3%82%8B%E5%B2%AC%E5%85%AC%E5%9C%92_-_panoramio.jpg",
+   "author": "tinbotu",
+   "license": "CC BY-SA 3.0"
   }
  ],
  "c-yurigahama": [
@@ -898,254 +790,44 @@
    "license": "CC BY 3.0"
   }
  ],
- "c-plarail-gh": [
-  {
-   "file": "assets/photos/miyazaki-city-night-1.jpg",
-   "small": "assets/photos/miyazaki-city-night-1-s.jpg",
-   "title": "Tachibana-dori Street near Miyazaki City Hall.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Tachibana-dori_Street_near_Miyazaki_City_Hall.jpg",
-   "author": "そらみみ",
-   "license": "CC BY-SA 4.0"
-  }
- ],
- "c-tsutaya-ryokan": [
-  {
-   "file": "assets/photos/ryokan-room-1.jpg",
-   "small": "assets/photos/ryokan-room-1-s.jpg",
-   "title": "Ryokan Matsumae in Nara.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Ryokan_Matsumae_in_Nara.jpg",
-   "author": "Mx. Granger",
-   "license": "CC0"
-  }
- ],
  "c-kai-kirishima": [
   {
-   "file": "assets/photos/kirishima-onsen-1.jpg",
-   "small": "assets/photos/kirishima-onsen-1-s.jpg",
-   "title": "Maruo Onsen Kirishima18s5s4592.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Maruo_Onsen_Kirishima18s5s4592.jpg",
-   "author": "663highland",
-   "license": "CC BY 2.5"
-  }
- ],
- "c-balinokaze": [
-  {
-   "file": "assets/photos/nichinan-coast-1.jpg",
-   "small": "assets/photos/nichinan-coast-1-s.jpg",
-   "title": "Route220 Nichinan Coast 01.JPG",
-   "page": "https://commons.wikimedia.org/wiki/File:Route220_Nichinan_Coast_01.JPG",
-   "author": "ja:User:Sanjo",
-   "license": "CC BY-SA 3.0"
-  }
- ],
- "c-areaone": [
-  {
-   "file": "assets/photos/miyazaki-station-1.jpg",
-   "small": "assets/photos/miyazaki-station-1-s.jpg",
-   "title": "Miyazaki Station 20170219.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Miyazaki_Station_20170219.jpg",
-   "author": "Suicasmo",
-   "license": "CC BY-SA 4.0"
-  }
- ],
- "c-green-hotel-miyazaki": [
-  {
-   "file": "assets/photos/hotel-room-1.jpg",
-   "small": "assets/photos/hotel-room-1-s.jpg",
-   "title": "Peking and the overland route (1917) (14784609655).jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Peking_and_the_overland_route_(1917)_(14784609655).jpg",
-   "author": "Internet Archive Book Images",
-   "license": "No restrictions"
-  }
- ],
- "c-mango-hotel": [
-  {
-   "file": "assets/photos/hotel-room-1.jpg",
-   "small": "assets/photos/hotel-room-1-s.jpg",
-   "title": "Peking and the overland route (1917) (14784609655).jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Peking_and_the_overland_route_(1917)_(14784609655).jpg",
-   "author": "Internet Archive Book Images",
-   "license": "No restrictions"
-  }
- ],
- "c-koko-hotel": [
-  {
-   "file": "assets/photos/tenmonkan-1.jpg",
-   "small": "assets/photos/tenmonkan-1-s.jpg",
-   "title": "Tenmonkan 天文館文化通り Coco! - Mar 24, 2012.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Tenmonkan_%E5%A4%A9%E6%96%87%E9%A4%A8%E6%96%87%E5%8C%96%E9%80%9A%E3%82%8A_Coco!_-_Mar_24,_2012.jpg",
-   "author": "Karl Baron",
-   "license": "CC BY 2.0"
-  }
- ],
- "c-art-hotel-kagoshima": [
-  {
-   "file": "assets/photos/hotel-room-1.jpg",
-   "small": "assets/photos/hotel-room-1-s.jpg",
-   "title": "Peking and the overland route (1917) (14784609655).jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Peking_and_the_overland_route_(1917)_(14784609655).jpg",
-   "author": "Internet Archive Book Images",
-   "license": "No restrictions"
-  }
- ],
- "c-plaza-tenmonkan": [
-  {
-   "file": "assets/photos/tenmonkan-1.jpg",
-   "small": "assets/photos/tenmonkan-1-s.jpg",
-   "title": "Tenmonkan 天文館文化通り Coco! - Mar 24, 2012.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Tenmonkan_%E5%A4%A9%E6%96%87%E9%A4%A8%E6%96%87%E5%8C%96%E9%80%9A%E3%82%8A_Coco!_-_Mar_24,_2012.jpg",
-   "author": "Karl Baron",
-   "license": "CC BY 2.0"
-  }
- ],
- "c-kokoro-ibusuki": [
-  {
-   "file": "assets/photos/ibusuki-town-1.jpg",
-   "small": "assets/photos/ibusuki-town-1-s.jpg",
-   "title": "Ibusuki hot sands- coast - panoramio.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Ibusuki_hot_sands-_coast_-_panoramio.jpg",
-   "author": "BirdsEyeLV",
-   "license": "CC BY-SA 3.0"
-  }
- ],
- "c-ibusuki-seaside": [
-  {
-   "file": "assets/photos/ibusuki-town-1.jpg",
-   "small": "assets/photos/ibusuki-town-1-s.jpg",
-   "title": "Ibusuki hot sands- coast - panoramio.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Ibusuki_hot_sands-_coast_-_panoramio.jpg",
-   "author": "BirdsEyeLV",
-   "license": "CC BY-SA 3.0"
+   "file": "assets/photos/kai-kirishima-photo.jpg",
+   "small": "assets/photos/kai-kirishima-photo-s.jpg",
+   "title": "Kai kirishima slopecar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kai_kirishima_slopecar.jpg",
+   "author": "ブルーノ・プラス",
+   "license": "CC BY 4.0"
   }
  ],
  "c-kirishima-hotel": [
   {
-   "file": "assets/photos/kirishima-onsen-1.jpg",
-   "small": "assets/photos/kirishima-onsen-1-s.jpg",
-   "title": "Maruo Onsen Kirishima18s5s4592.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Maruo_Onsen_Kirishima18s5s4592.jpg",
-   "author": "663highland",
-   "license": "CC BY 2.5"
-  }
- ],
- "c-longbeach-amami": [
-  {
-   "file": "assets/photos/amami-beach-1.jpg",
-   "small": "assets/photos/amami-beach-1-s.jpg",
-   "title": "Amami-Tomori beach 20040712.JPG",
-   "page": "https://commons.wikimedia.org/wiki/File:Amami-Tomori_beach_20040712.JPG",
-   "author": "投稿者自身による撮影",
-   "license": "Public domain"
-  }
- ],
- "c-en-hostel": [
-  {
-   "file": "assets/photos/dormitory-1.jpg",
-   "small": "assets/photos/dormitory-1-s.jpg",
-   "title": "Hostel 6-bed dorm room, Kuching, Malaysia.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Hostel_6-bed_dorm_room,_Kuching,_Malaysia.jpg",
-   "author": "Sgroey",
-   "license": "CC BY 4.0"
-  }
- ],
- "c-namine": [
-  {
-   "file": "assets/photos/amami-beach-1.jpg",
-   "small": "assets/photos/amami-beach-1-s.jpg",
-   "title": "Amami-Tomori beach 20040712.JPG",
-   "page": "https://commons.wikimedia.org/wiki/File:Amami-Tomori_beach_20040712.JPG",
-   "author": "投稿者自身による撮影",
-   "license": "Public domain"
-  }
- ],
- "c-shima-hotel": [
-  {
-   "file": "assets/photos/yuri-beach-1.jpg",
-   "small": "assets/photos/yuri-beach-1-s.jpg",
-   "title": "Pumice from the 13 August 2021 explosive eruption of Fukutoku-Okanoba Volcano (Bonin Islands, western Pacific Ocean) 4.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Pumice_from_the_13_August_2021_explosive_eruption_of_Fukutoku-Okanoba_Volcano_(Bonin_Islands,_western_Pacific_Ocean)_4.jpg",
-   "author": "James St. John",
-   "license": "CC BY 2.0"
+   "file": "assets/photos/kirishima-hotel-photo.jpg",
+   "small": "assets/photos/kirishima-hotel-photo-s.jpg",
+   "title": "Kirishima Hotel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kirishima_Hotel.jpg",
+   "author": "Totti",
+   "license": "CC0"
   }
  ],
  "c-pricia-yoron": [
   {
-   "file": "assets/photos/resort-pool-1.jpg",
-   "small": "assets/photos/resort-pool-1-s.jpg",
-   "title": "Relaxing summer day at a resort with a pool and beach view.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Relaxing_summer_day_at_a_resort_with_a_pool_and_beach_view.jpg",
-   "author": "Shixart1985",
-   "license": "CC BY 2.0"
-  }
- ],
- "c-amada-yoron": [
-  {
-   "file": "assets/photos/resort-pool-1.jpg",
-   "small": "assets/photos/resort-pool-1-s.jpg",
-   "title": "Relaxing summer day at a resort with a pool and beach view.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Relaxing_summer_day_at_a_resort_with_a_pool_and_beach_view.jpg",
-   "author": "Shixart1985",
-   "license": "CC BY 2.0"
-  }
- ],
- "c-mangrove-canoe": [
-  {
-   "file": "assets/photos/mangrove-canoe-1.jpg",
-   "small": "assets/photos/mangrove-canoe-1-s.jpg",
-   "title": "October 2014 Kayak (20) (15357328619).jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:October_2014_Kayak_(20)_(15357328619).jpg",
-   "author": "Isles Yacht Club",
-   "license": "CC BY 2.0"
-  }
- ],
- "c-umigame-snorkel": [
-  {
-   "file": "assets/photos/sea-turtle-1.jpg",
-   "small": "assets/photos/sea-turtle-1-s.jpg",
-   "title": "A Sea Turtle in Hawaii.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:A_Sea_Turtle_in_Hawaii.jpg",
-   "author": "Chloekwak",
-   "license": "CC BY-SA 4.0"
-  }
- ],
- "c-skindive-yoron": [
-  {
-   "file": "assets/photos/sea-turtle-1.jpg",
-   "small": "assets/photos/sea-turtle-1-s.jpg",
-   "title": "A Sea Turtle in Hawaii.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:A_Sea_Turtle_in_Hawaii.jpg",
-   "author": "Chloekwak",
-   "license": "CC BY-SA 4.0"
-  }
- ],
- "c-surf-miyazaki": [
-  {
-   "file": "assets/photos/surfing-miyazaki-1.jpg",
-   "small": "assets/photos/surfing-miyazaki-1-s.jpg",
-   "title": "La horde - Surfers riding a wave in Paea, Tahiti.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:La_horde_-_Surfers_riding_a_wave_in_Paea,_Tahiti.jpg",
-   "author": "Brigittebourger Brigitte Bourger",
-   "license": "CC BY-SA 4.0"
-  }
- ],
- "c-aso-buggy": [
-  {
-   "file": "assets/photos/atv-buggy-1.jpg",
-   "small": "assets/photos/atv-buggy-1-s.jpg",
-   "title": "Wayehutta off highway vehicle (OHV) system, Nantahala National Forest LOC 2011592133.tif",
-   "page": "https://commons.wikimedia.org/wiki/File:Wayehutta_off_highway_vehicle_(OHV)_system,_Nantahala_National_Forest_LOC_2011592133.tif",
-   "author": "United States. Forest Service. Southern Region",
-   "license": "Public domain"
+   "file": "assets/photos/pricia-yoron-photo.jpg",
+   "small": "assets/photos/pricia-yoron-photo-s.jpg",
+   "title": "Yoron PRICIA 0122.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yoron_PRICIA_0122.jpg",
+   "author": "Rsa",
+   "license": "CC BY-SA 3.0"
   }
  ],
  "c-forest-adv": [
   {
-   "file": "assets/photos/zipline-1.jpg",
-   "small": "assets/photos/zipline-1-s.jpg",
-   "title": "New Hampshire-Zipline Sign (15119987228).jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:New_Hampshire-Zipline_Sign_(15119987228).jpg",
-   "author": "Dennis G. Jarvis",
-   "license": "CC BY-SA 2.0"
+   "file": "assets/photos/forest-adv-photo.jpg",
+   "small": "assets/photos/forest-adv-photo-s.jpg",
+   "title": "Fukiage beach.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Fukiage_beach.JPG",
+   "author": "Snap55",
+   "license": "CC BY 3.0"
   }
  ],
  "c-sakurajima-guide": [
