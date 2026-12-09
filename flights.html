@@ -63,7 +63,7 @@
 <header class="top">
   <a class="back" href="./">← 旅行サイトに戻る</a>
   <h1>特典航空券 空席・マイル</h1>
-  <p class="sub">便をタップで選択。合計マイルと予算22,000マイルの残りが上に表示されます。</p>
+  <p class="sub">便をタップで選択。1人あたりの合計と、予算22,000マイルの残りが上に表示されます。</p>
 </header>
 
 <div class="meter" id="meter"></div>
@@ -76,7 +76,7 @@
   ・最終確認: <span id="updated"></span></p>
 </footer>
 
-<script src="flights.js?v=1209c"></script>
+<script src="flights.js?v=1209d"></script>
 <script>
 (function(){
   var F = window.FLIGHTS;
@@ -93,15 +93,15 @@
       if (idx != null && leg.flights[idx]) { total1 += leg.flights[idx].miles; chosen++; }
     });
     var total2 = total1 * F.people;
-    var rest = F.budget - total2;
-    var pct = Math.min(100, Math.round(total2 / F.budget * 100));
+    var rest = F.budget - total1;
+    var pct = Math.min(100, Math.round(total1 / F.budget * 100));
     document.getElementById('meter').innerHTML =
-      '<div class="row"><span class="lab">選択中の合計（' + F.people + '人分）</span>' +
-      '<span class="big">' + fmt(total2) + ' <small>マイル</small></span></div>' +
+      '<div class="row"><span class="lab">選択中の合計（1人あたり）</span>' +
+      '<span class="big">' + fmt(total1) + ' <small>マイル</small></span></div>' +
       '<div class="bar"><i class="' + (rest < 0 ? 'over' : '') + '" style="width:' + pct + '%"></i></div>' +
-      '<div class="row"><span class="note">予算 ' + fmt(F.budget) + ' マイル ／ 残り ' + fmt(rest) + ' マイル' +
+      '<div class="row"><span class="note">予算 1人あたり ' + fmt(F.budget) + ' マイル ／ 残り ' + fmt(rest) + ' マイル' +
       (totalLegs ? '（' + chosen + ' / ' + totalLegs + ' 区間を選択中）' : '') + '</span>' +
-      '<span class="note">1人あたり ' + fmt(total1) + ' マイル</span></div>';
+      '<span class="note">' + F.people + '人分では ' + fmt(total2) + ' マイル</span></div>';
   }
 
   function renderLegs(){

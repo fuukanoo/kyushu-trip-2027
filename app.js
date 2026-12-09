@@ -410,7 +410,7 @@ function renderPlan() {
   <section class="blk" id="navcards"><div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
     <a href="flights.html" style="display:block;background:#22304A;color:#F5EFE2;border-radius:14px;padding:14px 16px;text-decoration:none">
       <div style="font-size:16px;font-weight:800">✈ 飛行機を決める</div>
-      <div style="font-size:12px;opacity:.85;margin-top:4px;line-height:1.6">特典航空券の空席と所要マイル一覧。便を選んで予算22,000マイルに収まるか確認できます</div>
+      <div style="font-size:12px;opacity:.85;margin-top:4px;line-height:1.6">特典航空券の空席と所要マイル一覧。便を選んで、1人あたり22,000マイルに収まるか確認できます</div>
       <div style="font-size:12px;font-weight:700;margin-top:6px">開く →</div></a>
     <a href="plan-proposal.html" style="display:block;background:#FFFDF8;color:#22304A;border:1.5px solid #C73E2C;border-radius:14px;padding:14px 16px;text-decoration:none">
       <div style="font-size:16px;font-weight:800;color:#C73E2C">提案プラン（案）</div>
