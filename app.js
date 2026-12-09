@@ -301,6 +301,7 @@ function normalize(d) {
   for (const k of ['hotels', 'spots', 'days', 'flights', 'budget']) if (!Array.isArray(d[k])) d[k] = JSON.parse(JSON.stringify(seed[k]));
   d.trip = d.trip || seed.trip;
   d.walica = d.walica || seed.walica;
+  d.memoDoc = d.memoDoc || seed.memoDoc;
   const fix = (arr) => arr.forEach((x) => { if (!x.id) x.id = uid(); });
   ['hotels', 'spots', 'flights', 'budget', 'days'].forEach((k) => fix(d[k]));
   d.days.forEach((day) => { if (!Array.isArray(day.items)) day.items = []; fix(day.items); });
@@ -430,6 +431,8 @@ function renderPlan() {
     <div class="tickets">${flights}</div>${addbtn('flight', 'フライトを追加')}</section>
   ${prepSection()}
 
+  ${d.memoDoc ? `<section class="blk" id="memo"><div class="h2row"><h2>メモ</h2></div>
+    <a class="walica-cta" href="${esc(d.memoDoc)}" target="_blank" rel="noopener">✎ みんなのメモ（Googleドキュメント）を開く</a></section>` : ''}
   <section class="blk" id="budget"><div class="h2row"><h2>予算</h2><small>1人あたり</small></div>
     <div class="budget">
       <div class="btotal"><b>${totalTxt}</b><span>${approx ? yen(total) : ''}</span></div>

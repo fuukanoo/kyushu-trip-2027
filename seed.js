@@ -95,5 +95,6 @@ window.SEED = {
   ],
   flights: [],
   budget: [],
-  walica: "https://walica.jp/group/01M9D8DXB38NENVA4P9JCVT83Z"
+  walica: "https://walica.jp/group/01M9D8DXB38NENVA4P9JCVT83Z",
+  memoDoc: "https://docs.google.com/document/d/1XkG9ThMOthspjUcuqMqpzL4Poj-p31V0sMnGaCODEiI/edit?usp=sharing"
 };
