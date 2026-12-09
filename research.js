@@ -214,7 +214,10 @@ window.CANDS = [
     "fit": ["貸しボートからの絶景鑑賞", "神話と神秘的な雰囲気に浸りたい", "遊歩道散策"],
     "cautions": ["ボートは事前予約が必要", "周辺駐車場の混雑に注意", "ボートは1隻4,000〜5,000円（30分・3人まで）。当日受付で混雑時は待ち時間あり"],
     "time": "所要 約2時間"
-  },
+  ,
+ "ratings": [{"count": 1653, "score": 4.4, "src": "じゃらん"}],
+ "voices": [{"src": "jalan-takachiho-rvw", "text": "ボートの漕ぎ方も乗る際に説明して下さり思った以上スムーズにボートで進む事ができました"}]
+},
   {
     "id": "aoshima-jinja",
     "cat": "spot",
@@ -331,7 +334,10 @@ window.CANDS = [
     "fit": ["指宿ならではの砂むし体感", "波音を聴きながらのデトックス・リフレッシュ"],
     "cautions": ["満潮時や悪天候時は全天候型砂むし場への案内となる"],
     "time": "所要 約1.5時間"
-  },
+  ,
+ "ratings": [{"count": 1493, "score": 4.3, "src": "じゃらん"}],
+ "voices": [{"src": "jalan-saraku-rvw", "text": "すぐに汗が出てきて、体全体がぽかぽかして砂の重さが運転の疲れをほぐしてくれて、十分満喫できました"}]
+},
   {
     "id": "chiran",
     "cat": "spot",
@@ -345,7 +351,10 @@ window.CANDS = [
     "fit": ["歴史的資料や遺書を通じた平和学習", "じっくりと時間をかけた鑑賞"],
     "cautions": ["精神的に深い重みを持つ展示内容のため静かな見学が推奨される"],
     "time": "所要 約2時間"
-  },
+  ,
+ "ratings": [{"count": 411, "score": 3.9, "src": "じゃらん"}],
+ "voices": [{"src": "jalan-chiran-rvw", "text": "知覧特攻会館を訪ねた後だったので、ひっそりと静かで心落ち着く事ができた"}]
+},
   {
     "id": "kirishima-jingu",
     "cat": "spot",
@@ -359,7 +368,10 @@ window.CANDS = [
     "fit": ["格調高い建築と国宝社殿の参拝", "森の静寂の中でのパワースポット巡り"],
     "cautions": ["行楽シーズンは周辺道路および駐車場が混雑する"],
     "time": "所要 約1時間"
-  },
+  ,
+ "ratings": [{"count": 1952, "score": 4.3, "src": "じゃらん"}],
+ "voices": [{"src": "jalan-kirishima-rvw", "text": "駐車場や売店トイレの場所からほんの少し境内に近付くと本当に心が洗われる感じの素晴らしい神社です"}]
+},
   {
     "id": "senganen",
     "cat": "spot",
@@ -374,7 +386,10 @@ window.CANDS = [
     "fit": ["桜島を望むスケールの大きな景観", "薩摩藩の歴史や伝統工芸の鑑賞", "名物名産品の食体験"],
     "cautions": ["敷地が広大で散策経路が長いため歩きやすい靴が必要"],
     "time": "所要 約2時間"
-  },
+  ,
+ "ratings": [{"count": 1314, "score": 4.3, "src": "じゃらん"}],
+ "voices": [{"src": "jalan-senganen-rvw", "text": "桜島の景色と庭園が織りなすコンビネーションは抜群で偽りなしに涙が出てきました"}]
+},
   {
     "id": "miyazaki-airport",
     "cat": "move",
@@ -3767,5 +3782,10 @@ window.CSRC = {
  "jalan-yoron-bbc-rvw": {"author": "み", "title": "ウミガメ - ヨロン島ビーチボーイクラブのクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_guide000000200191/kuchikomi/0005681613/"},
  "jalan-yurigahama": {"author": "じゃらんnet", "title": "百合ヶ浜 アクセス・営業時間・料金情報 - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_46535ab2052043768/"},
  "jalan-yurigahama-rvw": {"author": "yasuaki", "title": "360度絶景の露天風呂 - 百合ヶ浜のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_46535ab2052043768/kuchikomi/0005043920/"},
- "yahoo-senberoya": {"author": "Yahoo!マップ", "title": "せんべろ屋 - 宮崎市中央通/居酒屋 | Yahoo!マップ", "type": "web", "url": "https://map.yahoo.co.jp/v3/place/KQrOFIaiP3c"}
+ "yahoo-senberoya": {"author": "Yahoo!マップ", "title": "せんべろ屋 - 宮崎市中央通/居酒屋 | Yahoo!マップ", "type": "web", "url": "https://map.yahoo.co.jp/v3/place/KQrOFIaiP3c"},
+ "jalan-chiran-rvw": {"author": "Maro", "title": "手入れが行き届く庭園で和む - 知覧武家屋敷庭園群のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_46344ad2150016962/kuchikomi/0005839814/"},
+ "jalan-kirishima-rvw": {"author": "あき", "title": "とても癒される空間 - 霧島神宮のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_46449ag2130011701/kuchikomi/0005863955/"},
+ "jalan-saraku-rvw": {"author": "たかな", "title": "砂むし会館「砂楽」のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_46210cc3360049272/kuchikomi/0001373941/"},
+ "jalan-senganen-rvw": {"author": "アルベル", "title": "眺めが最高、これに尽きる - 仙巌園のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_46201ah2140016357/kuchikomi/0005918235/"},
+ "jalan-takachiho-rvw": {"author": "リョウ", "title": "高千穂峡のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_45441ab2040005810/kuchikomi/0005842457/"}
 };
