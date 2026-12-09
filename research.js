@@ -1987,6 +1987,9 @@ window.CANDS = [
  "sources": [
   "tk-area13"
  ]
+,
+ "ratings": [{"count": 27, "score": 4.8, "src": "Googleマップ"}],
+ "voices": [{"src": "apese-area13", "text": "広くて大人数入れるから貸切にはオススメ。50人〜70人は余裕で入る。ダーツ、カラオケ、ゲームもできるのは盛り上がる。"}]
 },
 {
  "id": "matsuyama-naha",
@@ -2209,6 +2212,9 @@ window.CANDS = [
  "sources": [
   "tk-ocean"
  ]
+,
+ "ratings": [{"count": 27, "score": 3.22, "src": "食べログ"}, {"count": 1174, "score": 4.6, "src": "Googleマップ"}],
+ "voices": [{"src": "tabelog-ocean-rvw", "text": "久茂地の隠れ家ビストロ。新鮮な生牡蠣は濃厚でクリーミー"}]
 },
 {
  "id": "bar-blossom",
@@ -2248,6 +2254,9 @@ window.CANDS = [
  "sources": [
   "tk-blossom"
  ]
+,
+ "ratings": [{"count": 48, "score": 4.9, "src": "Googleマップ"}],
+ "voices": [{"src": "blog-blossom", "text": "シャリが小ぶりで好きなタイプのお寿司だな。"}]
 },
 {
  "id": "shimodori",
@@ -2606,6 +2615,9 @@ window.CANDS = [
  "sources": [
   "tk-minatohare"
  ]
+,
+ "ratings": [{"count": 47, "score": 4.4, "src": "Googleマップ"}],
+ "voices": [{"src": "hotpepper-minatohare", "text": "海鮮丼はお魚が新鮮で美味しかったですが個人的には酢飯が好みなので"}]
 },
 {
  "id": "michishirube",
@@ -3898,5 +3910,9 @@ window.CSRC = {
  "4travel-nakachaya": {"author": "フォートラベル", "title": "中茶屋公園 クチコミ・アクセス・周辺情報｜フォートラベル", "type": "web", "url": "https://4travel.jp/dm_shisetsu/11362640"},
  "apese-forest-adv": {"author": "グルコミ", "title": "フォレストアドベンチャー・吹上浜 - グルコミ", "type": "web", "url": "https://apese.net/?id=10730429"},
  "apese-skindive": {"author": "グルコミ", "title": "スキンダイブ与論 - グルコミ", "type": "web", "url": "https://apese.net/?id=5624638"},
- "jalan-aso-buggy-rvw": {"author": "やまんば", "title": "阿蘇を体感するならバキー - 阿蘇ネイチャーランドのクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_43422ca3370051120/kuchikomi/0005924536/"}
+ "jalan-aso-buggy-rvw": {"author": "やまんば", "title": "阿蘇を体感するならバキー - 阿蘇ネイチャーランドのクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_43422ca3370051120/kuchikomi/0005924536/"},
+ "apese-area13": {"author": "グルコミ", "title": "アミューズメントバー エリア13鹿児島店 - グルコミ", "type": "web", "url": "https://apese.net/?id=10244115"},
+ "blog-blossom": {"author": "那覇で食べ飲み日記２", "title": "寿司の食べられるＢａｒ ＢＬＯＳＳＯＭ〈ブロッサム〉", "type": "blog", "url": "https://hachi1967.ti-da.net/e12842006.html"},
+ "hotpepper-minatohare": {"author": "てるぼうず", "title": "日南海鮮とちきん南蛮 みなと晴れの口コミ | ホットペッパーグルメ", "type": "web", "url": "https://www.hotpepper.jp/strJ004660214/report/"},
+ "tabelog-ocean-rvw": {"author": "Ash1000", "title": "『再訪問』by Ash1000 : オーシャングッドテーブル 久茂地 - 食べログ", "type": "web", "url": "https://tabelog.com/okinawa/A4701/A470101/47033615/dtlrvwlst/B517196755/"}
 };
