@@ -58,7 +58,10 @@ window.CANDS = [
     "fit": ["SNS映えする風景を撮影したい", "ドライブ途中の立ち寄り"],
     "cautions": ["事前に潮汐表の確認が必須", "満潮・干潮時刻に合わせる必要がある"],
     "time": "所要 約30分"
-  },
+  ,
+ "ratings": [{"count": 83, "score": 4.2, "src": "じゃらん"}, {"count": 34, "score": 3.38, "src": "フォートラベル"}],
+ "voices": [{"src": "4travel-nagabeta", "text": "海中に続く道と電柱という幻想的な光景が見れるスポットです。"}]
+},
   {
     "id": "niko-tenbo",
     "cat": "spot",
@@ -87,7 +90,10 @@ window.CANDS = [
     "fit": ["天空の鳥居と海の大パノラマを撮影したい", "秘境感のある神社参拝"],
     "cautions": ["道幅が非常に狭い山道運転が必要", "往復の移動時間が長い"],
     "time": "所要 約1時間"
-  },
+  ,
+ "ratings": [{"count": 4, "score": 4.0, "src": "じゃらん"}, {"count": 853, "score": 4.6, "src": "Googleマップ"}],
+ "voices": [{"src": "jalan-kuratake-rvw", "text": "天空だけあって雲も手を伸ばすと捕まえられそうで爽快です。360°見渡せる美しい眺望は最高でした。"}]
+},
   {
     "id": "naha-airport",
     "cat": "move",
@@ -146,7 +152,10 @@ window.CANDS = [
     "fit": ["宇宙開発や科学技術への興味関心", "大型ロケット実物大模型の見学"],
     "cautions": ["天候による船・航空便の欠航リスク", "島内移動の手段確保が必要"],
     "time": "所要 約2時間"
-  },
+  ,
+ "ratings": [{"count": 7, "score": 4.8, "src": "じゃらん"}, {"count": 1243, "score": 4.5, "src": "Googleマップ"}],
+ "voices": [{"src": "jalan-jaxa-rvw", "text": "施設案内ツアーに予約して参加しました。普段入れないロケット展示の場所も見学できるのでオススメです。"}]
+},
   {
     "id": "jomon-sugi",
     "cat": "spot",
@@ -191,7 +200,10 @@ window.CANDS = [
     "fit": ["焼酎の醸造工程や文化に触れたい", "敷地内での食事・お土産購入"],
     "cautions": ["運転手は酒類の試飲不可", "試飲メインの場合は公共交通やタクシーが必要"],
     "time": "所要 約1.5時間"
-  },
+  ,
+ "ratings": [{"count": 85, "score": 4.2, "src": "じゃらん"}],
+ "voices": [{"src": "jalan-kirishima-factory-rvw", "text": "焼酎のできる過程を学び、芋の試食や焼酎の試飲もできてお酒好きにはたまらない場所だと思います。"}]
+},
   {
     "id": "kusasenri",
     "cat": "spot",
@@ -293,7 +305,10 @@ window.CANDS = [
     "fit": ["日南海岸のドライブ休憩", "展望デッキからの景色とソフトクリーム"],
     "cautions": ["休日や昼前後は駐車場が混雑しやすい"],
     "time": "所要 約30分"
-  },
+  ,
+ "ratings": [{"count": 724, "score": 4.0, "src": "じゃらん"}],
+ "voices": [{"src": "jalan-phoenix-rvw", "text": "景色絶景、お土産あり、ご当地アイスあり アイスを食べながら絶景見て写真撮ったり出来ていいよ^_^"}]
+},
   {
     "id": "sunmesse",
     "cat": "spot",
@@ -3849,5 +3864,10 @@ window.CSRC = {
  "jalan-suenaga": {"author": "じゃらんnet", "title": "味処すえなが - じゃらんnet", "type": "web", "url": "https://www.jalan.net/gourmet/grm_alikejpB000325206/"},
  "tabelog-naokichan": {"author": "食べログ", "title": "直ちゃん（なおちゃん） - 延岡/食堂 | 食べログ", "type": "web", "url": "https://tabelog.com/miyazaki/A4505/A450501/45000063/"},
  "yahoo-kokoro-amami": {"author": "Yahoo!マップ", "title": "鶏飯・島料理 こころ - Yahoo!マップ", "type": "web", "url": "https://map.yahoo.co.jp/v3/place/ynOcoyoUTTg"},
- "yahoo-shimasoba": {"author": "Yahoo!マップ", "title": "島そば一番地 那覇店 - Yahoo!マップ", "type": "web", "url": "https://map.yahoo.co.jp/v3/place/NxknySaDOG-"}
+ "yahoo-shimasoba": {"author": "Yahoo!マップ", "title": "島そば一番地 那覇店 - Yahoo!マップ", "type": "web", "url": "https://map.yahoo.co.jp/v3/place/NxknySaDOG-"},
+ "4travel-nagabeta": {"author": "フォートラベル", "title": "長部田海床路 クチコミ・アクセス・周辺情報｜フォートラベル", "type": "web", "url": "https://4travel.jp/dm_shisetsu/11367938"},
+ "jalan-jaxa-rvw": {"author": "かほ", "title": "入館無料の体感施設 - 宇宙科学技術館のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_46502cc3290032295/kuchikomi/0004032744/"},
+ "jalan-kirishima-factory-rvw": {"author": "こーみ", "title": "焼酎のできる過程が知れました - 霧島ファクトリーガーデンのクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_45202ae3342036854/kuchikomi/0005566815/"},
+ "jalan-kuratake-rvw": {"author": "みやびひめ", "title": "倉岳神社のクチコミ一覧 - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_43527ag2130140220/kuchikomi/"},
+ "jalan-phoenix-rvw": {"author": "なおりん", "title": "道の駅 フェニックスのクチコミ一覧 - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_45201aa1032043640/kuchikomi/page_2/"}
 };
