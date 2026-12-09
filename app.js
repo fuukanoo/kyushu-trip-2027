@@ -697,8 +697,8 @@ let memoTimer = null;
 function memoWhen(ts) { if (!ts) return ''; const d = new Date(ts); return (d.getMonth() + 1) + '/' + d.getDate() + ' ' + String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0'); }
 function renderMemo() {
   const ms = S.data.memos || [];
-  return `<div class="view memo-view">
-    <div class="memo-head"><h2>メモ</h2><span>書いたら自動で保存・共有されます</span></div>
+  return `<div class="view">
+    <section class="blk"><div class="h2row"><h2>メモ</h2><span class="memo-head-sub">書いたら自動で保存・共有されます</span></div>
     ${ms.map((m) => `<div class="memo-card" data-mid="${esc(m.id)}">
       <input class="memo-title" type="text" placeholder="タイトル" value="${esc(m.title || '')}">
       <textarea class="memo-body" placeholder="メモを書く…">${esc(m.body || '')}</textarea>
@@ -707,6 +707,7 @@ function renderMemo() {
     </div>`).join('')}
     <button class="memo-add" id="memo-add">＋ メモを追加</button>
     ${S.data.memoDoc ? `<a class="memo-doc" href="${esc(S.data.memoDoc)}" target="_blank" rel="noopener">✎ 大きな資料は Googleドキュメントで開く</a>` : ''}
+    </section>
   </div>`;
 }
 async function saveMemos() {

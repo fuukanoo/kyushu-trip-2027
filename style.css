@@ -52,18 +52,19 @@ img { display: block; }
 .top::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--line); opacity: 0; transition: opacity .2s; }
 .top.scrolled::after { opacity: 1; }
 .seg {
-  position: relative; display: grid; grid-template-columns: 1fr 1fr 1fr;
-  background: rgba(30, 43, 74, .07); border-radius: 999px; padding: 4px; width: min(320px, 100%);
+  position: relative; display: grid; grid-template-columns: repeat(4, 1fr);
+  background: rgba(30, 43, 74, .07); border-radius: 999px; padding: 4px; width: min(400px, 100%);
 }
 .seg button { position: relative; z-index: 1; height: 38px; border-radius: 999px; font-weight: 700; font-size: 15px; color: var(--ink-2); transition: color .25s var(--ease); }
-.seg button[aria-selected="true"] { color: var(--ink); }
+.seg button[aria-selected="true"] { color: var(--ink); font-weight: 800; }
 .seg .thumb {
-  position: absolute; top: 4px; bottom: 4px; left: 4px; width: calc((100% - 8px) / 3);
+  position: absolute; top: 4px; bottom: 4px; left: 4px; width: calc((100% - 8px) / 4);
   background: var(--card); border-radius: 999px; box-shadow: 0 1px 3px rgba(30,43,74,.14), 0 4px 10px rgba(30,43,74,.06);
   transition: transform .45s var(--spring);
 }
 .seg[data-tab="review"] .thumb { transform: translateX(100%); }
 .seg[data-tab="shiori"] .thumb { transform: translateX(200%); }
+.seg[data-tab="memo"] .thumb { transform: translateX(300%); }
 .sync { position: absolute; right: 18px; top: calc(env(safe-area-inset-top, 0px) + 27px); width: 8px; height: 8px; border-radius: 50%; background: var(--teal); opacity: .5; transition: background .2s; }
 .sync.saving { background: var(--gold); opacity: 1; animation: pulse 1s infinite; }
 .sync.off { background: var(--mute); }
@@ -727,7 +728,7 @@ html.ap-on body { overflow: hidden; }
 .pp-flows .flow-cta { margin: 0; }
 .st-more { grid-column: 1 / -1; position: relative; z-index: 1; margin-top: 10px; }
 .st-more .verdict, .st-more .cmp { margin-top: 0; }
-@media (max-width: 480px) { .seg { width: min(320px, calc(100% - 104px)); } }
+@media (max-width: 480px) { .seg { width: min(340px, calc(100% - 104px)); } .seg button { font-size: 13.5px; } }
 
 /* ============ 検討（FOLLOWUP-7）手本: Airbnb ウィッシュリスト＋Notion のステータス ============ */
 .rv-cats { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin: 0 -2px 4px; padding: 2px; }
@@ -1127,19 +1128,16 @@ body.sw-peek #sw { z-index: 55; }
 .swc-orgs .org-b { margin-left: 0; font-size: 11px; padding: 3px 9px; box-shadow: 0 1px 5px rgba(20,26,40,.35); }
 .org-tiktok { background: #111111; border-color: #111111; }
 
-.memo-view { max-width: 860px; margin: 0 auto; padding: 18px 16px 60px; }
-.memo-head { display: flex; align-items: baseline; gap: 10px; margin-bottom: 12px; }
-.memo-head h2 { font-size: 20px; }
-.memo-head span { font-size: 12px; color: var(--mute); }
-.memo-card { background: #FFFDF6; border: 1px solid #DDD2B8; border-radius: 10px; padding: 14px; margin-bottom: 12px; }
-.memo-title { width: 100%; border: none; border-bottom: 1px solid #E7DCC0; background: transparent; font: inherit; font-weight: 800; font-size: 16px; padding: 4px 2px 8px; color: #22304A; outline: none; }
-.memo-body { width: 100%; border: none; background: transparent; font: inherit; font-size: 15px; line-height: 1.7; padding: 10px 2px 4px; color: #22304A; outline: none; resize: none; min-height: 120px; }
-.memo-meta { display: flex; justify-content: space-between; align-items: center; margin-top: 6px; }
+.memo-head-sub { font-size: 12px; color: var(--mute); font-weight: 600; }
+.memo-card { background: var(--card); border-radius: var(--r-lg); box-shadow: var(--shadow); padding: 16px; margin-bottom: 14px; }
+.memo-title { width: 100%; border: none; border-bottom: 1px solid var(--line); background: transparent; font: inherit; font-weight: 800; font-size: 16.5px; padding: 2px 2px 9px; color: var(--ink); outline: none; }
+.memo-title:focus { border-bottom-color: var(--gold); }
+.memo-body { width: 100%; border: none; background: transparent; font: inherit; font-size: 15px; line-height: 1.75; padding: 10px 2px 2px; color: var(--ink); outline: none; resize: none; min-height: 120px; }
+.memo-body::placeholder, .memo-title::placeholder { color: var(--mute); }
+.memo-meta { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; }
 .memo-when { font-size: 11px; color: var(--mute); }
-.memo-del { font-size: 11px; color: #B0483A; background: none; border: 1px solid #E3C9C2; border-radius: 999px; padding: 3px 10px; cursor: pointer; }
-.memo-del.armed { background: #C73E2C; color: #fff; border-color: #C73E2C; }
-.memo-add { width: 100%; padding: 13px; border: 1.5px dashed #C9B98F; border-radius: 10px; background: transparent; color: #7A5E14; font-weight: 800; font-size: 14px; cursor: pointer; }
-.memo-doc { display: block; text-align: center; margin-top: 14px; font-size: 12.5px; color: var(--mute); }
-
-.rv-orgs { position: absolute; left: 8px; bottom: 8px; z-index: 2; display: flex; gap: 4px; }
-.rv-orgs .org-b { margin-left: 0; box-shadow: 0 1px 5px rgba(20,26,40,.3); }
+.memo-del { font-size: 11.5px; font-weight: 700; color: var(--red); background: none; border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; cursor: pointer; }
+.memo-del.armed { background: var(--red); color: #fff; border-color: var(--red); }
+.memo-add { width: 100%; height: 50px; border: 1.5px dashed rgba(30,43,74,.35); border-radius: 14px; background: rgba(30,43,74,.04); color: var(--ink); font: inherit; font-weight: 700; font-size: 14.5px; cursor: pointer; }
+.memo-add:active { transform: scale(.98); }
+.memo-doc { display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 14px; font-size: 12.5px; font-weight: 600; color: var(--ink-2); text-decoration: none; }
