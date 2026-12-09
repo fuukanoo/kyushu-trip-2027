@@ -3,7 +3,7 @@
    standard = 標準特典での実測（参考表示）
    空席・必要マイルは確認時点のもの。更新はMuseがJAL公式で再確認して反映する。 */
 window.FLIGHTS = {
-  updatedAt: "2026-12-09 20:51",
+  updatedAt: "2026-12-09 20:55",
   budget: 22000,
   people: 2,
   legs: [
@@ -47,10 +47,19 @@ window.FLIGHTS = {
     {
       id: "ron-oka-37", kind: "navi", status: "checked",
       date: "2027-03-07", dow: "日", from: "与論島", fromCode: "RNJ", to: "那覇", toCode: "OKA",
-      note: "3/7は全便満席でした（2026-12-09確認）。与論の滞在は3/8発に延ばす案が本命です。",
+      note: "3/7は全便満席でした（2026-12-09確認）。与論の滞在は3/8発に延ばす案が本命です（下の区間）。",
       flights: [
         { no: "JL3866", dep: "12:30", arr: "13:10", miles: 2250, cash: 240, seats: "満席" },
         { no: "NU816", dep: "14:25", arr: "15:00", miles: 2250, cash: 240, seats: "満席" }
+      ]
+    },
+    {
+      id: "ron-oka-38", kind: "navi", status: "checked",
+      date: "2027-03-08", dow: "月", from: "与論島", fromCode: "RNJ", to: "那覇", toCode: "OKA",
+      note: "本命の日。NU816に空席あり（残り3席、2026-12-09確認）。与論に2泊できる組み立てです。",
+      flights: [
+        { no: "JL3866", dep: "12:30", arr: "13:10", miles: 2250, cash: 240, seats: "満席" },
+        { no: "NU816", dep: "14:25", arr: "15:00", miles: 2250, cash: 240, seats: "残り3席" }
       ]
     },
     {
