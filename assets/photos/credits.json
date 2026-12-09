@@ -948,6 +948,22 @@
    "author": "ja:User:Sanjo",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+   "file": "assets/photos/kirishima-factory-photo2.jpg",
+   "small": "assets/photos/kirishima-factory-photo2-s.jpg",
+   "title": "霧島ファクトリーガーデン 看板",
+   "page": "https://www.umk.co.jp/mone/writers/%e3%80%90%e3%83%a9%e3%82%a4%e3%82%bf%e3%83%bc%e3%80%91%e3%83%9b%e3%83%aa%e3%83%9f%e3%83%9b/",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/kirishima-factory-photo3.jpg",
+   "small": "assets/photos/kirishima-factory-photo3-s.jpg",
+   "title": "霧島ファクトリーガーデン 入口看板",
+   "page": "https://ameblo-jp.com/obatetsu-marujyuna/page-2.html",
+   "author": "",
+   "license": ""
   }
  ],
  "c-takachiho": [
@@ -1571,6 +1587,112 @@
    "small": "assets/photos/amada-yoron-photo2-s.jpg",
    "title": "与論のビーチ（AMADA公式サイト）",
    "page": "https://amada-yoron.com/",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-mangrove-canoe": [
+  {
+   "file": "assets/photos/mangrove-canoe-photo.jpg",
+   "small": "assets/photos/mangrove-canoe-photo-s.jpg",
+   "title": "黒潮の森マングローブパーク カヌー（奄美ツアーズ）",
+   "page": "https://amami-tour.com/column/kuroshio-mangrove-park",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/mangrove-canoe-photo2.jpg",
+   "small": "assets/photos/mangrove-canoe-photo2-s.jpg",
+   "title": "黒潮の森 マングローブ原生林",
+   "page": "https://amami-tour.com/column/kuroshio-mangrove-park",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/mangrove-canoe-photo3.jpg",
+   "small": "assets/photos/mangrove-canoe-photo3-s.jpg",
+   "title": "マングローブのトンネルを漕ぐカヌーツアー",
+   "page": "https://jamesthaojp.blogspot.com/2021/07/10000-132930.html",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-umigame-snorkel": [
+  {
+   "file": "assets/photos/umigame-snorkel-photo.jpg",
+   "small": "assets/photos/umigame-snorkel-photo-s.jpg",
+   "title": "奄美の海亀シュノーケリング（奄美ツアーズ）",
+   "page": "https://amami-tour.com/plan_genre/activity",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/umigame-snorkel-photo2.jpg",
+   "small": "assets/photos/umigame-snorkel-photo2-s.jpg",
+   "title": "奄美シーランド 海亀シュノーケル（アソビュー）",
+   "page": "https://www.asoview.com/asorepo/1762479/",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-skindive-yoron": [
+  {
+   "file": "assets/photos/skindive-yoron-photo.jpg",
+   "small": "assets/photos/skindive-yoron-photo-s.jpg",
+   "title": "スキンダイブ与論 サンゴ礁",
+   "page": "https://physis.blue/yoron/",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/skindive-yoron-photo2.jpg",
+   "small": "assets/photos/skindive-yoron-photo2-s.jpg",
+   "title": "スキンダイブ与論 砂紋の海",
+   "page": "https://physis.blue/yoron/",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/skindive-yoron-photo3.jpg",
+   "small": "assets/photos/skindive-yoron-photo3-s.jpg",
+   "title": "スキンダイブ与論 海中の造形",
+   "page": "https://physis.blue/yoron/",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-surf-miyazaki": [
+  {
+   "file": "assets/photos/surf-miyazaki-photo.jpg",
+   "small": "assets/photos/surf-miyazaki-photo-s.jpg",
+   "title": "青島サーフィン体験 レッスン（KKday）",
+   "page": "https://www.kkday.com/en-ph/product/537361",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/surf-miyazaki-photo2.jpg",
+   "small": "assets/photos/surf-miyazaki-photo2-s.jpg",
+   "title": "青島海水浴場 サーフィン（宮崎市観光サイト）",
+   "page": "https://www.miyazaki-city.tourism.or.jp/spot/10136",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-aso-buggy": [
+  {
+   "file": "assets/photos/aso-buggy-photo.jpg",
+   "small": "assets/photos/aso-buggy-photo-s.jpg",
+   "title": "阿蘇 バギー体験（阿蘇市観光協会）",
+   "page": "https://www.asocity-kanko.jp/activity/buggy/",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/aso-buggy-photo2.jpg",
+   "small": "assets/photos/aso-buggy-photo2-s.jpg",
+   "title": "阿蘇ネイチャーランド バギーツアー",
+   "page": "https://www.tel-co.net/shop/spot/11547",
    "author": "",
    "license": ""
   }
