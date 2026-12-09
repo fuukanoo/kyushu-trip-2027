@@ -2117,6 +2117,783 @@ window.CANDS = [
   "tk-shimodori"
  ]
 }
+,
+{
+ "id": "senberoya",
+ "cat": "food",
+ "city": "宮崎",
+ "name": "串カツ酒場せんべろ屋",
+ "q": "せんべろ屋 宮崎 中央通",
+ "lat": 31.9155,
+ "lng": 131.4205,
+ "origins": [
+  "tiktok"
+ ],
+ "verdict": "◎",
+ "verdictLine": "せんべろセット1,100円（ドリンク3杯＋一品）。ニシタチ近くの串カツ酒場",
+ "tags": [
+  "せんべろ",
+  "激安",
+  "串カツ",
+  "ニシタチ",
+  "コスパ最強"
+ ],
+ "fit": [
+  "せんべろセット¥1,100と明朗",
+  "ニシタチのはしご酒の起点に"
+ ],
+ "cautions": [
+  "人気で混む時間帯あり"
+ ],
+ "time": "食事 1時間",
+ "costLine": "せんべろセット ¥1,100",
+ "costs": [
+  {
+   "label": "せんべろセット",
+   "jpy": 1100
+  }
+ ],
+ "sources": [
+  "tk-senberoya"
+ ]
+},
+{
+ "id": "shochu-roka",
+ "cat": "food",
+ "city": "宮崎",
+ "name": "焼酎Barろ過（中央通り）",
+ "q": "焼酎Bar ろ過 宮崎",
+ "lat": 31.9158,
+ "lng": 131.421,
+ "origins": [
+  "tiktok"
+ ],
+ "verdict": "○",
+ "verdictLine": "県内38蔵元の焼酎が揃う、ガラス張りの立ち飲み焼酎Bar",
+ "tags": [
+  "立ち飲み",
+  "焼酎",
+  "下町",
+  "地元民御用達",
+  "ディープ"
+ ],
+ "fit": [
+  "宮崎の焼酎文化を地元価格で",
+  "立ち飲みでサクッと寄れる"
+ ],
+ "cautions": [
+  "価格は動画に記載なし。金額は目安"
+ ],
+ "time": "1軒 45分",
+ "costLine": "立ち飲み ¥1,500前後（目安）",
+ "costs": [
+  {
+   "label": "立ち飲み1軒",
+   "jpy": 1500
+  }
+ ],
+ "sources": [
+  "tk-roka"
+ ],
+ "voices": [
+  {
+   "text": "宮崎県産の焼酎専門と言うだけあって、宮崎県内の38の蔵元の中から選べる",
+   "src": "tk-roka"
+  }
+ ]
+},
+{
+ "id": "chiyo",
+ "cat": "food",
+ "city": "宮崎",
+ "name": "お食事処ちよ（清武町）",
+ "q": "お食事処ちよ 宮崎 清武",
+ "lat": 31.852,
+ "lng": 131.391,
+ "origins": [
+  "tiktok"
+ ],
+ "verdict": "◎",
+ "verdictLine": "昼の4時間だけ営業。開店前から車が集まる、地元のチキン南蛮名店",
+ "tags": [
+  "チキン南蛮",
+  "ソウルフード",
+  "地元民御用達",
+  "行列のできる店",
+  "定食"
+ ],
+ "fit": [
+  "チキン南蛮定食¥1,150",
+  "昔ながらの定食屋の空気"
+ ],
+ "cautions": [
+  "昼のみ営業（4時間）。開店前から並ぶ",
+  "清武町は市街から少し離れる"
+ ],
+ "time": "食事 45分",
+ "costLine": "チキン南蛮定食 ¥1,150",
+ "costs": [
+  {
+   "label": "チキン南蛮定食",
+   "jpy": 1150
+  }
+ ],
+ "sources": [
+  "tk-chiyo"
+ ],
+ "voices": [
+  {
+   "text": "昼の4時間だけ営業の昔ながらの定食屋。開店前から車が集まる、地元のチキン南蛮名店",
+   "src": "tk-chiyo"
+  }
+ ]
+},
+{
+ "id": "sanpei",
+ "cat": "food",
+ "city": "宮崎",
+ "name": "お食事処三平（花ケ島）",
+ "q": "お食事処三平 宮崎",
+ "lat": 31.928,
+ "lng": 131.435,
+ "origins": [
+  "tiktok"
+ ],
+ "verdict": "◎",
+ "verdictLine": "昭和の食堂。定食は600円台から、チキンカツ定食720円",
+ "tags": [
+  "昭和レトロ",
+  "定食",
+  "激安",
+  "地元民御用達",
+  "ソウルフード"
+ ],
+ "fit": [
+  "定食¥600台〜と激安",
+  "地元で愛され続ける昭和の食堂"
+ ],
+ "cautions": [
+  "価格は動画に記載なし。金額は目安"
+ ],
+ "time": "食事 45分",
+ "costLine": "定食 ¥600台〜",
+ "costs": [
+  {
+   "label": "チキンカツ定食",
+   "jpy": 720
+  }
+ ],
+ "sources": [
+  "tk-sanpei"
+ ],
+ "voices": [
+  {
+   "text": "昭和の雰囲気が残る食堂。600円台から定食が選べて、地元で愛されているお店",
+   "src": "tk-sanpei"
+  }
+ ]
+},
+{
+ "id": "odashin",
+ "cat": "food",
+ "city": "宮崎",
+ "name": "釜揚うどん織田薪本店",
+ "q": "織田薪本店 宮崎 うどん",
+ "lat": 31.938,
+ "lng": 131.432,
+ "origins": [
+  "tiktok"
+ ],
+ "verdict": "○",
+ "verdictLine": "宮崎で長く愛される釜揚うどんの老舗",
+ "tags": [
+  "うどん",
+  "ソウルフード",
+  "地元民御用達",
+  "老舗",
+  "下町"
+ ],
+ "fit": [
+  "宮崎名物・釜揚うどんの代表格",
+  "地元民の日常の味"
+ ],
+ "cautions": [
+  "価格は動画に記載なし。金額は目安"
+ ],
+ "time": "食事 30分",
+ "costLine": "うどん ¥800前後（目安）",
+ "costs": [
+  {
+   "label": "釜揚うどん",
+   "jpy": 800
+  }
+ ],
+ "sources": [
+  "tk-odashin"
+ ],
+ "voices": [
+  {
+   "text": "宮崎で長く愛される店。地元で愛され続ける理由がわかりました",
+   "src": "tk-odashin"
+  }
+ ]
+},
+{
+ "id": "ramen-sada",
+ "cat": "food",
+ "city": "宮崎",
+ "name": "ラーメン定（国富町）",
+ "q": "ラーメン定 国富町",
+ "lat": 32.008,
+ "lng": 131.32,
+ "origins": [
+  "tiktok"
+ ],
+ "verdict": "○",
+ "verdictLine": "長年受け継がれるスープと麺。地元の人の懐かしい味",
+ "tags": [
+  "ラーメン",
+  "ソウルフード",
+  "地元民御用達",
+  "懐かしい味",
+  "下町"
+ ],
+ "fit": [
+  "観光地化されていない地元のラーメン",
+  "国富町は宮崎市から車で約30分"
+ ],
+ "cautions": [
+  "価格は動画に記載なし。金額は目安",
+  "宮崎市街からは少し足を伸ばす"
+ ],
+ "time": "食事 40分",
+ "costLine": "ラーメン ¥900前後（目安）",
+ "costs": [
+  {
+   "label": "ラーメン1杯",
+   "jpy": 900
+  }
+ ],
+ "sources": [
+  "tk-sada"
+ ],
+ "voices": [
+  {
+   "text": "長年受け継がれてきたスープと麺のバランスは、地元の人にとって懐かしい味として定着している",
+   "src": "tk-sada"
+  }
+ ]
+},
+{
+ "id": "minato-hare",
+ "cat": "food",
+ "city": "日南",
+ "name": "みなと晴れ（日南）",
+ "q": "みなと晴れ 日南 ランチ",
+ "lat": 31.605,
+ "lng": 131.395,
+ "origins": [
+  "tiktok"
+ ],
+ "verdict": "○",
+ "verdictLine": "地元テレビ局が紹介する、日南の海鮮とチキン南蛮のボリュームランチ",
+ "tags": [
+  "チキン南蛮",
+  "海鮮",
+  "日南",
+  "ソウルフード",
+  "地元民御用達"
+ ],
+ "fit": [
+  "日南ドライブの昼にちょうどいい",
+  "地元メディアの紹介する店"
+ ],
+ "cautions": [
+  "価格は動画に記載なし。金額は目安"
+ ],
+ "time": "食事 1時間",
+ "costLine": "ランチ ¥1,500前後（目安）",
+ "costs": [
+  {
+   "label": "ランチ",
+   "jpy": 1500
+  }
+ ],
+ "sources": [
+  "tk-minatohare"
+ ]
+},
+{
+ "id": "michishirube",
+ "cat": "food",
+ "city": "天文館",
+ "name": "ミチシルベ（天文館）",
+ "q": "ミチシルベ 鹿児島 天文館",
+ "lat": 31.5905,
+ "lng": 130.556,
+ "origins": [
+  "tiktok"
+ ],
+ "verdict": "◎",
+ "verdictLine": "「天文館で最安値」1杯99円・料理199円の居酒屋",
+ "tags": [
+  "せんべろ",
+  "激安",
+  "天文館",
+  "コスパ最強",
+  "下町"
+ ],
+ "fit": [
+  "ドリンク1杯¥99、料理¥199",
+  "天文館のはしご酒の起点に"
+ ],
+ "cautions": [
+  "価格は動画時点のもの。現地で再確認",
+  "人気で混む"
+ ],
+ "time": "1軒 1時間",
+ "costLine": "1杯 ¥99〜",
+ "costs": [
+  {
+   "label": "ドリンク1杯",
+   "jpy": 99
+  }
+ ],
+ "sources": [
+  "tk-michishirube"
+ ],
+ "voices": [
+  {
+   "text": "天文館で最安値！1杯99円の居酒屋",
+   "src": "tk-michishirube"
+  }
+ ]
+},
+{
+ "id": "enjoy-yatai",
+ "cat": "food",
+ "city": "天文館",
+ "name": "EN-JOY（天文館・屋台村）",
+ "q": "EN-JOY 屋台村 鹿児島",
+ "lat": 31.59,
+ "lng": 130.554,
+ "origins": [
+  "tiktok"
+ ],
+ "verdict": "○",
+ "verdictLine": "天文館の屋台村（千日町9-23）のせんべろ店。地元の投稿者がハマっている店",
+ "tags": [
+  "せんべろ",
+  "天文館",
+  "屋台村",
+  "激安",
+  "下町"
+ ],
+ "fit": [
+  "屋台村の雰囲気ごと楽しめる",
+  "地元民の日常の飲み"
+ ],
+ "cautions": [
+  "価格は動画に記載なし。金額は目安"
+ ],
+ "time": "1軒 1時間",
+ "costLine": "せんべろ ¥1,000前後（目安）",
+ "costs": [
+  {
+   "label": "せんべろ1軒",
+   "jpy": 1000
+  }
+ ],
+ "sources": [
+  "tk-enjoy"
+ ]
+},
+{
+ "id": "panakin",
+ "cat": "food",
+ "city": "天文館",
+ "name": "居酒屋ぱなきん（天文館）",
+ "q": "ぱなきん 鹿児島 天文館",
+ "lat": 31.591,
+ "lng": 130.555,
+ "origins": [
+  "tiktok"
+ ],
+ "verdict": "○",
+ "verdictLine": "県産食材の居酒屋。県産豚100％のつくね、黒毛和牛の煮込み",
+ "tags": [
+  "地元民御用達",
+  "天文館",
+  "居酒屋",
+  "コスパ最強",
+  "県産食材"
+ ],
+ "fit": [
+  "鹿児島の食材を地元の居酒屋で",
+  "千日町2-6"
+ ],
+ "cautions": [
+  "価格は動画に記載なし。金額は目安"
+ ],
+ "time": "食事 1.5時間",
+ "costLine": "1人 ¥3,000前後（目安）",
+ "costs": [
+  {
+   "label": "食事と酒",
+   "jpy": 3000
+  }
+ ],
+ "sources": [
+  "tk-panakin"
+ ]
+},
+{
+ "id": "dakkiya",
+ "cat": "food",
+ "city": "鹿児島",
+ "name": "暖気家（春山町）",
+ "q": "暖気家 鹿児島 ラーメン",
+ "lat": 31.623,
+ "lng": 130.476,
+ "origins": [
+  "tiktok"
+ ],
+ "verdict": "○",
+ "verdictLine": "「地元民がこよなく愛する拉麺屋」。麻婆あんそばと軟骨らーめん",
+ "tags": [
+  "ラーメン",
+  "地元民御用達",
+  "ソウルフード",
+  "下町",
+  "ディープ"
+ ],
+ "fit": [
+  "春山町の地元店。観光客はほぼいない",
+  "石で出す麻婆あんそばが名物"
+ ],
+ "cautions": [
+  "価格は動画に記載なし。金額は目安",
+  "市街からは車で約25分"
+ ],
+ "time": "食事 40分",
+ "costLine": "ラーメン ¥1,000前後（目安）",
+ "costs": [
+  {
+   "label": "ラーメン1杯",
+   "jpy": 1000
+  }
+ ],
+ "sources": [
+  "tk-dakkiya"
+ ],
+ "voices": [
+  {
+   "text": "地元民がこよなく愛する拉麺屋",
+   "src": "tk-dakkiya"
+  }
+ ]
+},
+{
+ "id": "suenaga",
+ "cat": "food",
+ "city": "指宿",
+ "name": "味処すえなが（指宿）",
+ "q": "味処すえなが 指宿",
+ "lat": 31.235,
+ "lng": 130.64,
+ "origins": [
+  "tiktok"
+ ],
+ "verdict": "○",
+ "verdictLine": "指宿で人気の予約必須の定食屋。カツ丼・刺身・鶏バター焼き",
+ "tags": [
+  "定食",
+  "指宿",
+  "地元民御用達",
+  "ソウルフード",
+  "予約必須"
+ ],
+ "fit": [
+  "地元で長く人気の定食屋",
+  "メニューが豊富"
+ ],
+ "cautions": [
+  "予約必須と紹介されている",
+  "価格は動画に記載なし。金額は目安"
+ ],
+ "time": "食事 1時間",
+ "costLine": "定食 ¥1,500前後（目安）",
+ "costs": [
+  {
+   "label": "定食",
+   "jpy": 1500
+  }
+ ],
+ "sources": [
+  "tk-suenaga"
+ ]
+},
+{
+ "id": "shukaku",
+ "cat": "food",
+ "city": "指宿",
+ "name": "お食事処秀閣（指宿・宮ケ浜）",
+ "q": "秀閣 指宿 定食",
+ "lat": 31.215,
+ "lng": 130.65,
+ "origins": [
+  "tiktok"
+ ],
+ "verdict": "◎",
+ "verdictLine": "「いつ行っても満席」指宿のコスパ最強の定食屋",
+ "tags": [
+  "定食",
+  "指宿",
+  "激安",
+  "コスパ最強",
+  "地元民御用達"
+ ],
+ "fit": [
+  "安くて美味しいと地元で評判",
+  "種類が豊富"
+ ],
+ "cautions": [
+  "いつ行っても満席＝待つ前提で",
+  "価格は動画に記載なし。金額は目安"
+ ],
+ "time": "食事 1時間",
+ "costLine": "定食 ¥1,200前後（目安）",
+ "costs": [
+  {
+   "label": "定食",
+   "jpy": 1200
+  }
+ ],
+ "sources": [
+  "tk-shukaku"
+ ],
+ "voices": [
+  {
+   "text": "いつ行っても満席。コスパ最強過ぎる指宿で大人気の定食屋。本当どれも安くて美味しい",
+   "src": "tk-shukaku"
+  }
+ ]
+},
+{
+ "id": "kokutei",
+ "cat": "food",
+ "city": "熊本",
+ "name": "黒亭本店（熊本ラーメン）",
+ "q": "黒亭本店 熊本",
+ "lat": 32.795,
+ "lng": 130.69,
+ "origins": [
+  "tiktok"
+ ],
+ "verdict": "○",
+ "verdictLine": "地元民おすすめTOP3に入る熊本ラーメンの店。卵入りラーメン",
+ "tags": [
+  "地元民御用達",
+  "熊本ラーメン",
+  "ソウルフード",
+  "下町",
+  "行列のできる店"
+ ],
+ "fit": [
+  "卵黄を絡める卵入りラーメン",
+  "地元民が名前を挙げる店"
+ ],
+ "cautions": [
+  "価格は動画に記載なし。金額は目安",
+  "熊本は提案ルートでは素通り気味"
+ ],
+ "time": "食事 40分",
+ "costLine": "ラーメン ¥1,000前後（目安）",
+ "costs": [
+  {
+   "label": "ラーメン1杯",
+   "jpy": 1000
+  }
+ ],
+ "sources": [
+  "tk-kokutei"
+ ],
+ "voices": [
+  {
+   "text": "地元民に聞く熊本のおすすめ飲食店TOP3。第2位は黒亭本店の卵入りラーメン",
+   "src": "tk-kokutei"
+  }
+ ]
+},
+{
+ "id": "izakaya-seto",
+ "cat": "food",
+ "city": "熊本",
+ "name": "居酒屋瀬戸（熊本）",
+ "q": "居酒屋瀬戸 熊本",
+ "lat": 32.8,
+ "lng": 130.705,
+ "origins": [
+  "tiktok"
+ ],
+ "verdict": "◎",
+ "verdictLine": "昭和にタイムスリップしたような店内。馬刺し・からし蓮根の地元居酒屋",
+ "tags": [
+  "昭和レトロ",
+  "下町",
+  "居酒屋",
+  "地元民御用達",
+  "ディープ"
+ ],
+ "fit": [
+  "熊本の郷土料理が一通り揃う",
+  "派手じゃない、地元に愛される雰囲気"
+ ],
+ "cautions": [
+  "価格は動画に記載なし。金額は目安",
+  "熊本は提案ルートでは素通り気味"
+ ],
+ "time": "食事 1.5時間",
+ "costLine": "1人 ¥3,000前後（目安）",
+ "costs": [
+  {
+   "label": "食事と酒",
+   "jpy": 3000
+  }
+ ],
+ "sources": [
+  "tk-seto"
+ ],
+ "voices": [
+  {
+   "text": "派手なお店じゃない。でも、この雰囲気、この料理、この一杯がたまらない",
+   "src": "tk-seto"
+  }
+ ]
+},
+{
+ "id": "kichi",
+ "cat": "food",
+ "city": "那覇",
+ "name": "路地裏酒場KICHI（栄町）",
+ "q": "KICHI 栄町 那覇 せんべろ",
+ "lat": 26.216,
+ "lng": 127.6952,
+ "origins": [
+  "tiktok"
+ ],
+ "verdict": "◎",
+ "verdictLine": "栄町の路地裏酒場。気まぐれセンベロ60分1,000円",
+ "tags": [
+  "せんべろ",
+  "栄町市場",
+  "路地裏",
+  "激安",
+  "ディープ"
+ ],
+ "fit": [
+  "60分¥1,000／120分¥1,800のセンベロ",
+  "栄町のはしご酒に組み込みやすい"
+ ],
+ "cautions": [
+  "「気まぐれ」センベロなので内容は日による"
+ ],
+ "time": "1軒 1時間",
+ "costLine": "センベロ60分 ¥1,000",
+ "costs": [
+  {
+   "label": "センベロ60分",
+   "jpy": 1000
+  }
+ ],
+ "sources": [
+  "tk-kichi"
+ ]
+},
+{
+ "id": "makishi-market",
+ "cat": "spot",
+ "city": "那覇",
+ "name": "第一牧志公設市場",
+ "q": "第一牧志公設市場 那覇",
+ "lat": 26.2145,
+ "lng": 127.6885,
+ "origins": [
+  "tiktok"
+ ],
+ "verdict": "○",
+ "verdictLine": "1階で買った海鮮を2階で調理してもらう、那覇の市場の楽しみ方",
+ "tags": [
+  "市場",
+  "食べ歩き",
+  "海鮮",
+  "地元民御用達"
+ ],
+ "fit": [
+  "市場の空気ごと楽しめる",
+  "海鮮をその場で調理してもらえる"
+ ],
+ "cautions": [
+  "観光客も多い人気スポット",
+  "調理料が別途かかる"
+ ],
+ "time": "散策 1.5時間",
+ "costLine": "海鮮＋調理 ¥2,000前後（目安）",
+ "costs": [
+  {
+   "label": "海鮮と調理",
+   "jpy": 2000
+  }
+ ],
+ "sources": [
+  "tk-makishi"
+ ]
+},
+{
+ "id": "aozora-sc",
+ "cat": "spot",
+ "city": "宮崎",
+ "name": "青空ショッピングセンター（宮崎）",
+ "q": "青空ショッピングセンター 宮崎",
+ "lat": 31.912,
+ "lng": 131.425,
+ "origins": [
+  "tiktok"
+ ],
+ "verdict": "◎",
+ "verdictLine": "昭和の雰囲気が漂う商店街。宮崎のエモいディープスポット",
+ "tags": [
+  "昭和レトロ",
+  "異世界感",
+  "商店街",
+  "エモい",
+  "ディープ"
+ ],
+ "fit": [
+  "無料で散策できる",
+  "写真映えする昭和の空気"
+ ],
+ "cautions": [
+  "営業していない店もある。散策スポットとして"
+ ],
+ "time": "散策 30分",
+ "costLine": "無料",
+ "costs": [
+  {
+   "label": "散策",
+   "jpy": 0
+  }
+ ],
+ "sources": [
+  "tk-aozora"
+ ],
+ "voices": [
+  {
+   "text": "お店が何軒か入っとって昭和の雰囲気溢れる商店街がなんとも言えないエモさ",
+   "src": "tk-aozora"
+  }
+ ]
+}
 ];
 window.CSRC = {
  "tk-ogura-1": {
@@ -2686,5 +3463,176 @@ window.CSRC = {
   "author": "@pasteljapanvlog",
   "excerpt": "サクラマチから下通へ続く賑わう街並み。熊本最大の繁華街・歓楽街の規模感が分かる",
   "likes": "いいね463"
+ },
+ "tk-senberoya": {
+  "id": "tk-senberoya",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@naru_2233/video/7655135715658829063",
+  "title": "串カツ酒場せんべろ屋（宮崎・中央通）",
+  "author": "@naru_2233",
+  "excerpt": "ドリンク3杯＋一品のせんべろセット1,100円を紹介",
+  "likes": "再生9,510回"
+ },
+ "tk-roka": {
+  "id": "tk-roka",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@nishitachilover/video/7377401258690219271",
+  "title": "焼酎Barろ過（宮崎・中央通り）",
+  "author": "@nishitachilover",
+  "excerpt": "ガラス張り路面店の立ち飲みBar。宮崎県内38蔵元の焼酎を扱う",
+  "likes": "いいね65"
+ },
+ "tk-chiyo": {
+  "id": "tk-chiyo",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@mi_yawaku/video/7683473589982530823",
+  "title": "お食事処ちよ（宮崎・清武町）",
+  "author": "@mi_yawaku",
+  "excerpt": "昼の4時間だけ営業の昔ながらの定食屋。チキン南蛮定食1,150円。開店前から車が集まる地元の名店",
+  "likes": "いいね692"
+ },
+ "tk-sanpei": {
+  "id": "tk-sanpei",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@mi_yawaku/video/7676051529853340946",
+  "title": "お食事処三平（宮崎・花ケ島）",
+  "author": "@mi_yawaku",
+  "excerpt": "昭和の雰囲気が残る食堂。定食は600円台から、チキンカツ定食720円。地元で愛されている店",
+  "likes": "いいね1,129"
+ },
+ "tk-odashin": {
+  "id": "tk-odashin",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@dj619554/video/7687031907091090708",
+  "title": "釜揚うどん織田薪本店（宮崎）",
+  "author": "@dj619554",
+  "excerpt": "宮崎で長く愛される釜揚うどんの店。「地元で愛され続ける理由がわかりました」",
+  "likes": "いいね238"
+ },
+ "tk-sada": {
+  "id": "tk-sada",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@higashi_kokuba/video/7570721437087010068",
+  "title": "ラーメン定（国富町）",
+  "author": "@higashi_kokuba",
+  "excerpt": "長年受け継がれてきたスープと麺。地元の人にとって懐かしい味として定着している",
+  "likes": "いいね910"
+ },
+ "tk-minatohare": {
+  "id": "tk-minatohare",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@miyazaki_news_umk/video/7699799852670078229",
+  "title": "みなと晴れ（日南）",
+  "author": "@miyazaki_news_umk",
+  "excerpt": "地元テレビ局UMKが紹介する日南の海鮮とチキン南蛮のボリューム満点ランチ",
+  "likes": "再生2.9万回"
+ },
+ "tk-michishirube": {
+  "id": "tk-michishirube",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@kagoshima_butiage.ch/video/7470783416045227280",
+  "title": "ミチシルベ（天文館）",
+  "author": "@kagoshima_butiage.ch",
+  "excerpt": "「天文館で最安値！1杯99円の居酒屋」。ドリンク1杯99円、料理199円",
+  "likes": "再生18.6万回"
+ },
+ "tk-enjoy": {
+  "id": "tk-enjoy",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@__luniq.nail__/video/7673777773898517781",
+  "title": "EN-JOY（天文館・屋台村）",
+  "author": "@__luniq.nail__",
+  "excerpt": "天文館の屋台村（千日町9-23）でせんべろを楽しむ、鹿児島在住の投稿者の動画",
+  "likes": "再生2.4万回"
+ },
+ "tk-panakin": {
+  "id": "tk-panakin",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@tuubou.no.gurume/video/7644485748640582932",
+  "title": "居酒屋ぱなきん（天文館）",
+  "author": "@tuubou.no.gurume",
+  "excerpt": "県産食材の居酒屋（千日町2-6）。鹿児島県産豚100％のつくね、黒毛和牛の煮込み",
+  "likes": "再生5.7万回"
+ },
+ "tk-dakkiya": {
+  "id": "tk-dakkiya",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@tuubou.no.gurume/video/7663064829761965332",
+  "title": "暖気家（鹿児島・春山町）",
+  "author": "@tuubou.no.gurume",
+  "excerpt": "「地元民がこよなく愛する拉麺屋」。石で出す麻婆あんそば、軟骨らーめんが名物",
+  "likes": "いいね1,486"
+ },
+ "tk-suenaga": {
+  "id": "tk-suenaga",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@popo.life_kyushu/video/7250432068457467154",
+  "title": "味処すえなが（指宿）",
+  "author": "@popo.life_kyushu",
+  "excerpt": "指宿で人気の予約必須の定食屋。カツ丼、新鮮な刺身、鶏バター焼きなど",
+  "likes": "再生17.2万回"
+ },
+ "tk-shukaku": {
+  "id": "tk-shukaku",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@popo.life_kyushu/video/7507959800488054023",
+  "title": "お食事処秀閣（指宿・宮ケ浜）",
+  "author": "@popo.life_kyushu",
+  "excerpt": "「いつ行っても満席。コスパ最強過ぎる指宿で大人気の定食屋。本当どれも安くて美味しい」",
+  "likes": "いいね772"
+ },
+ "tk-kokutei": {
+  "id": "tk-kokutei",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@grsta.tiktok/video/7690509163360685330",
+  "title": "地元民に聞く熊本グルメTOP3（黒亭本店）",
+  "author": "@grsta.tiktok",
+  "excerpt": "地元民に聞いた熊本のおすすめ飲食店TOP3。第2位は黒亭本店の卵入りラーメン",
+  "likes": "いいね821"
+ },
+ "tk-seto": {
+  "id": "tk-seto",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@dj619554/video/7687864674838138133",
+  "title": "居酒屋瀬戸（熊本）",
+  "author": "@dj619554",
+  "excerpt": "馬刺し・からし蓮根・一文字ぐるぐる。昭和にタイムスリップしたような店内の居酒屋",
+  "likes": "いいね68"
+ },
+ "tk-kichi": {
+  "id": "tk-kichi",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@ddsrv8/video/7707228376594943252",
+  "title": "路地裏酒場KICHI（那覇・栄町）",
+  "author": "@ddsrv8",
+  "excerpt": "栄町の路地裏酒場。気まぐれセンベロ60分1,000円／120分1,800円",
+  "likes": "再生1.1万回"
+ },
+ "tk-makishi": {
+  "id": "tk-makishi",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@wagyu_journal/video/7203654463914085634",
+  "title": "第一牧志公設市場グルメ攻略",
+  "author": "@wagyu_journal",
+  "excerpt": "1階で買った海鮮を2階で調理してもらう楽しみ方を紹介",
+  "likes": "いいね3,504"
+ },
+ "tk-aozora": {
+  "id": "tk-aozora",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@aritan_fukuoka/video/7327232582247124226",
+  "title": "青空ショッピングセンター（宮崎）",
+  "author": "@aritan_fukuoka",
+  "excerpt": "昭和の雰囲気が漂うショッピングセンター。「昭和の雰囲気溢れる商店街がなんとも言えないエモさ」",
+  "likes": "再生6.2万回"
+ },
+ "tk-nishitachi-top5": {
+  "id": "tk-nishitachi-top5",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@snack_joie/video/7576639757288082709",
+  "title": "ニシタチ居酒屋TOP5（お客様に聞いた）",
+  "author": "@snack_joie",
+  "excerpt": "ニシタチのスナックのお客様から聞いた居酒屋ランキングTOP5",
+  "likes": "いいね698"
  }
 };
