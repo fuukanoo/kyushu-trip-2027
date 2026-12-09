@@ -747,5 +747,195 @@
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   }
+ ],
+ "c-ogura": [
+  {
+   "file": "assets/photos/ogura-1.jpg",
+   "small": "assets/photos/ogura-1-s.jpg",
+   "title": "Chicken nanban jetalone in Tsukishima, Tokyo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chicken_nanban_jetalone_in_Tsukishima,_Tokyo.jpg",
+   "author": "{{{photographer}}} from Okinawan and Kyusyu restaurant Diamo",
+   "license": "CC BY 2.0"
+  }
+ ],
+ "c-karamen": [
+  {
+   "file": "assets/photos/karamen-1.jpg",
+   "small": "assets/photos/karamen-1-s.jpg",
+   "title": "Karamen (Spicy noodles) of Kochiya Restaurant.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Karamen_(Spicy_noodles)_of_Kochiya_Restaurant.jpg",
+   "author": "そらみみ",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "c-jidori-sumibi": [
+  {
+   "file": "assets/photos/jidori-1.jpg",
+   "small": "assets/photos/jidori-1-s.jpg",
+   "title": "Charcoal-grilled chicken bowl of Sukiya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Charcoal-grilled_chicken_bowl_of_Sukiya.jpg",
+   "author": "毒島みるく",
+   "license": "CC0"
+  }
+ ],
+ "c-sogen": [
+  {
+   "file": "assets/photos/yakitori-1.jpg",
+   "small": "assets/photos/yakitori-1-s.jpg",
+   "title": "DSCF0302 Skewers of marinated squid grilling over glowing charcoal embers.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DSCF0302_Skewers_of_marinated_squid_grilling_over_glowing_charcoal_embers.jpg",
+   "author": "PattayaPatrol",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "c-naokichan": [
+  {
+   "file": "assets/photos/nobeoka-1.jpg",
+   "small": "assets/photos/nobeoka-1-s.jpg",
+   "title": "ギンカガミ caught in Miyazaki Nobeoka.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E3%82%AE%E3%83%B3%E3%82%AB%E3%82%AC%E3%83%9F_caught_in_Miyazaki_Nobeoka.jpg",
+   "author": "Syced",
+   "license": "CC0"
+  }
+ ],
+ "c-komurasaki": [
+  {
+   "file": "assets/photos/komurasaki-ramen-1.jpg",
+   "small": "assets/photos/komurasaki-ramen-1-s.jpg",
+   "title": "Kagoshima Ramen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kagoshima_Ramen.jpg",
+   "author": "JKT-c",
+   "license": "CC BY 3.0"
+  }
+ ],
+ "c-seraku": [
+  {
+   "file": "assets/photos/kurobuta-shabu-1.jpg",
+   "small": "assets/photos/kurobuta-shabu-1-s.jpg",
+   "title": "HK 鰂魚涌 Quarry Bay 康怡廣場 Kornhill Plaza Shabu Sai Restaurant 火鍋 hot pot diner January 2019 SSG pork fillets.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:HK_%E9%B0%82%E9%AD%9A%E6%B6%8C_Quarry_Bay_%E5%BA%B7%E6%80%A1%E5%BB%A3%E5%A0%B4_Kornhill_Plaza_Shabu_Sai_Restaurant_%E7%81%AB%E9%8D%8B_hot_pot_diner_January_2019_SSG_pork_fillets.jpg",
+   "author": "Buaismoo",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "c-kura-ramen": [
+  {
+   "file": "assets/photos/kirishima-ramen-1.jpg",
+   "small": "assets/photos/kirishima-ramen-1-s.jpg",
+   "title": "Steaming bowl of noodles (403126550).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Steaming_bowl_of_noodles_(403126550).jpg",
+   "author": "Mike from Vancouver, Canada",
+   "license": "CC BY-SA 2.0"
+  }
+ ],
+ "c-dondon": [
+  {
+   "file": "assets/photos/ijuuin-ramen-1.jpg",
+   "small": "assets/photos/ijuuin-ramen-1-s.jpg",
+   "title": "Ikkousha tonkotsu bowl.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ikkousha_tonkotsu_bowl.jpg",
+   "author": "Wesoree",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "c-kokoro-amami": [
+  {
+   "file": "assets/photos/amami-food-1.jpg",
+   "small": "assets/photos/amami-food-1-s.jpg",
+   "title": "Habu-Sake in Amami-Oshima.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Habu-Sake_in_Amami-Oshima.jpg",
+   "author": "Ozizo",
+   "license": "Public domain"
+  }
+ ],
+ "c-minatoya": [
+  {
+   "file": "assets/photos/keihan-1.jpg",
+   "small": "assets/photos/keihan-1-s.jpg",
+   "title": "Keihan Bus Kadoma Branch.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Keihan_Bus_Kadoma_Branch.jpg",
+   "author": "Mr.ちゅらさん",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "c-ayamaru": [
+  {
+   "file": "assets/photos/ayamaru-1.jpg",
+   "small": "assets/photos/ayamaru-1-s.jpg",
+   "title": "Papoea 's in een vlakte bij het Amaroe-meer in de Vogelkop, KITLV 98457.tiff",
+   "page": "https://commons.wikimedia.org/wiki/File:Papoea_%27s_in_een_vlakte_bij_het_Amaroe-meer_in_de_Vogelkop,_KITLV_98457.tiff",
+   "author": "AnonymousUnknown author",
+   "license": "CC BY 4.0"
+  }
+ ],
+ "c-yurigahama": [
+  {
+   "file": "assets/photos/yurigahama-1.jpg",
+   "small": "assets/photos/yurigahama-1-s.jpg",
+   "title": "Yurigahama.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yurigahama.jpg",
+   "author": "Snap55",
+   "license": "CC BY-SA 3.0"
+  }
+ ],
+ "c-kokusai-dori": [
+  {
+   "file": "assets/photos/kokusai-dori-1.jpg",
+   "small": "assets/photos/kokusai-dori-1-s.jpg",
+   "title": "Kokusai-dori08s3s4440.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kokusai-dori08s3s4440.jpg",
+   "author": "663highland",
+   "license": "CC BY 2.5"
+  }
+ ],
+ "c-nakachaya": [
+  {
+   "file": "assets/photos/sakurajima-view-1.jpg",
+   "small": "assets/photos/sakurajima-view-1-s.jpg",
+   "title": "Sakurajima55.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sakurajima55.jpg",
+   "author": "TANAKA Juuyoh (talk)",
+   "license": "CC BY 3.0"
+  }
+ ],
+ "c-plarail-gh": [
+  {
+   "file": "assets/photos/miyazaki-city-night-1.jpg",
+   "small": "assets/photos/miyazaki-city-night-1-s.jpg",
+   "title": "Tachibana-dori Street near Miyazaki City Hall.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tachibana-dori_Street_near_Miyazaki_City_Hall.jpg",
+   "author": "そらみみ",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "c-tsutaya-ryokan": [
+  {
+   "file": "assets/photos/ryokan-room-1.jpg",
+   "small": "assets/photos/ryokan-room-1-s.jpg",
+   "title": "Ryokan Matsumae in Nara.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryokan_Matsumae_in_Nara.jpg",
+   "author": "Mx. Granger",
+   "license": "CC0"
+  }
+ ],
+ "c-kai-kirishima": [
+  {
+   "file": "assets/photos/kirishima-onsen-1.jpg",
+   "small": "assets/photos/kirishima-onsen-1-s.jpg",
+   "title": "Maruo Onsen Kirishima18s5s4592.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maruo_Onsen_Kirishima18s5s4592.jpg",
+   "author": "663highland",
+   "license": "CC BY 2.5"
+  }
+ ],
+ "c-balinokaze": [
+  {
+   "file": "assets/photos/nichinan-coast-1.jpg",
+   "small": "assets/photos/nichinan-coast-1-s.jpg",
+   "title": "Route220 Nichinan Coast 01.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Route220_Nichinan_Coast_01.JPG",
+   "author": "ja:User:Sanjo",
+   "license": "CC BY-SA 3.0"
+  }
  ]
 }

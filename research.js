@@ -77,7 +77,8 @@ window.CANDS = [
     "name": "倉岳神社",
     "placeKey": "kuratake",
     "q": "倉岳神社",
-    "origins": ["list"],
+    "origins": ["list", "tiktok"],
+    "sources": ["tk-kuratake"],
     "verdict": "×",
     "verdictLine": "天草最高峰の絶景だが山頂への移動負担が過大",
     "fit": ["天空の鳥居と海の大パノラマを撮影したい", "秘境感のある神社参拝"],
@@ -203,7 +204,8 @@ window.CANDS = [
     "name": "高千穂峡",
     "placeKey": "takachiho",
     "q": "高千穂峡",
-    "origins": ["list"],
+    "origins": ["list", "tiktok"],
+    "sources": ["tk-takachiho-1", "tk-takachiho-2", "tk-takachiho-3"],
     "verdict": "○",
     "verdictLine": "柱状節理の断崖と真名井の滝が美しい神話の渓谷",
     "fit": ["貸しボートからの絶景鑑賞", "神話と神秘的な雰囲気に浸りたい", "遊歩道散策"],
@@ -217,7 +219,8 @@ window.CANDS = [
     "name": "青島神社",
     "placeKey": "aoshima-jinja",
     "q": "青島神社",
-    "origins": ["list"],
+    "origins": ["list", "tiktok"],
+    "sources": ["tk-aoshima-jinja"],
     "verdict": "○",
     "verdictLine": "波状岩「鬼の洗濯板」に囲まれた南国情趣漂う神社",
     "fit": ["縁結び・和合の祈願", "南国風情あふれる境内散策", "奇岩の景観鑑賞"],
@@ -245,7 +248,8 @@ window.CANDS = [
     "name": "青島",
     "placeKey": "aoshima",
     "q": "青島",
-    "origins": ["list"],
+    "origins": ["list", "tiktok"],
+    "sources": ["tk-oni"],
     "verdict": "○",
     "verdictLine": "亜熱帯植物と波状岩で覆われた南国の島",
     "fit": ["海辺の散策とリゾート気分を味わう", "特有の地質や植物の観察"],
@@ -357,7 +361,8 @@ window.CANDS = [
     "name": "仙巌園",
     "placeKey": "senganen",
     "q": "仙巌園",
-    "origins": ["list"],
+    "origins": ["list", "tiktok"],
+    "sources": ["tk-senganen-1", "tk-senganen-2", "tk-senganen-3"],
     "verdict": "○",
     "verdictLine": "桜島と錦江湾を借景とする島津家別邸の雄大な大名庭園",
     "fit": ["桜島を望むスケールの大きな景観", "薩摩藩の歴史や伝統工芸の鑑賞", "名物名産品の食体験"],
@@ -377,5 +382,783 @@ window.CANDS = [
     "fit": ["宮崎エリアへの迅速な着発", "空港内での名物料理や特産品購入"],
     "cautions": ["混雑時間帯は駐車場や搭乗手続きに時間を要する"],
     "time": "所要 約45分"
+  },
+  {
+    "id": "ogura",
+    "cat": "food",
+    "city": "宮崎",
+    "name": "味のおぐら",
+    "q": "味のおぐら チキン南蛮",
+    "lat": 31.911,
+    "lng": 131.421,
+    "origins": [
+      "tiktok",
+      "classic"
+    ],
+    "verdict": "◎",
+    "verdictLine": "チキン南蛮の元祖。本場の味は宮崎で押さえたい",
+    "fit": [
+      "チキン南蛮の元祖を食べたい",
+      "宮崎市内の昼の定番"
+    ],
+    "cautions": [
+      "人気店で昼は行列",
+      "店舗が複数あるので行き先の確認を"
+    ],
+    "time": "所要 約1時間",
+    "sources": [
+      "tk-ogura-1",
+      "tk-ogura-2"
+    ],
+    "photo": "ogura"
+  },
+  {
+    "id": "karamen",
+    "cat": "food",
+    "city": "宮崎",
+    "name": "辛麺屋 桝元",
+    "q": "桝元 辛麺 宮崎",
+    "lat": 31.916,
+    "lng": 131.431,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "○",
+    "verdictLine": "宮崎発祥の辛麺。夜の締めにちょうどいい",
+    "fit": [
+      "辛いもの好き",
+      "ニシタチの夜の締め"
+    ],
+    "cautions": [
+      "全国展開もあるチェーン",
+      "辛さ選びで満足度が変わる"
+    ],
+    "time": "所要 約45分",
+    "sources": [
+      "tk-karamen"
+    ],
+    "photo": "karamen"
+  },
+  {
+    "id": "jidori-sumibi",
+    "cat": "food",
+    "city": "宮崎",
+    "name": "名前のない炭火焼",
+    "q": "名前のない炭火焼 宮崎 地鶏",
+    "lat": 31.913,
+    "lng": 131.424,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "○",
+    "verdictLine": "宮崎の地鶏炭火焼。男2人でつまむのに最適",
+    "fit": [
+      "地鶏の炭火焼を食べたい",
+      "夜の繁華街で飲みたい"
+    ],
+    "cautions": [
+      "店名どおり看板が目立たない可能性",
+      "営業時間の事前確認を"
+    ],
+    "time": "所要 約1.5時間",
+    "sources": [
+      "tk-jidori"
+    ],
+    "photo": "jidori"
+  },
+  {
+    "id": "sogen",
+    "cat": "food",
+    "city": "宮崎",
+    "name": "炭火串処 そうげん",
+    "q": "炭火串処 そうげん 宮崎",
+    "lat": 31.914,
+    "lng": 131.426,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "△",
+    "verdictLine": "宮崎牛イチボ炙りが名物。情報は少なめ",
+    "fit": [
+      "宮崎牛を少しだけ味わいたい",
+      "串と酒の夜"
+    ],
+    "cautions": [
+      "TikTokでの言及は1件のみ",
+      "価格帯は未確認"
+    ],
+    "time": "所要 約1.5時間",
+    "sources": [
+      "tk-sogen"
+    ],
+    "photo": "yakitori"
+  },
+  {
+    "id": "naokichan",
+    "cat": "food",
+    "city": "延岡",
+    "name": "直ちゃん",
+    "q": "直ちゃん 延岡 鶏のたたき",
+    "lat": 32.582,
+    "lng": 131.665,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "△",
+    "verdictLine": "鶏のたたきの行列店。ただし延岡はルートから遠い",
+    "fit": [
+      "鶏のたたきを極めたい",
+      "限定セット狙い"
+    ],
+    "cautions": [
+      "延岡は宮崎市内から片道約1.5時間",
+      "限定60セットは開店1時間で完売とも"
+    ],
+    "time": "所要 約1時間",
+    "sources": [
+      "tk-naokichan"
+    ],
+    "photo": "nobeoka"
+  },
+  {
+    "id": "komurasaki",
+    "cat": "food",
+    "city": "鹿児島",
+    "name": "こむらさき 天文館店",
+    "q": "こむらさき 天文館 鹿児島ラーメン",
+    "lat": 31.59,
+    "lng": 130.555,
+    "origins": [
+      "tiktok",
+      "classic"
+    ],
+    "verdict": "◎",
+    "verdictLine": "鹿児島ラーメンの老舗。天文館の夜の締めに",
+    "fit": [
+      "鹿児島ラーメンを食べたい",
+      "天文館に泊まる夜"
+    ],
+    "cautions": [
+      "人気店で並ぶことがある"
+    ],
+    "time": "所要 約45分",
+    "sources": [
+      "tk-komurasaki"
+    ],
+    "photo": "komurasaki-ramen"
+  },
+  {
+    "id": "seraku",
+    "cat": "food",
+    "city": "鹿児島",
+    "name": "世楽（天文館）",
+    "q": "世楽 鹿児島 黒豚 しゃぶしゃぶ",
+    "lat": 31.589,
+    "lng": 130.556,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "○",
+    "verdictLine": "黒豚の知覧茶しゃぶしゃぶ。鹿児島らしい夜ごはん",
+    "fit": [
+      "黒豚をしっかり食べたい",
+      "少し良い夜ごはん"
+    ],
+    "cautions": [
+      "しゃぶしゃぶは単価が上がりやすい"
+    ],
+    "time": "所要 約2時間",
+    "sources": [
+      "tk-seraku"
+    ],
+    "photo": "kurobuta-shabu"
+  },
+  {
+    "id": "kura-ramen",
+    "cat": "food",
+    "city": "霧島",
+    "name": "黒豚ラーメン 蔵",
+    "q": "黒豚ラーメン 蔵 霧島",
+    "lat": 31.989,
+    "lng": 130.763,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "○",
+    "verdictLine": "霧島の黒豚ラーメン。霧島神宮参拝とセットで",
+    "fit": [
+      "霧島での昼ごはん",
+      "黒豚づくしにしたい"
+    ],
+    "cautions": [
+      "霧島エリアの営業時間確認を"
+    ],
+    "time": "所要 約45分",
+    "sources": [
+      "tk-kura"
+    ],
+    "photo": "kirishima-ramen"
+  },
+  {
+    "id": "dondon",
+    "cat": "food",
+    "city": "日置",
+    "name": "どんどんラーメン",
+    "q": "どんどんラーメン 伊集院",
+    "lat": 31.632,
+    "lng": 130.404,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "△",
+    "verdictLine": "チャーシューめん900円のコスパ店。伊集院は寄り道になる",
+    "fit": [
+      "安くて多いラーメン",
+      "鹿児島ラーメンの食べ比べ"
+    ],
+    "cautions": [
+      "日置市伊集院はルートから少し外れる"
+    ],
+    "time": "所要 約45分",
+    "costs": [
+      {
+        "label": "チャーシューめん",
+        "jpy": 900
+      }
+    ],
+    "sources": [
+      "tk-dondon"
+    ],
+    "photo": "ijuuin-ramen"
+  },
+  {
+    "id": "kokoro-amami",
+    "cat": "food",
+    "city": "奄美",
+    "name": "島料理 こころ",
+    "q": "島料理 こころ 奄美 鶏飯",
+    "lat": 28.377,
+    "lng": 129.494,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "○",
+    "verdictLine": "鶏飯御膳1,300円。奄美空港の近くで島料理入門",
+    "fit": [
+      "奄美着いてすぐ島料理",
+      "鶏飯を食べたい"
+    ],
+    "cautions": [
+      "空港近くの立地。市街地からは距離あり"
+    ],
+    "time": "所要 約1時間",
+    "costs": [
+      {
+        "label": "鶏飯御膳",
+        "jpy": 1300
+      }
+    ],
+    "sources": [
+      "tk-kokoro"
+    ],
+    "photo": "amami-food"
+  },
+  {
+    "id": "minatoya",
+    "cat": "food",
+    "city": "奄美",
+    "name": "元祖鶏飯 みなとや",
+    "q": "みなとや 鶏飯 奄美",
+    "lat": 28.284,
+    "lng": 129.362,
+    "origins": [
+      "tiktok",
+      "classic"
+    ],
+    "verdict": "◎",
+    "verdictLine": "鶏飯の元祖とされる店。奄美の昼の本命",
+    "fit": [
+      "鶏飯の元祖を食べたい",
+      "名瀬での昼ごはん"
+    ],
+    "cautions": [
+      "人気店で売り切れ注意"
+    ],
+    "time": "所要 約1時間",
+    "sources": [
+      "tk-minatoya"
+    ],
+    "photo": "keihan"
+  },
+  {
+    "id": "ayamaru",
+    "cat": "spot",
+    "city": "奄美",
+    "name": "あやまる岬",
+    "q": "あやまる岬 奄美",
+    "lat": 28.481,
+    "lng": 129.714,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "○",
+    "verdictLine": "奄美北部の絶景岬。空港からのドライブで寄れる",
+    "fit": [
+      "奄美の海を一望したい",
+      "ドライブの寄り道"
+    ],
+    "cautions": [
+      "天候で印象が大きく変わる"
+    ],
+    "time": "所要 約40分",
+    "sources": [
+      "tk-ayamaru"
+    ],
+    "photo": "ayamaru"
+  },
+  {
+    "id": "yurigahama",
+    "cat": "spot",
+    "city": "与論",
+    "name": "百合ヶ浜",
+    "q": "百合ヶ浜 与論島",
+    "lat": 27.035,
+    "lng": 128.425,
+    "origins": [
+      "tiktok",
+      "classic"
+    ],
+    "verdict": "◎",
+    "verdictLine": "干潮だけ現れる幻の浜。与論のハイライト",
+    "fit": [
+      "一生に一度の絶景",
+      "与論で一番の写真"
+    ],
+    "cautions": [
+      "現れる日・時間は干潮しだい",
+      "ツアー予約が前提"
+    ],
+    "time": "所要 約2時間",
+    "sources": [
+      "tk-yuri-1",
+      "tk-yuri-2",
+      "tk-yoron"
+    ],
+    "photo": "yurigahama"
+  },
+  {
+    "id": "kokusai-dori",
+    "cat": "spot",
+    "city": "那覇",
+    "name": "国際通り",
+    "q": "国際通り 那覇",
+    "lat": 26.215,
+    "lng": 127.684,
+    "origins": [
+      "tiktok",
+      "classic"
+    ],
+    "verdict": "○",
+    "verdictLine": "那覇の夜はここ。食べ歩きと土産を一気に",
+    "fit": [
+      "那覇の夜の過ごし方",
+      "土産集め"
+    ],
+    "cautions": [
+      "観光地価格の店も混じる"
+    ],
+    "time": "所要 約2時間",
+    "sources": [
+      "tk-kokusai-1",
+      "tk-kokusai-2",
+      "tk-kokusai-3"
+    ],
+    "photo": "kokusai-dori"
+  },
+  {
+    "id": "nakachaya",
+    "cat": "spot",
+    "city": "鹿児島",
+    "name": "中茶屋公園（桜島）",
+    "q": "中茶屋公園 桜島",
+    "lat": 31.583,
+    "lng": 130.627,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "○",
+    "verdictLine": "桜島を間近に望める展望公園。仙巌園とセットで",
+    "fit": [
+      "桜島を近くで見たい",
+      "写真スポット"
+    ],
+    "cautions": [
+      "桜島フェリーか陸路の移動が要る"
+    ],
+    "time": "所要 約40分",
+    "sources": [
+      "tk-nakachaya"
+    ],
+    "photo": "sakurajima-view"
+  },
+  {
+    "id": "plarail-gh",
+    "cat": "hotel",
+    "city": "宮崎",
+    "name": "プラレールゲストハウス宮崎",
+    "q": "プラレールゲストハウス宮崎",
+    "lat": 31.907,
+    "lng": 131.416,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "◎",
+    "verdictLine": "夕食（宮崎牛ステーキ）付き1泊5,000円と紹介された破格の宿",
+    "fit": [
+      "宿費を極限まで抑えたい",
+      "ゲストハウスの交流も楽しみたい"
+    ],
+    "cautions": [
+      "料金は動画時点の情報。予約前に公式で再確認を",
+      "人気で埋まりやすい可能性"
+    ],
+    "time": "滞在",
+    "costs": [
+      {
+        "label": "1泊・夕食付き",
+        "jpy": 5000
+      }
+    ],
+    "sources": [
+      "tk-plarail"
+    ],
+    "photo": "miyazaki-city-night"
+  },
+  {
+    "id": "tsutaya-ryokan",
+    "cat": "hotel",
+    "city": "鹿児島",
+    "name": "つたや旅館",
+    "q": "つたや旅館 鹿児島",
+    "lat": 31.56,
+    "lng": 130.558,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "○",
+    "verdictLine": "海辺の隠れ家的な旅館。鹿児島の夜の静かな選択肢",
+    "fit": [
+      "旅館の雰囲気を味わいたい",
+      "海の近くの宿"
+    ],
+    "cautions": [
+      "料金・空室は要確認"
+    ],
+    "time": "滞在",
+    "sources": [
+      "tk-tsutaya"
+    ],
+    "photo": "ryokan-room"
+  },
+  {
+    "id": "kai-kirishima",
+    "cat": "hotel",
+    "city": "霧島",
+    "name": "界 霧島",
+    "q": "界 霧島 星野リゾート",
+    "lat": 31.923,
+    "lng": 130.763,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "△",
+    "verdictLine": "霧島の人気温泉宿。ただし高価格帯でコスパ方針とは逆",
+    "fit": [
+      "1泊だけ奮発したい",
+      "温泉宿らしい体験"
+    ],
+    "cautions": [
+      "星野リゾートの高価格帯",
+      "今回は見送り寄り"
+    ],
+    "time": "滞在",
+    "sources": [
+      "tk-kai-1",
+      "tk-kai-2"
+    ],
+    "photo": "kirishima-onsen"
+  },
+  {
+    "id": "balinokaze",
+    "cat": "hotel",
+    "city": "日南",
+    "name": "バリの風（一棟貸し）",
+    "q": "バリの風 日南 ヴィラ",
+    "lat": 31.628,
+    "lng": 131.376,
+    "origins": [
+      "tiktok"
+    ],
+    "verdict": "△",
+    "verdictLine": "平日5万円で最大10名の一棟貸し。2人だと割高",
+    "fit": [
+      "大人数なら割安",
+      "ヴィラ貸し切り体験"
+    ],
+    "cautions": [
+      "2人利用では1人25,000円計算",
+      "今回は人数が合わない"
+    ],
+    "time": "滞在",
+    "costs": [
+      {
+        "label": "1棟（平日）",
+        "jpy": 50000
+      }
+    ],
+    "sources": [
+      "tk-balinokaze"
+    ],
+    "photo": "nichinan-coast"
   }
 ];
+window.CSRC = {
+ "tk-ogura-1": {
+  "id": "tk-ogura-1",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@miyazaki_tebasaki_oyazi/video/7627445695557225748",
+  "title": "チキン南蛮の元祖・味のおぐら旭ヶ丘店",
+  "author": "@miyazaki_tebasaki_oyazi"
+ },
+ "tk-ogura-2": {
+  "id": "tk-ogura-2",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@souta_jimaharu/video/7648869170620140820",
+  "title": "味のおぐら本店の紹介",
+  "author": "@souta_jimaharu"
+ },
+ "tk-karamen": {
+  "id": "tk-karamen",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@murataramen/video/7709429001168686357",
+  "title": "桝元の辛麺（5辛＋チーズ）",
+  "author": "@murataramen"
+ },
+ "tk-jidori": {
+  "id": "tk-jidori",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@eichi__96/video/7678246782920346888",
+  "title": "名前のない炭火焼（宮崎の地鶏炭火焼）",
+  "author": "@eichi__96"
+ },
+ "tk-sogen": {
+  "id": "tk-sogen",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@shoku_to_sake/video/7695375483000851732",
+  "title": "炭火串処そうげん（宮崎牛イチボ炙り）",
+  "author": "@shoku_to_sake"
+ },
+ "tk-naokichan": {
+  "id": "tk-naokichan",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@miyazaki_tebasaki_oyazi/video/7303901094810356993",
+  "title": "直ちゃん（鶏のたたき・1日60人限定セット）",
+  "author": "@miyazaki_tebasaki_oyazi"
+ },
+ "tk-komurasaki": {
+  "id": "tk-komurasaki",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@dyopug5tfg5w/video/7690103281326198037",
+  "title": "こむらさき天文館店（鹿児島ラーメンの老舗）",
+  "author": "@dyopug5tfg5w"
+ },
+ "tk-seraku": {
+  "id": "tk-seraku",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@dj619554/video/7694807319971925269",
+  "title": "世楽の黒豚・知覧茶しゃぶしゃぶ",
+  "author": "@dj619554"
+ },
+ "tk-kura": {
+  "id": "tk-kura",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@nekotaro63/video/7532795048765771015",
+  "title": "黒豚ラーメン蔵（霧島）",
+  "author": "@nekotaro63"
+ },
+ "tk-dondon": {
+  "id": "tk-dondon",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@muu_kagoshima.gourmet/video/7501640623976484104",
+  "title": "どんどんラーメン（チャーシューめん900円）",
+  "author": "@muu_kagoshima.gourmet"
+ },
+ "tk-kokoro": {
+  "id": "tk-kokoro",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@oricasinger/video/7487498668140989701",
+  "title": "島料理こころ（鶏飯御膳1,300円）",
+  "author": "@oricasinger"
+ },
+ "tk-minatoya": {
+  "id": "tk-minatoya",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@ogino19990216/video/7391821177431395602",
+  "title": "元祖鶏飯みなとや",
+  "author": "@ogino19990216"
+ },
+ "tk-ayamaru": {
+  "id": "tk-ayamaru",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@enjoy.vlog4/video/7565714258772774162",
+  "title": "あやまる岬の絶景",
+  "author": "@enjoy.vlog4"
+ },
+ "tk-yuri-1": {
+  "id": "tk-yuri-1",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@nachan_photrip/video/7676470358727249170",
+  "title": "百合が浜（干潮だけ現れる幻の砂浜）",
+  "author": "@nachan_photrip"
+ },
+ "tk-yuri-2": {
+  "id": "tk-yuri-2",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@popo.life_kyushu/video/7658981934709607688",
+  "title": "百合ヶ浜（幻の浜）",
+  "author": "@popo.life_kyushu"
+ },
+ "tk-yoron": {
+  "id": "tk-yoron",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@at._.st_grm/video/7670504134730091797",
+  "title": "与論島の海（奇跡の浜）",
+  "author": "@at._.st_grm"
+ },
+ "tk-kokusai-1": {
+  "id": "tk-kokusai-1",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@aiko214tiktok/video/7525751780689448199",
+  "title": "国際通りの食べ歩き・観光まとめ",
+  "author": "@aiko214tiktok"
+ },
+ "tk-kokusai-2": {
+  "id": "tk-kokusai-2",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@nosuke_bocchi/video/7513887681600818439",
+  "title": "国際通りのグルメ・観光スポット",
+  "author": "@nosuke_bocchi"
+ },
+ "tk-kokusai-3": {
+  "id": "tk-kokusai-3",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@jabber_kokusaidori/video/7430413892238511368",
+  "title": "国際通りの名物グルメ",
+  "author": "@jabber_kokusaidori"
+ },
+ "tk-nakachaya": {
+  "id": "tk-nakachaya",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@hoshi_tabi_movie/video/7536537228667866375",
+  "title": "中茶屋公園（桜島を間近に望む展望）",
+  "author": "@hoshi_tabi_movie"
+ },
+ "tk-plarail": {
+  "id": "tk-plarail",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@guesthouse.miyazaki/video/7684251429225237781",
+  "title": "プラレールゲストハウス宮崎（夕食付き5,000円）",
+  "author": "@guesthouse.miyazaki"
+ },
+ "tk-tsutaya": {
+  "id": "tk-tsutaya",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@popo.life_kyushu/video/7619703746703936786",
+  "title": "つたや旅館（海辺の隠れ家旅館）",
+  "author": "@popo.life_kyushu"
+ },
+ "tk-kai-1": {
+  "id": "tk-kai-1",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@kokorotabibito/video/7647356310987640082",
+  "title": "界 霧島（霧島の温泉宿）",
+  "author": "@kokorotabibito"
+ },
+ "tk-kai-2": {
+  "id": "tk-kai-2",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@hoimi_trip/video/7690346323488410900",
+  "title": "界 霧島の紹介",
+  "author": "@hoimi_trip"
+ },
+ "tk-balinokaze": {
+  "id": "tk-balinokaze",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@azu_miyatabi/video/7286059519837359362",
+  "title": "バリの風（一棟貸しヴィラ・日南）",
+  "author": "@azu_miyatabi"
+ },
+ "tk-senganen-1": {
+  "id": "tk-senganen-1",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@saigou.yuki.aikagoshima/video/7696520458815982900",
+  "title": "仙巌園（桜島を借景にした島津家の庭園）",
+  "author": "@saigou.yuki.aikagoshima"
+ },
+ "tk-senganen-2": {
+  "id": "tk-senganen-2",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@hero4156muj/video/7654478946972617991",
+  "title": "桜島×仙巌園の絶景",
+  "author": "@hero4156muj"
+ },
+ "tk-senganen-3": {
+  "id": "tk-senganen-3",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@ron_tabi_solo/video/7697250533798710548",
+  "title": "仙巌園の異人館と庭園を巡る",
+  "author": "@ron_tabi_solo"
+ },
+ "tk-takachiho-1": {
+  "id": "tk-takachiho-1",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@mi_suke_trip/video/7534655968412437780",
+  "title": "高千穂峡（ボートと真名井の滝）",
+  "author": "@mi_suke_trip"
+ },
+ "tk-takachiho-2": {
+  "id": "tk-takachiho-2",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@onsentrip/video/7645092642333756693",
+  "title": "高千穂峡（柱状節理の断崖）",
+  "author": "@onsentrip"
+ },
+ "tk-takachiho-3": {
+  "id": "tk-takachiho-3",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@dyplnswof7c5/video/7696403073413041428",
+  "title": "高千穂峡（岩肌と碧い水の滝）",
+  "author": "@dyplnswof7c5"
+ },
+ "tk-aoshima-jinja": {
+  "id": "tk-aoshima-jinja",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@aitobuzz/video/7672236325273226514",
+  "title": "青島神社（海に浮かぶ島の神社）",
+  "author": "@aitobuzz"
+ },
+ "tk-oni": {
+  "id": "tk-oni",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@kinei_go/video/7694371807838604562",
+  "title": "鬼の洗濯板（干潮時に現れる波状岩）",
+  "author": "@kinei_go"
+ },
+ "tk-kuratake": {
+  "id": "tk-kuratake",
+  "type": "tiktok",
+  "url": "https://www.tiktok.com/@_high_genkides/video/7504282647372352776",
+  "title": "倉岳神社（天空の鳥居）",
+  "author": "@_high_genkides"
+ }
+};
