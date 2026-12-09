@@ -1134,5 +1134,155 @@
    "license": "CC BY 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
   }
+ ],
+ "c-kuratake": [
+  {
+   "file": "assets/photos/kuratake-photo.jpg",
+   "small": "assets/photos/kuratake-photo-s.jpg",
+   "title": "倉岳神社 山頂の鳥居（出典ブログ）",
+   "page": "https://www.kuidaorehourouki.com/amakusa/kuratakeyuuhi/",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/kuratake-photo2.jpg",
+   "small": "assets/photos/kuratake-photo2-s.jpg",
+   "title": "倉岳神社 鳥居と石段",
+   "page": "https://ameblo.jp/eihoka/image-12968861864-15790619007.html",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/kuratake-photo3.jpg",
+   "small": "assets/photos/kuratake-photo3-s.jpg",
+   "title": "倉岳神社 参道の鳥居",
+   "page": "https://ameblo.jp/shokokai-ariake/entry-12817684645.html",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-aoshima-hostel": [
+  {
+   "file": "assets/photos/aoshima-hostel-photo.jpg",
+   "small": "assets/photos/aoshima-hostel-photo-s.jpg",
+   "title": "青島フィッシャーマンズ ビーチサイド ホステル&スパ 空撮",
+   "page": "http://travel.rakuten.co.jp/yado/spot/miyazaki/S45000607.html",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/aoshima-hostel-photo2.jpg",
+   "small": "assets/photos/aoshima-hostel-photo2-s.jpg",
+   "title": "同ホステル 外観とサウナ樽",
+   "page": "https://www.nta.co.jp/dp-yado/hotels/45?nights=1",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/aoshima-hostel-photo3.jpg",
+   "small": "assets/photos/aoshima-hostel-photo3-s.jpg",
+   "title": "同ホステル 空撮（青島海岸）",
+   "page": "https://www.nta.co.jp/nta_yado/hotel/9608-401/info?SiteID=0000&SortOrder=Popular&Pax=2&pax_adm=0&pax_adf=0&pax_ca=0&pax_cb=0&pax_if=0&NumberOfRooms=1&StayNights=&StockOnly=1&ShowSD=0&allDays=1&Direction=10&Pref=45&Area=317&HotelCode=&multiHotelFlag=&sysDtYMD=20250108&Condition=naviPlan",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-ogura": [
+  {
+   "file": "assets/photos/ogura-photo.jpg",
+   "small": "assets/photos/ogura-photo-s.jpg",
+   "title": "味のおぐら 瀬頭店 店頭",
+   "page": "https://hmedaka.hatenablog.com/entry/2022/08/23/221854",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/ogura-photo2.jpg",
+   "small": "assets/photos/ogura-photo2-s.jpg",
+   "title": "味のおぐら 瀬頭店 入口",
+   "page": "https://www.lmaga.jp/news/2024/11/839924/",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-karamen": [
+  {
+   "file": "assets/photos/karamen-photo.jpg",
+   "small": "assets/photos/karamen-photo-s.jpg",
+   "title": "元祖辛麺屋 桝元 中央通り店 店頭",
+   "page": "https://apese.net/gurucomi/?id=2405690",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/karamen-photo2.jpg",
+   "small": "assets/photos/karamen-photo2-s.jpg",
+   "title": "桝元 元祖辛麺（宮崎本店）",
+   "page": "https://ramen-muscle.com/77428.html/",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-naokichan": [
+  {
+   "file": "assets/photos/naokichan-photo.jpg",
+   "small": "assets/photos/naokichan-photo-s.jpg",
+   "title": "直ちゃん チキン南蛮（箸袋に店名）",
+   "page": "https://tribia.ca/?a=4945219930",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/naokichan-photo2.jpg",
+   "small": "assets/photos/naokichan-photo2-s.jpg",
+   "title": "直ちゃん タルタルなしチキン南蛮（延岡市情報サイト）",
+   "page": "https://nobeokan.jp/naochan/",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-kokoro-amami": [
+  {
+   "file": "assets/photos/kokoro-amami-photo.jpg",
+   "small": "assets/photos/kokoro-amami-photo-s.jpg",
+   "title": "島料理こころ 鶏飯セット（みしょらんガイド店舗ページ）",
+   "page": "https://mishoran.com/shop/simaryourikokoro/",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/kokoro-amami-photo2.jpg",
+   "small": "assets/photos/kokoro-amami-photo2-s.jpg",
+   "title": "島料理こころ 鶏飯（店名入り紹介画像）",
+   "page": "https://cityspride.com/profile/sa-ya?areaId=22&sort=time",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-yabukin": [
+  {
+   "file": "assets/photos/yabukin-photo.jpg",
+   "small": "assets/photos/yabukin-photo-s.jpg",
+   "title": "やぶ金 桜島フェリー店 のれん",
+   "page": "https://arikinoburogu.com/yabukinnudonn/",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/yabukin-photo2.jpg",
+   "small": "assets/photos/yabukin-photo2-s.jpg",
+   "title": "やぶ金 フェリー船内の店舗と提灯",
+   "page": "https://4travel.jp/travelogue/11955443",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/yabukin-photo3.jpg",
+   "small": "assets/photos/yabukin-photo3-s.jpg",
+   "title": "やぶ金のうどん（桜島観光ポータル）",
+   "page": "https://www.sakurajima.gr.jp/spot/4109.html",
+   "author": "",
+   "license": ""
+  }
  ]
 }
