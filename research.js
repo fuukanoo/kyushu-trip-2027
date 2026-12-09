@@ -199,7 +199,10 @@ window.CANDS = [
     "fit": ["大自然のパノラマ絶景を楽しみたい", "散策や乗馬体験", "ドライブの途中寄り道"],
     "cautions": ["火山ガス規制や濃霧により視界が制限される場合がある"],
     "time": "所要 約1.5時間"
-  },
+  ,
+ "ratings": [{"count": 612, "score": 4.2, "src": "じゃらん"}],
+ "voices": [{"src": "jalan-kusasenri-rvw", "text": "阿蘇山の噴火口と草千里ヶ浜を一緒に見れて、草原が綺麗で絶景でした"}]
+},
   {
     "id": "takachiho",
     "cat": "spot",
@@ -232,7 +235,10 @@ window.CANDS = [
     "fit": ["縁結び・和合の祈願", "南国風情あふれる境内散策", "奇岩の景観鑑賞"],
     "cautions": ["砂浜や石畳を歩くため歩きやすい靴が推奨される"],
     "time": "所要 約1時間"
-  },
+  ,
+ "ratings": [{"count": 973, "score": 4.3, "src": "じゃらん"}],
+ "voices": [{"src": "jalan-aoshima-jinja-rvw", "text": "巨人の選手達が春季キャンプ中に必勝祈願に訪れることでも有名な神社です"}]
+},
   {
     "id": "aoshima-hostel",
     "cat": "hotel",
@@ -264,7 +270,10 @@ window.CANDS = [
     "fit": ["海辺の散策とリゾート気分を味わう", "特有の地質や植物の観察"],
     "cautions": ["日差しを遮る場所が少ないため日よけ対策が必要"],
     "time": "所要 約1.5時間"
-  },
+  ,
+ "ratings": [{"count": 1410, "score": 4.3, "src": "じゃらん"}],
+ "voices": [{"src": "jalan-aoshima-rvw", "text": "海に浮かぶ美しい島「青島」を神様が選んでお住まいになったんだと実感できる場所でした"}]
+},
   {
     "id": "phoenix",
     "cat": "spot",
@@ -292,7 +301,10 @@ window.CANDS = [
     "fit": ["モアイ像との写真撮影", "青い海を見下ろす景観を楽しむ"],
     "cautions": ["入園料が必要", "園内は坂道や階段が多いため散策時の足元に留意"],
     "time": "所要 約1.5時間"
-  },
+  ,
+ "ratings": [{"count": 902, "score": 4.0, "src": "じゃらん"}],
+ "voices": [{"src": "jalan-sunmesse-rvw", "text": "ずっと行ってみたかったサンメッセ日南にやっと行けました！海と空とモアイのコラボレーションが最高でした！"}]
+},
   {
     "id": "udo-jingu",
     "cat": "spot",
@@ -306,7 +318,10 @@ window.CANDS = [
     "fit": ["「運玉」投げの祈願体験", "絶壁と荒波のダイナミックな景観", "縁結び・安産祈願"],
     "cautions": ["参道に長い石段の昇り降りがあるため注意が必要"],
     "time": "所要 約1.5時間"
-  },
+  ,
+ "ratings": [{"count": 1955, "score": 4.4, "src": "じゃらん"}],
+ "voices": [{"src": "jalan-udo-rvw", "text": "青い空に青い海。そこに映える赤い鳥居や建物がとても美しかったです"}]
+},
   {
     "id": "toimisaki",
     "cat": "spot",
@@ -320,7 +335,10 @@ window.CANDS = [
     "fit": ["自然の中で暮らす野生馬の観察", "岬からの圧倒的な太平洋の眺望"],
     "cautions": ["宮崎中心部からの移動距離が長い", "馬の背後に近づかないなど安全上の注意が必要"],
     "time": "所要 約1.5時間"
-  },
+  ,
+ "ratings": [{"count": 558, "score": 4.2, "src": "じゃらん"}],
+ "voices": [{"src": "jalan-toimisaki-rvw", "text": "野生の馬があんなにのびのびといて良かったです"}]
+},
   {
     "id": "saraku",
     "cat": "spot",
@@ -3787,5 +3805,11 @@ window.CSRC = {
  "jalan-kirishima-rvw": {"author": "あき", "title": "とても癒される空間 - 霧島神宮のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_46449ag2130011701/kuchikomi/0005863955/"},
  "jalan-saraku-rvw": {"author": "たかな", "title": "砂むし会館「砂楽」のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_46210cc3360049272/kuchikomi/0001373941/"},
  "jalan-senganen-rvw": {"author": "アルベル", "title": "眺めが最高、これに尽きる - 仙巌園のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_46201ah2140016357/kuchikomi/0005918235/"},
- "jalan-takachiho-rvw": {"author": "リョウ", "title": "高千穂峡のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_45441ab2040005810/kuchikomi/0005842457/"}
+ "jalan-takachiho-rvw": {"author": "リョウ", "title": "高千穂峡のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_45441ab2040005810/kuchikomi/0005842457/"},
+ "jalan-aoshima-jinja-rvw": {"author": "ゆきひら", "title": "南国感溢れる神社 - 青島神社のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_45201ag2130011670/kuchikomi/0001952160/"},
+ "jalan-aoshima-rvw": {"author": "まりあ", "title": "神様のお住まいでした。 - 青島のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_45201ab2050007386/kuchikomi/0004801357/"},
+ "jalan-kusasenri-rvw": {"author": "Eri", "title": "渋滞していても見る価値アリ - 草千里ケ浜のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_43422ab2020125365/kuchikomi/0004912082/"},
+ "jalan-sunmesse-rvw": {"author": "オオガタペンギン", "title": "会いたかったモアイ像 - サンメッセ日南のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_alikejpB001173231/kuchikomi/0004699720/"},
+ "jalan-toimisaki-rvw": {"author": "あんこ", "title": "気持ち良かったです - 都井岬のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_45207ab2050007258/kuchikomi/0005907491/"},
+ "jalan-udo-rvw": {"author": "まもる", "title": "散歩しながら絶景を眺めることができる - 鵜戸神宮のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_45204ag2130011678/kuchikomi/0005442146/"}
 };
