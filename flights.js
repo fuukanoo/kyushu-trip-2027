@@ -3,39 +3,54 @@
    standard = 標準特典での実測（参考表示）
    空席・必要マイルは確認時点のもの。更新はMuseがJAL公式で再確認して反映する。 */
 window.FLIGHTS = {
-  updatedAt: "2026-12-09 18:51",
+  updatedAt: "2026-12-09 20:35",
   budget: 22000,
   people: 2,
   legs: [
     {
-      id: "hnd-koj", kind: "navi", status: "unchecked",
+      id: "hnd-koj", kind: "navi", status: "checked",
       date: "2027-03-01", dow: "月", from: "羽田", fromCode: "HND", to: "鹿児島", toCode: "KOJ",
-      note: "叩き台ルートの第1区間。navi割引の必要マイルはJALログイン後に確認します。",
-      flights: []
+      note: "navi割引の実測（2026-12-09確認）。日中の4便（JL643/645/647/649）は満席でした。",
+      flights: [
+        { no: "JL641", dep: "06:25", arr: "08:15", miles: 4250, cash: 580, seats: "残り8席" },
+        { no: "JL651", dep: "16:25", arr: "18:20", miles: 4250, cash: 580, seats: "あり" },
+        { no: "JL653", dep: "18:25", arr: "20:20", miles: 4250, cash: 580, seats: "あり" },
+        { no: "JL655", dep: "19:30", arr: "21:25", miles: 4250, cash: 580, seats: "あり" }
+      ]
     },
     {
-      id: "koj-asj", kind: "navi", status: "unchecked",
+      id: "koj-asj", kind: "navi", status: "checked",
       date: "2027-03-03", dow: "水", from: "鹿児島", fromCode: "KOJ", to: "奄美大島", toCode: "ASJ",
-      note: "日付は仮（プランv4で確定）。JAC運航の離島路線。",
-      flights: []
+      note: "navi割引の実測（2026-12-09確認）。日付は仮。朝の3便（JL3721/3727/3729）は満席でした。",
+      flights: [
+        { no: "JL3731", dep: "12:30", arr: "13:25", miles: 3250, cash: 0, seats: "残り9席" },
+        { no: "JL3735", dep: "16:55", arr: "17:50", miles: 3250, cash: 0, seats: "あり" },
+        { no: "JL3737", dep: "17:10", arr: "18:25", miles: 3250, cash: 0, seats: "あり" }
+      ]
     },
     {
-      id: "asj-ron", kind: "navi", status: "unchecked",
+      id: "asj-ron", kind: "navi", status: "checked",
       date: "2027-03-05", dow: "金", from: "奄美大島", fromCode: "ASJ", to: "与論島", toCode: "RNJ",
-      note: "日付は仮。直行便の有無を含めて確認します。",
-      flights: []
+      note: "3/5は直行便が満席で、鹿児島経由も同日は特典で移動不可でした（2026-12-09確認）。前後の日は2,250マイル〜の表示あり。与論を入れるなら日程の調整が必要です。",
+      flights: [
+        { no: "JL3861", dep: "11:15", arr: "12:00", miles: 2250, cash: 0, seats: "満席" }
+      ]
     },
     {
-      id: "ron-oka", kind: "navi", status: "unchecked",
+      id: "ron-oka", kind: "navi", status: "checked",
       date: "2027-03-06", dow: "土", from: "与論島", fromCode: "RNJ", to: "那覇", toCode: "OKA",
-      note: "日付は仮。RAC運航の離島路線。",
-      flights: []
+      note: "navi割引の実測（2026-12-09確認）。日付は仮。JL3866（12:30発）は満席でした。",
+      flights: [
+        { no: "NU816", dep: "14:25", arr: "15:00", miles: 2250, cash: 240, seats: "残り9席" }
+      ]
     },
     {
-      id: "oka-hnd", kind: "navi", status: "unchecked",
+      id: "oka-hnd", kind: "navi", status: "checked",
       date: "2027-03-08", dow: "月", from: "那覇", fromCode: "OKA", to: "羽田", toCode: "HND",
-      note: "帰着は3/9でも可。日付は仮。",
-      flights: []
+      note: "3/8の直行便は普通席が全14便満席でした（2026-12-09確認）。空席があるのは福岡経由のみ。クラスJなら直行JL900（5,750マイル+¥820、残り8席）もありました。帰着を3/9にする案も含めて要調整。",
+      flights: [
+        { no: "NU50＋JL306", dep: "07:10", arr: "11:35", miles: 4750, cash: 1040, seats: "あり", via: "福岡経由" }
+      ]
     },
     {
       id: "hnd-kmj", kind: "standard", status: "checked",

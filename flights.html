@@ -63,7 +63,7 @@
 <header class="top">
   <a class="back" href="./">← 旅行サイトに戻る</a>
   <h1>特典航空券 空席・マイル</h1>
-  <p class="sub">JAL国内線特典航空券の確認結果を、便ごとに「所要マイル数」と「発着日時」で一覧にしたページです。便をタップすると選択でき、2人分の合計マイルと予算（22,000マイル）の残りが上に表示されます。</p>
+  <p class="sub">便をタップで選択。合計マイルと予算22,000マイルの残りが上に表示されます。</p>
 </header>
 
 <div class="meter" id="meter"></div>
@@ -119,12 +119,13 @@
         html += '<table><tr><th>便名</th><th>発 → 着</th><th>所要マイル（1人）</th><th>空席</th><th></th></tr>';
         leg.flights.forEach(function(f, i){
           var isSel = sel[leg.id] === i;
-          html += '<tr class="frow' + (isSel ? ' sel' : '') + '" data-leg="' + leg.id + '" data-idx="' + i + '">' +
+          var full = f.seats === '満席';
+          html += '<tr class="' + (full ? 'frow-full' : 'frow') + (isSel ? ' sel' : '') + '"' + (full ? '' : ' data-leg="' + leg.id + '" data-idx="' + i + '"') + ' style="' + (full ? 'opacity:.45' : '') + '">' +
             '<td class="fno">' + f.no + '</td>' +
-            '<td class="time">' + leg.date.slice(5).replace('-','/') + ' ' + f.dep + ' <span class="arr">→ ' + f.arr + '</span></td>' +
+            '<td class="time">' + leg.date.slice(5).replace('-','/') + ' ' + f.dep + ' <span class="arr">→ ' + f.arr + '</span>' + (f.via ? ' <span class="arr">（' + f.via + '）</span>' : '') + '</td>' +
             '<td class="miles">' + fmt(f.miles) + ' <small>マイル' + (f.cash ? ' ＋' + fmt(f.cash) + '円' : '') + '</small></td>' +
             '<td class="seats' + (/残り[0-9]/.test(f.seats) ? ' low' : '') + '">' + f.seats + '</td>' +
-            '<td class="pick">' + (isSel ? '選択中' : '選ぶ') + '</td></tr>';
+            '<td class="pick">' + (full ? '' : (isSel ? '選択中' : '選ぶ')) + '</td></tr>';
         });
         html += '</table>';
       } else {

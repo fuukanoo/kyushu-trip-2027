@@ -407,6 +407,16 @@ function renderPlan() {
     <p class="edhint">編集モード · 保存すると全員に反映</p>
   </section>
 
+  <section class="blk" id="navcards"><div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+    <a href="flights.html" style="display:block;background:#22304A;color:#F5EFE2;border-radius:14px;padding:14px 16px;text-decoration:none">
+      <div style="font-size:16px;font-weight:800">✈ 飛行機を決める</div>
+      <div style="font-size:12px;opacity:.85;margin-top:4px;line-height:1.6">特典航空券の空席と所要マイル一覧。便を選んで予算22,000マイルに収まるか確認できます</div>
+      <div style="font-size:12px;font-weight:700;margin-top:6px">開く →</div></a>
+    <a href="plan-proposal.html" style="display:block;background:#FFFDF8;color:#22304A;border:1.5px solid #C73E2C;border-radius:14px;padding:14px 16px;text-decoration:none">
+      <div style="font-size:16px;font-weight:800;color:#C73E2C">提案プラン（案）</div>
+      <div style="font-size:12px;color:#5A6577;margin-top:4px;line-height:1.6">まだ確定ではないルート案。本体＋屋久島＋奄美の行程と、迷っている点</div>
+      <div style="font-size:12px;font-weight:700;margin-top:6px;color:#C73E2C">開く →</div></a>
+  </div></section>
   <section class="blk" id="hotels"><div class="h2row"><h2>ホテル</h2><small>1人あたり</small></div>
     ${hotelsBy}${others.length ? `<div class="cards hotels">${others.map(hotelCard).join('')}</div>` : ''}
     ${addbtn('hotel', 'ホテルを追加')}
