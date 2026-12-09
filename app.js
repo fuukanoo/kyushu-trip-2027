@@ -91,7 +91,7 @@ const md = (s) => { const d = parseD(s); return `${d.getMonth() + 1}/${d.getDate
 const wd = (s) => WD[parseD(s).getDay()];
 const todayStr = () => { const t = new Date(); return `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, '0')}-${String(t.getDate()).padStart(2, '0')}`; };
 const DAYC = ['#C49A3A', '#2B8C83', '#D8432B', '#3D5BA9', '#8D4E85', '#4E8B3A'];
-const CITYC = { 'マカオ': '#C49A3A', '香港': '#D8432B' };
+const CITYC = { '熊本': '#3D5BA9', '宮崎': '#D8432B', '鹿児島': '#9A7420', '種子島': '#2B8C83', '屋久島': '#2B8C83', '奄美': '#3D5BA9', '沖縄': '#8D4E85' };
 const cityColor = (c) => CITYC[c] || '#3D5BA9';
 const hashColor = (s) => { let h = 0; for (const ch of String(s)) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return DAYC[h % DAYC.length]; };
 const buzz = () => { try { navigator.vibrate && navigator.vibrate(8); } catch (e) { /* ignore */ } };
@@ -1299,7 +1299,7 @@ function openFx() {
 
 /* ================= edit ================= */
 const SCHEMA = {
-  hotel: { t: 'ホテル', f: [['name', '名前', 'text', true], ['city', '都市', 'opts', false, ['マカオ', '香港']], ['area', 'エリア'], [['nights', '泊数', 'num'], ['price', '1人あたり ¥', 'num']], ['fav', '本命', 'bool'], ['memo', 'ひとこと'],
+  hotel: { t: 'ホテル', f: [['name', '名前', 'text', true], ['city', '都市', 'opts', false, ['熊本', '宮崎', '鹿児島', '種子島', '屋久島', '奄美', '沖縄']], ['area', 'エリア'], [['nights', '泊数', 'num'], ['price', '1人あたり ¥', 'num']], ['fav', '本命', 'bool'], ['memo', 'ひとこと'],
     [['site', '予約先（例: Agoda）', 'text'], ['conf', '予約番号', 'text']], ['manage', '予約管理のURL']] },
   fbook: { t: '予約', f: [[['pnr', '予約番号', 'text'], ['order', '注文番号', 'text']], [['fare', '運賃', 'text'], ['cabin', 'クラス', 'text']], [['equip', '機材', 'text'], ['dur', '所要', 'text']],
     [['termFrom', '出発ターミナル', 'text'], ['termTo', '到着ターミナル', 'text']], [['bag', '受託手荷物', 'text'], ['seat', '座席', 'text']], [['meal', '機内食', 'text'], ['valid', '有効期限', 'text']],
@@ -1311,7 +1311,7 @@ const SCHEMA = {
   item: { t: '予定', f: [[['time', '時刻', 'text'], ['name', '場所', 'text', true]], ['text', 'ひとこと'], ['move', 'ここまでの移動（例: バス 約1時間）'], [['fare', '運賃（例: HK$65 / MOP 70/台）', 'text'], ['fareNote', '運賃の内訳・補足', 'text']]] },
   flight: { t: 'フライト', f: [[['code', '便名', 'text', true], ['date', '日付', 'date']], [['from', '出発', 'text'], ['dep', '時刻', 'text']], [['to', '到着', 'text'], ['arr', '時刻', 'text']], [['price', '¥/人', 'num'], ['who', '誰が', 'text']], [['status', '状態（例: 予約済み）', 'text'], ['pnr', '予約番号', 'text']]] },
   budget: { t: '予算', f: [['key', '項目', 'text', true], ['amount', '金額 ¥/人', 'num'], ['approx', '概算（約）', 'bool']] },
-  day: { t: 'この日', f: [['title', 'タイトル', 'text', true], ['city', '泊まる都市', 'opts', false, ['マカオ', '香港']]] },
+  day: { t: 'この日', f: [['title', 'タイトル', 'text', true], ['city', '泊まる都市', 'opts', false, ['熊本', '宮崎', '鹿児島', '種子島', '屋久島', '奄美', '沖縄']]] },
 };
 function listOf(d, kind, parent) {
   if (kind === 'pax') { const f = d.flights.find((x) => x.id === parent); if (!f) return null; if (!Array.isArray(f.pax)) f.pax = []; return f.pax; }
@@ -1335,7 +1335,7 @@ function fieldHtml([k, label, type = 'text', req, opts], v) {
 function openForm(kind, id, dayId) {
   const sc = SCHEMA[kind];
   const list = listOf(S.data, kind, dayId) || [];
-  const cur = id ? list.find((x) => x.id === id) || {} : (kind === 'hotel' ? { city: '香港', nights: 3 } : {});
+  const cur = id ? list.find((x) => x.id === id) || {} : (kind === 'hotel' ? { city: '鹿児島', nights: 1 } : {});
   const rows = sc.f.map((f) => Array.isArray(f[0]) ? `<div class="fld row2">${f.map((g) => fieldHtml(g, cur[g[0]])).join('')}</div>` : fieldHtml(f, cur[f[0]])).join('');
   const sh = $('#sheet');
   sh.innerHTML = `<form class="sh" novalidate><h3>${esc(sc.t)}を${id ? '編集' : '追加'}</h3>${rows}
@@ -1490,7 +1490,7 @@ function renderReview() {
   const nUndec = CANDS.filter((c) => !stOf(c)).length;
   // 採用・見送りの数は全カテゴリ通し（一覧も全カテゴリを並べる）
   const cnt = (k) => (k === 'all' ? all.length : CANDS.filter((c) => stOf(c) === k).length);
-  const cityGroups = (list, mode) => ['マカオ', '香港'].filter((ct) => list.some((c) => c.city === ct)).map((ct) => {
+  const cityGroups = (list, mode) => ['熊本', '宮崎', '鹿児島', '種子島', '屋久島', '奄美', '沖縄'].filter((ct) => list.some((c) => c.city === ct)).map((ct) => {
     const cs = list.filter((c) => c.city === ct);
     return `<div class="rv-grp"><div class="sub" style="--c:${cityColor(ct)}"><i></i>${esc(ct)} · ${cs.length}</div>
       ${mode ? '' : `<button class="rv-cmp" data-act="rv-cmp" data-city="${esc(ct)}">比べる${I.r}</button>`}</div>
@@ -1671,7 +1671,7 @@ async function setInn(id) {
   await commit((d) => {
     let h = d.hotels.find((x) => x.cand === id || (c.placeKey && !x.cand && (libPlace(x.name) || {}).k === c.placeKey));
     if (!h) {
-      h = { id: uid(), name: c.name, city: c.city, area: c.areaName || '', nights: c.city === 'マカオ' ? 1 : 3, price: STAY[id] || 0, memo: '料金は目安', cand: id };
+      h = { id: uid(), name: c.name, city: c.city, area: c.areaName || '', nights: 1, price: STAY[id] || 0, memo: '料金は目安', cand: id };
       const p = candPlace(c); if (p && p.lat && !p.k) { h.lat = p.lat; h.lng = p.lng; }
       d.hotels.push(h);
     }

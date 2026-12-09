@@ -2,7 +2,7 @@
 window.CANDS = [
   {
     "id": "kumamoto-city",
-    "cat": "sight",
+    "cat": "spot",
     "city": "熊本",
     "name": "熊本2980円",
     "placeKey": "kumamoto-city",
@@ -15,7 +15,7 @@ window.CANDS = [
   },
   {
     "id": "kagoshima-city",
-    "cat": "stay",
+    "cat": "hotel",
     "city": "鹿児島",
     "name": "リッチモンドホテル鹿児島金生町",
     "placeKey": "kagoshima-city",
@@ -28,7 +28,7 @@ window.CANDS = [
   },
   {
     "id": "kumamoto-airport",
-    "cat": "airport",
+    "cat": "move",
     "city": "熊本",
     "name": "熊本空港",
     "placeKey": "kumamoto-airport",
@@ -41,7 +41,7 @@ window.CANDS = [
   },
   {
     "id": "nagabeta",
-    "cat": "sight",
+    "cat": "spot",
     "city": "熊本",
     "name": "長部田海床路",
     "placeKey": "nagabeta",
@@ -54,7 +54,7 @@ window.CANDS = [
   },
   {
     "id": "niko-tenbo",
-    "cat": "sight",
+    "cat": "spot",
     "city": "熊本",
     "name": "にこ展望所",
     "placeKey": "niko-tenbo",
@@ -67,7 +67,7 @@ window.CANDS = [
   },
   {
     "id": "kuratake",
-    "cat": "sight",
+    "cat": "spot",
     "city": "熊本",
     "name": "倉岳神社",
     "placeKey": "kuratake",
@@ -80,7 +80,7 @@ window.CANDS = [
   },
   {
     "id": "naha-airport",
-    "cat": "airport",
+    "cat": "move",
     "city": "沖縄",
     "name": "那覇空港",
     "placeKey": "naha-airport",
@@ -93,7 +93,7 @@ window.CANDS = [
   },
   {
     "id": "amami-park",
-    "cat": "sight",
+    "cat": "spot",
     "city": "奄美",
     "name": "奄美群島国立公園",
     "placeKey": "amami-park",
@@ -106,7 +106,7 @@ window.CANDS = [
   },
   {
     "id": "tanegashima-airport",
-    "cat": "airport",
+    "cat": "move",
     "city": "種子島",
     "name": "種子島空港",
     "placeKey": "tanegashima-airport",
@@ -119,7 +119,7 @@ window.CANDS = [
   },
   {
     "id": "jaxa",
-    "cat": "sight",
+    "cat": "spot",
     "city": "種子島",
     "name": "JAXA宇宙科学技術館",
     "placeKey": "jaxa",
@@ -132,7 +132,7 @@ window.CANDS = [
   },
   {
     "id": "jomon-sugi",
-    "cat": "sight",
+    "cat": "spot",
     "city": "屋久島",
     "name": "縄文杉",
     "placeKey": "jomon-sugi",
@@ -145,7 +145,7 @@ window.CANDS = [
   },
   {
     "id": "yakushima-airport",
-    "cat": "airport",
+    "cat": "move",
     "city": "屋久島",
     "name": "屋久島空港",
     "placeKey": "yakushima-airport",
@@ -158,7 +158,7 @@ window.CANDS = [
   },
   {
     "id": "kirishima-factory",
-    "cat": "sight",
+    "cat": "spot",
     "city": "宮崎",
     "name": "焼酎の里 霧島ファクトリーガーデン",
     "placeKey": "kirishima-factory",
@@ -171,7 +171,7 @@ window.CANDS = [
   },
   {
     "id": "kusasenri",
-    "cat": "sight",
+    "cat": "spot",
     "city": "熊本",
     "name": "草千里ヶ浜",
     "placeKey": "kusasenri",
@@ -184,7 +184,7 @@ window.CANDS = [
   },
   {
     "id": "takachiho",
-    "cat": "sight",
+    "cat": "spot",
     "city": "宮崎",
     "name": "高千穂峡",
     "placeKey": "takachiho",
@@ -197,7 +197,7 @@ window.CANDS = [
   },
   {
     "id": "aoshima-jinja",
-    "cat": "sight",
+    "cat": "spot",
     "city": "宮崎",
     "name": "青島神社",
     "placeKey": "aoshima-jinja",
@@ -210,7 +210,7 @@ window.CANDS = [
   },
   {
     "id": "aoshima-hostel",
-    "cat": "stay",
+    "cat": "hotel",
     "city": "宮崎",
     "name": "青島フィッシャーマンズ ビーチサイド ホステル&スパ",
     "placeKey": "aoshima-hostel",
@@ -223,7 +223,7 @@ window.CANDS = [
   },
   {
     "id": "aoshima",
-    "cat": "sight",
+    "cat": "spot",
     "city": "宮崎",
     "name": "青島",
     "placeKey": "aoshima",
@@ -236,7 +236,7 @@ window.CANDS = [
   },
   {
     "id": "phoenix",
-    "cat": "sight",
+    "cat": "spot",
     "city": "宮崎",
     "name": "道の駅フェニックス",
     "placeKey": "phoenix",
@@ -249,7 +249,7 @@ window.CANDS = [
   },
   {
     "id": "sunmesse",
-    "cat": "sight",
+    "cat": "spot",
     "city": "宮崎",
     "name": "サンメッセ日南",
     "placeKey": "sunmesse",
@@ -262,7 +262,7 @@ window.CANDS = [
   },
   {
     "id": "udo-jingu",
-    "cat": "sight",
+    "cat": "spot",
     "city": "宮崎",
     "name": "鵜戸神宮",
     "placeKey": "udo-jingu",
@@ -275,7 +275,7 @@ window.CANDS = [
   },
   {
     "id": "toimisaki",
-    "cat": "sight",
+    "cat": "spot",
     "city": "宮崎",
     "name": "都井岬",
     "placeKey": "toimisaki",
@@ -288,7 +288,7 @@ window.CANDS = [
   },
   {
     "id": "saraku",
-    "cat": "sight",
+    "cat": "spot",
     "city": "鹿児島",
     "name": "砂むし会館砂楽",
     "placeKey": "saraku",
@@ -301,7 +301,7 @@ window.CANDS = [
   },
   {
     "id": "chiran",
-    "cat": "sight",
+    "cat": "spot",
     "city": "鹿児島",
     "name": "知覧特攻平和会館",
     "placeKey": "chiran",
@@ -314,7 +314,7 @@ window.CANDS = [
   },
   {
     "id": "kirishima-jingu",
-    "cat": "sight",
+    "cat": "spot",
     "city": "鹿児島",
     "name": "霧島神宮",
     "placeKey": "kirishima-jingu",
@@ -327,7 +327,7 @@ window.CANDS = [
   },
   {
     "id": "senganen",
-    "cat": "sight",
+    "cat": "spot",
     "city": "鹿児島",
     "name": "仙巌園",
     "placeKey": "senganen",
@@ -340,7 +340,7 @@ window.CANDS = [
   },
   {
     "id": "miyazaki-airport",
-    "cat": "airport",
+    "cat": "move",
     "city": "宮崎",
     "name": "宮崎空港",
     "placeKey": "miyazaki-airport",
