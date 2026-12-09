@@ -3121,6 +3121,162 @@ window.CANDS = [
   }
  ]
 }
+,
+{
+ "id": "chabana-kaigan",
+ "cat": "spot",
+ "city": "与論",
+ "name": "茶花海岸",
+ "q": "茶花海岸 与論島",
+ "lat": 27.046,
+ "lng": 128.42,
+ "origins": [
+  "list",
+  "classic"
+ ],
+ "verdict": "○",
+ "verdictLine": "茶花の市街地そばのビーチ。白壁の「ミコノス通り」と夕日が名物",
+ "tags": [
+  "ビーチ",
+  "夕日",
+  "茶花",
+  "与論島"
+ ],
+ "fit": [
+  "与論の中心・茶花から歩いて行ける",
+  "西向きで夕日がきれい"
+ ],
+ "cautions": [
+  "シャワーはなし（近隣施設で確認）"
+ ],
+ "time": "散策 30分",
+ "costLine": "無料",
+ "costs": [
+  {
+   "label": "散策",
+   "jpy": 0
+  }
+ ],
+ "sources": [
+  "of-yoron-kankou"
+ ]
+},
+{
+ "id": "southern-cross",
+ "cat": "spot",
+ "city": "与論",
+ "name": "サザンクロスセンター",
+ "q": "サザンクロスセンター 与論",
+ "lat": 27.043,
+ "lng": 128.438,
+ "origins": [
+  "list",
+  "classic"
+ ],
+ "verdict": "○",
+ "verdictLine": "与論城跡の資料館＋展望台。晴れた日は沖縄本島まで見える",
+ "tags": [
+  "展望台",
+  "資料館",
+  "与論城跡",
+  "絶景"
+ ],
+ "fit": [
+  "9:30〜17:30、入館料400円",
+  "映画『めがね』のロケ地グッズ展示も"
+ ],
+ "cautions": [
+  "水曜休館。与論滞在が水曜なら行けない"
+ ],
+ "time": "見学 1時間",
+ "costLine": "入館料 ¥400",
+ "costs": [
+  {
+   "label": "入館料",
+   "jpy": 400
+  }
+ ],
+ "sources": [
+  "of-yoron-kankou"
+ ]
+},
+{
+ "id": "hyokin",
+ "cat": "food",
+ "city": "与論",
+ "name": "居酒屋ひょうきん（与論・茶花）",
+ "q": "居酒屋ひょうきん 与論",
+ "lat": 27.045,
+ "lng": 128.424,
+ "origins": [
+  "list"
+ ],
+ "verdict": "○",
+ "verdictLine": "茶花の地元居酒屋。郷土料理から中華まで、島の食材の豊富なメニュー",
+ "tags": [
+  "居酒屋",
+  "郷土料理",
+  "地元の飲み屋",
+  "与論島"
+ ],
+ "fit": [
+  "茶花2297-1、17:00〜24:00",
+  "ソーキ煮・油ソーメン・刺身。島の酒のボトルキープも可"
+ ],
+ "cautions": [
+  "不定休。電話予約が無難（0997-97-3557）"
+ ],
+ "time": "食事 1.5時間",
+ "costLine": "1人 ¥3,000前後",
+ "costs": [
+  {
+   "label": "食事と酒",
+   "jpy": 3000
+  }
+ ],
+ "sources": [
+  "of-hyokin"
+ ]
+},
+{
+ "id": "ichoki-villa",
+ "cat": "hotel",
+ "city": "与論",
+ "name": "イチョーキ・ヴィラ",
+ "q": "イチョーキ・ヴィラ 与論",
+ "lat": 27.038,
+ "lng": 128.433,
+ "origins": [
+  "list"
+ ],
+ "verdict": "○",
+ "verdictLine": "与論のコテージタイプの宿。シングル素泊まり4,800円〜",
+ "tags": [
+  "コテージ",
+  "素泊まり",
+  "格安宿",
+  "与論島"
+ ],
+ "fit": [
+  "立長195-1。空港・港・茶花市街地へのアクセスが良い",
+  "プライバシー重視のコテージ型"
+ ],
+ "cautions": [
+  "素泊まり。食事は茶花の店で",
+  "料金は要再確認"
+ ],
+ "time": "1泊",
+ "costLine": "1泊素泊まり ¥4,800〜/人",
+ "costs": [
+  {
+   "label": "1泊・素泊まり",
+   "jpy": 4800
+  }
+ ],
+ "sources": [
+  "of-ichoki"
+ ]
+}
 ];
 window.CSRC = {
  "tk-ogura-1": {
@@ -3934,5 +4090,29 @@ window.CSRC = {
  "jalan-kokusai-rvw": {"author": "やま", "title": "沖縄、国際通り！ - 国際通りのクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_47201aj2200024177/kuchikomi/0001116704/"},
  "jalan-sakurajima-rvw": {"author": "サボりん", "title": "桜島のクチコミ一覧 - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_46302ab2010003929/kuchikomi/"},
  "kyt-enjoy": {"author": "KYT鹿児島讀賣テレビ", "title": "かごしまソロ活 #215 EN-JOY(エンジョイ)", "type": "web", "url": "https://www.kyt-tv.com/sorokatsu/20250814-215/"},
- "yahoo-dondon": {"author": "Yahoo!マップ", "title": "どんどんラーメン - Yahoo!マップ", "type": "web", "url": "https://map.yahoo.co.jp/v3/place/EXJNiYT6S2E"}
+ "yahoo-dondon": {"author": "Yahoo!マップ", "title": "どんどんラーメン - Yahoo!マップ", "type": "web", "url": "https://map.yahoo.co.jp/v3/place/EXJNiYT6S2E"},
+ "of-hyokin": {
+  "id": "of-hyokin",
+  "type": "official",
+  "url": "https://www.yorontou.info/spot/5135.html",
+  "title": "居酒屋ひょうきん｜ヨロン島観光ガイド",
+  "author": "ヨロン島観光協会",
+  "excerpt": "与論町茶花2297-1。17:00〜24:00、不定休。郷土料理から沖縄料理、中華まで種類豊富なメニューが人気。ソーキ煮・油ソーメン・もずくソーメン・刺身"
+ },
+ "of-yoron-kankou": {
+  "id": "of-yoron-kankou",
+  "type": "official",
+  "url": "https://www.kagoshima-kankou.com/feature/shimatabi/yoron",
+  "title": "与論島特集｜鹿児島県観光サイト かごしまの旅",
+  "author": "鹿児島県観光サイト",
+  "excerpt": "サザンクロスセンター最上階は展望台で晴れた日は沖縄本島北部まで360度。茶花海岸は島一番の繁華街近く、白壁が続く「ミコノス通り」"
+ },
+ "of-ichoki": {
+  "id": "of-ichoki",
+  "type": "web",
+  "url": "https://www.jac.co.jp/tourism/yoron/hotel.html",
+  "title": "与論の宿泊｜日本エアコミューター",
+  "author": "JAC",
+  "excerpt": "イチョーキ・ヴィラ: 2016年オープンのコテージ。与論町立長195-1。空港・港・茶花市街地へのアクセスが良い。シングル4,800円〜（素泊まり）"
+ }
 };
