@@ -2024,5 +2024,113 @@
    "author": "",
    "license": ""
   }
+ ],
+ "c-shukaku": [
+  {
+   "file": "assets/photos/shukaku-photo.jpg",
+   "small": "assets/photos/shukaku-photo-s.jpg",
+   "title": "お食事処秀閣 店頭",
+   "page": "https://gururi-japan.com/apps/note/food/meat/tonkatsu/",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/shukaku-photo2.jpg",
+   "small": "assets/photos/shukaku-photo2-s.jpg",
+   "title": "お食事処秀閣 外観",
+   "page": "https://apese.net/gurucomi/?id=520482",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-kokutei": [
+  {
+   "file": "assets/photos/kokutei-photo.jpg",
+   "small": "assets/photos/kokutei-photo-s.jpg",
+   "title": "黒亭 ラーメン（箸上げ）",
+   "page": "https://ameblo.jp/shinobin3jp/entry-12976684142.html",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/kokutei-photo2.jpg",
+   "small": "assets/photos/kokutei-photo2-s.jpg",
+   "title": "黒亭 ラーメン",
+   "page": "https://ameblo.jp/hdoulffy/entry-12955129357.html",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-izakaya-seto": [
+  {
+   "file": "assets/photos/izakaya-seto-photo.jpg",
+   "small": "assets/photos/izakaya-seto-photo-s.jpg",
+   "title": "居酒屋瀬戸 看板（熊本）",
+   "page": "https://ameblo.jp/go-to-e-w-s-n/entry-12967449019.html",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-kichi": [
+  {
+   "file": "assets/photos/kichi-photo.jpg",
+   "small": "assets/photos/kichi-photo-s.jpg",
+   "title": "路地裏酒場KICHI 入口",
+   "page": "",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/kichi-photo2.jpg",
+   "small": "assets/photos/kichi-photo2-s.jpg",
+   "title": "KICHI 看板と入口",
+   "page": "https://footinder.app/places?type=all&latitude=35.7284735&longitude=139.7644608",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-makishi-market": [
+  {
+   "file": "assets/photos/makishi-market-photo.jpg",
+   "small": "assets/photos/makishi-market-photo-s.jpg",
+   "title": "第一牧志公設市場 市場内",
+   "page": "https://retro.useless-landscape.com/archives/17774/",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/makishi-market-photo2.jpg",
+   "small": "assets/photos/makishi-market-photo2-s.jpg",
+   "title": "第一牧志公設市場（沖縄タイムス）",
+   "page": "https://www.okinawatimes.co.jp/articles/-/433488",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/makishi-market-photo3.jpg",
+   "small": "assets/photos/makishi-market-photo3-s.jpg",
+   "title": "第一牧志公設市場 伊江島や",
+   "page": "https://www.chujiong.com/100526.html",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-aozora-sc": [
+  {
+   "file": "assets/photos/aozora-sc-photo.jpg",
+   "small": "assets/photos/aozora-sc-photo-s.jpg",
+   "title": "青空ショッピングセンター 看板",
+   "page": "https://illust-takeout.com/2025/02/",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/aozora-sc-photo2.jpg",
+   "small": "assets/photos/aozora-sc-photo2-s.jpg",
+   "title": "青空ショッピングセンター（X投稿の写真）",
+   "page": "https://news.gamme.com.tw/1753505",
+   "author": "",
+   "license": ""
+  }
  ]
 }
