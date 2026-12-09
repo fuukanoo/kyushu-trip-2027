@@ -1856,5 +1856,173 @@
    "author": "",
    "license": ""
   }
+ ],
+ "c-shimodori": [
+  {
+   "file": "assets/photos/shimodori-photo.jpg",
+   "small": "assets/photos/shimodori-photo-s.jpg",
+   "title": "下通 新天街アーケード入口",
+   "page": "https://matcha-jp.com/tw/kumamoto",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/shimodori-photo2.jpg",
+   "small": "assets/photos/shimodori-photo2-s.jpg",
+   "title": "下通 SHIMOTORI 入口（夜）",
+   "page": "https://www.tour.ne.jp/j_hotel/5634/?refpage=form",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-senberoya": [
+  {
+   "file": "assets/photos/senberoya-photo.jpg",
+   "small": "assets/photos/senberoya-photo-s.jpg",
+   "title": "串かつ酒場 せんべろ屋 看板",
+   "page": "https://myzkc.jp/kusikatu20260404/",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/senberoya-photo2.jpg",
+   "small": "assets/photos/senberoya-photo2-s.jpg",
+   "title": "せんべろ屋 店頭",
+   "page": "https://myzkc.jp/kusikatu20260404/",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/senberoya-photo3.jpg",
+   "small": "assets/photos/senberoya-photo3-s.jpg",
+   "title": "せんべろ屋 串カツ",
+   "page": "https://retty.me/area/PRE43/ARE142/SUB14201/LCAT12/CAT62/PUR90/",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-chiyo": [
+  {
+   "file": "assets/photos/chiyo-photo.jpg",
+   "small": "assets/photos/chiyo-photo-s.jpg",
+   "title": "お食事処ちよ 外観（食べログ）",
+   "page": "https://tabelog.com/miyazaki/A4501/A450102/45002325/dtlrvwlst/",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/chiyo-photo2.jpg",
+   "small": "assets/photos/chiyo-photo2-s.jpg",
+   "title": "お食事処ちよ 看板",
+   "page": "https://masukwall.web.app/yetidi-清武-食事.html",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/chiyo-photo3.jpg",
+   "small": "assets/photos/chiyo-photo3-s.jpg",
+   "title": "お食事処ちよ 店内",
+   "page": "https://www.miyazakilunch.com/entry/2025/10/26/161300",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-sanpei": [
+  {
+   "file": "assets/photos/sanpei-photo.jpg",
+   "small": "assets/photos/sanpei-photo-s.jpg",
+   "title": "お食事処三平 店頭",
+   "page": "https://japan.footinder.app/653d060ffed078f51dc53394/",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/sanpei-photo2.jpg",
+   "small": "assets/photos/sanpei-photo2-s.jpg",
+   "title": "お食事処三平 テント看板",
+   "page": "https://momo-no-hana.vercel.app/%E5%AE%AE%E5%B4%8E-%E5%B8%82-%E8%8A%B1-%E3%83%B6-%E5%B3%B6-%E3%83%A9%E3%83%B3%E3%83%81.html",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/sanpei-photo3.jpg",
+   "small": "assets/photos/sanpei-photo3-s.jpg",
+   "title": "お食事処三平 外観",
+   "page": "https://ameblo.jp/takashi-cafe2019/entry-12674580936.html",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-odashin": [
+  {
+   "file": "assets/photos/odashin-photo.jpg",
+   "small": "assets/photos/odashin-photo-s.jpg",
+   "title": "織田薪本店 店頭（宮崎市観光サイト）",
+   "page": "https://www.miyazaki-city.tourism.or.jp/feature/miyazaki_udon",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/odashin-photo2.jpg",
+   "small": "assets/photos/odashin-photo2-s.jpg",
+   "title": "釜揚げうどん 織田薪 看板",
+   "page": "https://love.exblog.jp/241632953/",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/odashin-photo3.jpg",
+   "small": "assets/photos/odashin-photo3-s.jpg",
+   "title": "織田薪本店 店内",
+   "page": "https://japan.footinder.app/6544d5f4d44c4688d61d0551/",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-michishirube": [
+  {
+   "file": "assets/photos/michishirube-photo.jpg",
+   "small": "assets/photos/michishirube-photo-s.jpg",
+   "title": "ミチシルベ 天文館銀座通り店 店頭",
+   "page": "https://mitishirubeginzadori.owst.jp/ko/gallery",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/michishirube-photo2.jpg",
+   "small": "assets/photos/michishirube-photo2-s.jpg",
+   "title": "ミチシルベ 店内",
+   "page": "https://mitishirubeginzadori.owst.jp/ko/gallery",
+   "author": "",
+   "license": ""
+  },
+  {
+   "file": "assets/photos/michishirube-photo3.jpg",
+   "small": "assets/photos/michishirube-photo3-s.jpg",
+   "title": "ミチシルベ 店内（本店）",
+   "page": "https://mitishirubeginzadori.owst.jp/ko/gallery",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-dakkiya": [
+  {
+   "file": "assets/photos/dakkiya-photo.jpg",
+   "small": "assets/photos/dakkiya-photo-s.jpg",
+   "title": "中華そば 暖気家 店頭",
+   "page": "https://menkuidou.dreamlog.jp/archives/52376078.html",
+   "author": "",
+   "license": ""
+  }
+ ],
+ "c-suenaga": [
+  {
+   "file": "assets/photos/suenaga-photo.jpg",
+   "small": "assets/photos/suenaga-photo-s.jpg",
+   "title": "味処すえなが 看板と店舗",
+   "page": "https://xxmaps.com/JP/40390/",
+   "author": "",
+   "license": ""
+  }
  ]
 }
