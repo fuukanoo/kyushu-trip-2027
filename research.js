@@ -115,7 +115,10 @@ window.CANDS = [
     "fit": ["雄大なネイチャーツアー体験", "写真撮影やハイキング", "豊かな生態系観察"],
     "cautions": ["エリアが広大なため移動手段の確保が必要"],
     "time": "所要 約3時間"
-  },
+  ,
+ "ratings": [{"count": 181, "score": 4.0, "src": "じゃらん"}],
+ "voices": [{"src": "jalan-amami-park-rvw", "text": "「奄美の郷」「田中一村記念美術館」と、館内は見どころがたくさんで、3時間くらいあっという間でした"}]
+},
   {
     "id": "tanegashima-airport",
     "cat": "move",
@@ -157,7 +160,10 @@ window.CANDS = [
     "fit": ["本格的なトレッキング体験", "神秘的な原生林と生命力を感じる"],
     "cautions": ["早朝出発と往復10時間以上の長距離歩行が必要", "十分な登山装備と体力が必須"],
     "time": "所要 約10時間"
-  },
+  ,
+ "ratings": [{"count": 380, "score": 4.4, "src": "じゃらん"}],
+ "voices": [{"src": "jalan-jomon-rvw", "text": "視界も良く幻想的な景色を見ることが出来ました。他のツァーの方達も、皆んな笑顔になっていました。達成感120%でした"}]
+},
   {
     "id": "yakushima-airport",
     "cat": "move",
@@ -763,7 +769,10 @@ window.CANDS = [
       "tk-ayamaru"
     ],
     "photo": "ayamaru"
-  },
+  ,
+ "ratings": [{"count": 391, "score": 4.2, "src": "じゃらん"}],
+ "voices": [{"src": "jalan-ayamaru-rank", "text": "素晴らしい景色で 感動しました。 心が洗われました。 親にも見せたいので また行きたいです"}]
+},
   {
     "id": "yurigahama",
     "cat": "spot",
@@ -1678,6 +1687,9 @@ window.CANDS = [
   "web-tamatorizaki-okinawastory"
  ],
  "photo": "tamatorizaki"
+,
+ "ratings": [{"count": 846, "score": 4.3, "src": "じゃらん"}],
+ "voices": [{"src": "jalan-tamatorizaki-rvw", "text": "海の碧さ、空の蒼さ、ハイビスカスの紅、もう南国です"}]
 }
 ,
 {
@@ -2982,6 +2994,9 @@ window.CANDS = [
  "sources": [
   "tk-makishi"
  ]
+,
+ "ratings": [{"count": 1571, "score": 4.1, "src": "じゃらん"}],
+ "voices": [{"src": "jalan-makishi-rvw", "text": "1階に入ると海産物がたくさん売っているのでちょっと生臭いですが活気がありカラフルな魚を見るのも楽しいです"}]
 },
 {
  "id": "aozora-sc",
@@ -3811,5 +3826,10 @@ window.CSRC = {
  "jalan-kusasenri-rvw": {"author": "Eri", "title": "渋滞していても見る価値アリ - 草千里ケ浜のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_43422ab2020125365/kuchikomi/0004912082/"},
  "jalan-sunmesse-rvw": {"author": "オオガタペンギン", "title": "会いたかったモアイ像 - サンメッセ日南のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_alikejpB001173231/kuchikomi/0004699720/"},
  "jalan-toimisaki-rvw": {"author": "あんこ", "title": "気持ち良かったです - 都井岬のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_45207ab2050007258/kuchikomi/0005907491/"},
- "jalan-udo-rvw": {"author": "まもる", "title": "散歩しながら絶景を眺めることができる - 鵜戸神宮のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_45204ag2130011678/kuchikomi/0005442146/"}
+ "jalan-udo-rvw": {"author": "まもる", "title": "散歩しながら絶景を眺めることができる - 鵜戸神宮のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_45204ag2130011678/kuchikomi/0005442146/"},
+ "jalan-amami-park-rvw": {"author": "nekoneko", "title": "時間を忘れて楽しめました - 鹿児島県奄美パークのクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_46222ae3342045336/kuchikomi/0005839853/"},
+ "jalan-ayamaru-rank": {"author": "rose♪", "title": "奄美大島の自然景観・絶景ランキング - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/ckg_100004/g1_22/"},
+ "jalan-jomon-rvw": {"author": "るこ", "title": "縄文杉のクチコミ一覧 - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_46503ac2100008241/kuchikomi/"},
+ "jalan-makishi-rvw": {"author": "マカプウちゃん", "title": "市場だけどビルにある - 第一牧志公設市場のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/gourmet/grm_guide000000161037/kuchikomi/0005838592/"},
+ "jalan-tamatorizaki-rvw": {"author": "やまんぐ", "title": "景色サイコー - 玉取崎展望台のクチコミ - じゃらんnet", "type": "web", "url": "https://www.jalan.net/kankou/spt_47207ad3350046216/kuchikomi/0005040441/"}
 };
