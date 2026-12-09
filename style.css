@@ -1184,3 +1184,11 @@ body.sw-peek #sw { z-index: 55; }
 .empty-go { border: 1.5px dashed rgba(30,43,74,.3); border-radius: 14px; padding: 18px 14px; text-align: center; }
 .empty-go p { color: var(--mute); font-size: 13px; font-weight: 700; margin-bottom: 10px; }
 .empty-go button { background: var(--ink); color: #fff; border: none; border-radius: 999px; padding: 9px 18px; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
+
+/* 評価・口コミ（サイト内表示） */
+.rate-row { display: flex; flex-wrap: wrap; gap: 6px; margin: 2px 0 8px; }
+.rate-chip { display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border-radius: 999px; background: var(--gold-bg, #faf3e0); box-shadow: inset 0 0 0 1px var(--line); font-size: 12px; }
+.rate-chip b { color: var(--gold, #b8860b); font-size: 13px; }
+.rate-chip span { color: var(--muted); font-weight: 700; }
+.rv-none { color: var(--muted); font-size: 12.5px; margin: 2px 0 0; }
+.rv-off small { display: none; }

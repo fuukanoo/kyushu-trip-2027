@@ -1716,9 +1716,10 @@ function candBody(c) {
     ${costBlock(c)}
     ${(c.pitfalls || []).length ? `<div class="rv-sec"><div class="rv-ah">${I.alert}<span>注意・落とし穴</span><em>実際の失敗談から</em></div>
       <ul class="rv-voices pit">${c.pitfalls.map((x) => `<li><span>${esc(x.text)}</span>${srcBtn(x.src)}</li>`).join('')}</ul></div>` : ''}
-    ${(c.voices || []).length ? `<div class="rv-sec"><div class="rv-ah">${I.steps}<span>実体験の声</span><em>${c.voices.length}件 · ${exp}件の発信から</em></div>
-      <ul class="rv-voices">${c.voices.map((x) => `<li><span>${esc(x.text)}</span>${srcBtn(x.src)}</li>`).join('')}</ul></div>` : ''}
-    <a class="rv-off" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c.q || c.name)}" target="_blank" rel="noopener"><i>G</i><span>Googleマップで口コミ・写真を見る</span><small>地図・評価・口コミ</small>${I.ext}</a>
+    ${((c.ratings || []).length || (c.voices || []).length) ? `<div class="rv-sec"><div class="rv-ah">${I.steps}<span>評価・口コミ</span><em>${(c.voices || []).length}件の声</em></div>
+      ${(c.ratings || []).length ? `<div class="rate-row">${c.ratings.map((r) => `<span class="rate-chip"><b>★${esc(String(r.score))}</b><span>${esc(r.src)}${r.count ? '（' + esc(String(r.count)) + '件）' : ''}</span></span>`).join('')}</div>` : ''}
+      ${(c.voices || []).length ? `<ul class="rv-voices">${c.voices.map((x) => `<li><span>${esc(x.text)}</span>${srcBtn(x.src)}</li>`).join('')}</ul>` : `<p class="rv-none">口コミ収集中です</p>`}</div>` : ''}
+    <a class="rv-off" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c.q || c.name)}" target="_blank" rel="noopener"><i>G</i><span>Googleマップで開く</span>${I.ext}</a>
     ${c.official ? `<a class="rv-off" href="${esc(c.official)}" target="_blank" rel="noopener"><i>公</i><span>公式サイト</span><small>${esc((() => { try { return new URL(c.official).hostname.replace(/^www\./, ''); } catch (e) { return ''; } })())}</small>${I.ext}</a>` : ''}
     ${srcs.length ? `<div class="rv-sec"><div class="rv-ah">${I.img}<span>出典</span><em>${srcs.length}件 · 横にスワイプ</em></div>
       <div class="sc-strip">${srcs.map((s) => srcCard(s, c)).join('')}</div></div>` : ''}
