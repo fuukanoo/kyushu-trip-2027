@@ -1116,3 +1116,9 @@ body.sw-peek #sw { z-index: 55; }
 .rv-off svg { width: 14px; height: 14px; color: var(--mute); }
 @media (prefers-reduced-motion: reduce) { .cel-seal, .cel-burst i, .cel-w, .swc.back { animation: none !important; } }
 .swc-f b small { font-size: 10px; color: var(--mute); margin-left: 1px; }
+
+.org-b { display: inline-block; font-size: 10px; font-weight: 800; letter-spacing: .04em; padding: 2px 7px; border-radius: 999px; vertical-align: 2px; margin-left: 6px; }
+.org-list { background: #F1E7CB; color: #7A5E14; border: 1px solid #D9C68F; }
+.org-tiktok { background: #22304A; color: #FFFDF6; border: 1px solid #22304A; }
+.org-classic { background: transparent; color: #5A6577; border: 1px solid #B9AE94; }
+.rv-vd .org-b { align-self: flex-start; margin-top: 2px; }
