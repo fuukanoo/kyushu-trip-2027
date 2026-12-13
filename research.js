@@ -3341,6 +3341,58 @@ window.CANDS = [
     "origins": ["list"],
     "verdict": "○",
     "verdictLine": "Googleマップのリストに追加された場所（詳細は確認中）"
+  },
+  {
+    "id": "kuroshio-mangrove-park",
+    "cat": "spot",
+    "city": "奄美",
+    "name": "黒潮の森マングローブパーク",
+    "placeKey": "kuroshio-mangrove-park",
+    "q": "黒潮の森マングローブパーク",
+    "lat": 28.2596215,
+    "lng": 129.4087553,
+    "origins": ["list"],
+    "verdict": "○",
+    "verdictLine": "Googleマップのリストに追加された場所（詳細は確認中）"
+  },
+  {
+    "id": "amami-airport",
+    "cat": "move",
+    "city": "奄美",
+    "name": "奄美空港",
+    "placeKey": "amami-airport",
+    "q": "奄美空港",
+    "lat": 28.4304414,
+    "lng": 129.7113205,
+    "origins": ["list"],
+    "verdict": "○",
+    "verdictLine": "Googleマップのリストに追加された場所（詳細は確認中）"
+  },
+  {
+    "id": "ohama-kaihin-park",
+    "cat": "spot",
+    "city": "奄美",
+    "name": "大浜海浜公園",
+    "placeKey": "ohama-kaihin-park",
+    "q": "大浜海浜公園",
+    "lat": 28.4048555,
+    "lng": 129.4548177,
+    "origins": ["list"],
+    "verdict": "○",
+    "verdictLine": "Googleマップのリストに追加された場所（詳細は確認中）"
+  },
+  {
+    "id": "miyako-zaki",
+    "cat": "spot",
+    "city": "奄美",
+    "name": "宮古崎",
+    "placeKey": "miyako-zaki",
+    "q": "宮古崎",
+    "lat": 28.385313,
+    "lng": 129.3952945,
+    "origins": ["list"],
+    "verdict": "○",
+    "verdictLine": "Googleマップのリストに追加された場所（詳細は確認中）"
   }
 ];
 window.CSRC = {
