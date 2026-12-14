@@ -124,9 +124,22 @@
 <header class="top">
   <a class="back" href="./">← 旅行サイトに戻る</a>
   <h1>特典航空券 空席・マイル</h1>
-  <p class="sub">日程パターンを比較し、下の区間一覧で便をタップすると1人あたりの合計と予算22,000マイルの残りが上に表示されます。</p>
+  <p class="sub">最終決定版（2/27–3/8）を先頭に表示しています。日程パターンを比較し、下の区間一覧で便をタップすると1人あたりの合計と予算22,000マイルの残りが上に表示されます。</p>
 </header>
 
+<section class="final-box" aria-label="最終決定版">
+  <div class="final-title">★ 最終決定版日程（2026-12-14 19:47 本人決定）</div>
+  <p class="final-sched">2/27 羽田→鹿児島 ／ 2/28 鹿児島or宮崎 ／ 3/1 鹿児島or宮崎 ／ 3/2 鹿児島→奄美 ／ 3/3 奄美 ／ 3/4 奄美→与論 ／ 3/5 与論 ／ 3/6 与論→那覇→石垣 ／ 3/7 石垣 ／ 3/8 石垣→羽田</p>
+  <p class="final-warn">⚠ 3/8 石垣→羽田は、普通席が直行・那覇経由とも全便満席で、このままでは帰れません。</p>
+  <p>代替案：①クラスJ那覇経由 6,750マイル＋1,060円・<strong>残り2席</strong>（JTA600＋JL904／JL906）　②3/7または3/9帰着への変更（<strong>未照会</strong>）</p>
+  <p>マイル合計（navi割引・大人1名）：普通席で成立する5区間＝<strong>15,250マイル＋現金1,060円</strong>。クラスJ帰路を足すと<strong>合計22,000マイル＋現金2,120円</strong>（予算22,000マイルちょうど）。</p>
+</section>
+<style>
+.final-box{background:#FFFDF6;border:2px solid #C73E2C;border-radius:16px;padding:14px 16px;margin:0 0 18px;font-size:13.5px;line-height:1.75}
+.final-title{font-size:17px;font-weight:800;color:#C73E2C;margin-bottom:6px}
+.final-sched{font-weight:700}
+.final-warn{color:#C73E2C;font-weight:800;font-size:15px}
+</style>
 <div class="meter" id="meter"></div>
 <section class="patterns-sec" id="patterns"></section>
 
@@ -148,7 +161,7 @@
   ・最終確認: <span id="updated"></span></p>
 </footer>
 
-<script src="flights.js?v=1214d"></script>
+<script src="flights.js?v=1214e"></script>
 <script>
 (function(){
   var F = window.FLIGHTS;
@@ -332,7 +345,7 @@
     if (!F.patterns || !F.patterns.length) { box.innerHTML = ''; return; }
     var html = '<div class="sec-head" style="margin-top:0;"><h2>日程パターン比較</h2>' +
       '<span class="sec-sub">推奨便（未指定は空席あり最安便）で自動集計</span></div>' +
-      '<p class="pat-lead">2026-12-14照会（navi割引・普通席・大人1名：全区間17:46–18:00＋3/2・3/3・3/4鹿児島発各3区間追加）で集計。与論→那覇は3/7・3/8とも空席なしのため、与論に泊まる場合は3/9那覇入り・3/10羽田帰着が前提になります。3/2・3/4鹿児島発はどちらも奄美大島（3,250マイル、昼以降3便）に空席あり・午前3便満席、与論は直行JL3825（11:10-12:45・3,750マイル）に空席あり（パターンJ/K：計15,000マイルで成立）、石垣は空席・便設定なし（旅程表示なし）でした。3/3鹿児島発は奄美大島に空席あり（パターンF：計16,750マイル）、与論は直行満席・空席なし、石垣は便設定なしでした。マイル合計はnavi割引が使える本人1人分の基準で、同行者分は別条件です。</p>';
+      '<p class="pat-lead">★先頭2枚が最終決定版（2/27–3/8）です。3/8石垣→羽田は普通席が直行・那覇経由とも全便満席で不成立、クラスJ那覇経由（残り2席）の場合のみ合計22,000マイル＋現金2,120円で成立します（普通席成立分は15,250マイル＋現金1,060円）。3/7・3/9帰着の代替案は未照会です。以下は旧パターンA〜Mの比較記録です。マイル合計はnavi割引が使える本人1人分の基準で、同行者分は別条件です。</p>';
 
     F.patterns.forEach(function(pat, pIdx){
       var ev = evaluatePattern(pat);

@@ -8,13 +8,39 @@
    - マイル未記載の満席便は miles: null（表示は「—」）。照会済みで便設定なし・旅程表示なしの区間は status: "checked"・flights: []
    - 今回照会していない区間は status: "unchecked"（要再照会） */
 window.FLIGHTS = {
-  updatedAt: "2026-12-14 19:44",
+  updatedAt: "2026-12-14 19:47（最終決定版）",
   budget: 22000,
   people: 2,
   /* 日程パターン比較用データ
      legs の要素: { legId: "区間ID", pick: "推奨便名（省略可・省略時は空席あり最安便）" }
      新しい区間（legs）を追加したら、ここに新パターンを足すだけで比較カードが増える。 */
   patterns: [
+    {
+      id: "FINAL-J",
+      name: "★最終決定版（クラスJ帰路の場合のみ成立・残り2席）",
+      desc: "2/27羽田→鹿児島／2/28・3/1鹿児島or宮崎／3/2鹿児島→奄美／3/3奄美／3/4奄美→与論／3/5与論／3/6与論→那覇→石垣／3/7石垣／3/8石垣→羽田。⚠3/8帰路は普通席が直行・那覇経由とも全便満席で不成立。成立するのはクラスJ（那覇経由・残り2席）を使う場合のみ。普通席成立分15,250マイル＋クラスJ帰路6,750マイル＝合計22,000マイル（現金2,120円）",
+      legs: [
+        { legId: "hnd-koj-0227", pick: "JL651" },
+        { legId: "koj-asj-0302", pick: "JL3731" },
+        { legId: "asj-ron-0304", pick: "JL3861" },
+        { legId: "ron-oka-0306", pick: "NU816" },
+        { legId: "oka-isg-0306", pick: "NU621" },
+        { legId: "isg-hnd-0308", pick: "JTA600＋JL904" }
+      ]
+    },
+    {
+      id: "FINAL-普通席",
+      name: "★最終決定版・普通席（3/8帰路が全便満席で不成立）",
+      desc: "最終決定版の日程を普通席で組んだ場合。2/27〜3/6の5区間は空席ありで成立（15,250マイル＋現金1,060円）だが、3/8石垣→羽田は普通席が直行・那覇経由とも全便満席のため、このままでは帰れない。代替案：クラスJ那覇経由（残り2席・上のカード）／3/7または3/9帰着への変更（未照会）",
+      legs: [
+        { legId: "hnd-koj-0227", pick: "JL651" },
+        { legId: "koj-asj-0302", pick: "JL3731" },
+        { legId: "asj-ron-0304", pick: "JL3861" },
+        { legId: "ron-oka-0306", pick: "NU816" },
+        { legId: "oka-isg-0306", pick: "NU621" },
+        { legId: "isg-hnd-0308", pick: "普通席（全便満席）" }
+      ]
+    },
     {
       id: "A",
       name: "パターンA：屋久島入り全部入り（与論3泊・3/10帰着）",
@@ -170,7 +196,7 @@ window.FLIGHTS = {
     {
       id: "hnd-koj-0227", kind: "navi", status: "checked",
       date: "2027-02-27", dow: "土", from: "羽田", fromCode: "HND", to: "鹿児島", toCode: "KOJ",
-      note: "2026-12-14 17:46–18:00照会（navi割引）。JL651・JL653・JL655に空席あり。",
+      note: "2026-12-14最終決定版照会（navi割引・普通席・大人1名）。JL651・JL653・JL655に空席あり（4,250マイル＋580円）。",
       flights: [
         { no: "JL651", dep: "16:25", arr: "18:20", miles: 4250, cash: 580, seats: "あり" },
         { no: "JL653", dep: "18:25", arr: "20:20", miles: 4250, cash: 580, seats: "あり" },
@@ -392,9 +418,9 @@ window.FLIGHTS = {
     },
     /* ---- 与論島 → 那覇（2,250マイル＋240円） ---- */
     {
-      id: "ron-oka-0306", kind: "navi", status: "unchecked",
+      id: "ron-oka-0306", kind: "navi", status: "checked",
       date: "2027-03-06", dow: "土", from: "与論島", fromCode: "RNJ", to: "那覇", toCode: "OKA",
-      note: "今回（2026-12-14）は未照会のため、前回（2026-12-09）の値を残しています。要再照会。前回はNU816が残り9席、JL3866は満席でした。",
+      note: "2026-12-14最終決定版照会（navi割引・普通席・大人1名）。NU816 14:25-15:00が残り9席（2,250マイル＋240円）、JL3866は満席。",
       flights: [
         { no: "JL3866", dep: "12:30", arr: "13:10", miles: 2250, cash: 240, seats: "満席" },
         { no: "NU816", dep: "14:25", arr: "15:00", miles: 2250, cash: 240, seats: "残り9席" }
@@ -432,6 +458,36 @@ window.FLIGHTS = {
       note: "2026-12-14 17:46–18:00照会（navi割引）。空席があるのはNU816（14:25発）のみでした。",
       flights: [
         { no: "NU816", dep: "14:25", arr: "15:00", miles: 2250, cash: 240, seats: "あり" }
+      ]
+    },
+    /* ---- 奄美大島 → 与論島 3/4（最終決定版） ---- */
+    {
+      id: "asj-ron-0304", kind: "navi", status: "checked",
+      date: "2027-03-04", dow: "木", from: "奄美大島", fromCode: "ASJ", to: "与論島", toCode: "RNJ",
+      note: "2026-12-14最終決定版照会（navi割引・普通席・大人1名）。JL3861 11:15-12:00が残り9席（2,250マイル）。",
+      flights: [
+        { no: "JL3861", dep: "11:15", arr: "12:00", miles: 2250, cash: 0, seats: "残り9席" }
+      ]
+    },
+    /* ---- 那覇 → 石垣 3/6（最終決定版） ---- */
+    {
+      id: "oka-isg-0306", kind: "navi", status: "checked",
+      date: "2027-03-06", dow: "土", from: "那覇", fromCode: "OKA", to: "石垣", toCode: "ISG",
+      note: "2026-12-14最終決定版照会（navi割引・普通席・大人1名）。3,250マイル＋240円。NU621 17:30発・NU625 18:15発は与論→那覇NU816（15:00着）から乗り継ぎ可（到着時刻は未照会）。NU617 14:50発は到着前に出発するため乗り継ぎ不可。",
+      flights: [
+        { no: "NU621", dep: "", arr: "", miles: 3250, cash: 240, seats: "あり", via: "17:30発・到着時刻未照会" },
+        { no: "NU625", dep: "", arr: "", miles: 3250, cash: 240, seats: "あり", via: "18:15発・到着時刻未照会" }
+      ]
+    },
+    /* ---- 石垣 → 羽田 3/8（最終決定版・普通席全便満席） ---- */
+    {
+      id: "isg-hnd-0308", kind: "navi", status: "checked",
+      date: "2027-03-08", dow: "月", from: "石垣", fromCode: "ISG", to: "羽田", toCode: "HND",
+      note: "⚠2026-12-14最終決定版照会：普通席は直行・那覇経由とも全便満席で不成立。クラスJのみ那覇経由6,750マイル＋1,060円・残り2席（JTA600＋JL904／JTA600＋JL906、時刻未照会）。代替案の3/7・3/9帰着は未照会です。",
+      flights: [
+        { no: "普通席（全便満席）", dep: "", arr: "", miles: null, cash: null, seats: "満席", via: "直行・那覇経由とも" },
+        { no: "JTA600＋JL904", dep: "", arr: "", miles: 6750, cash: 1060, seats: "残り2席", via: "那覇経由・クラスJ" },
+        { no: "JTA600＋JL906", dep: "", arr: "", miles: 6750, cash: 1060, seats: "残り2席", via: "那覇経由・クラスJ" }
       ]
     },
     /* ---- 那覇 → 羽田（4,750マイル） ---- */
