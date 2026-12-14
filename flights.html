@@ -106,6 +106,8 @@
     border:1px solid var(--line); border-radius:99px; padding:5px 12px; cursor:pointer; white-space:nowrap;}
   .pat-apply:hover{background:var(--paper);}
   .pat-apply.active{border-color:var(--verm); color:var(--verm); background:rgba(199,62,44,.06);}
+  .pat-lead{font-size:12.5px; line-height:1.7; color:var(--ink); background:var(--card); border:1px solid var(--line);
+    border-radius:12px; padding:10px 12px; margin:0 0 12px;}
   .navi-notice{background:var(--card); border:1px solid var(--line); border-left:4px solid var(--gold);
     border-radius:12px; padding:12px 14px; margin:0 0 18px; font-size:12.5px; line-height:1.7; color:var(--ink);}
   .navi-notice .ntitle{font-weight:800; color:var(--gold); margin-bottom:4px; font-size:13px;}
@@ -142,12 +144,11 @@
 
 <footer>
   <p>・空席と必要マイルは確認時点の表示です。特典の必要マイルは空席状況で変動します。<br>
-  ・「標準特典（参考）」の区間は標準特典での実測で、JALカードnavi割引はこれより下がります。<br>
   ・JALに公式の空席APIはないため、このページは確認した結果を反映する方式です。最新の状態を見たいときは、チャットで声をかけてください。すぐに再確認して更新します。<br>
   ・最終確認: <span id="updated"></span></p>
 </footer>
 
-<script src="flights.js?v=1214a"></script>
+<script src="flights.js?v=1214b"></script>
 <script>
 (function(){
   var F = window.FLIGHTS;
@@ -180,6 +181,15 @@
     if (h && r) return h + '時間' + r + '分';
     if (h) return h + '時間';
     return r + '分';
+  }
+  function hasTime(f){ return !!(f && f.dep && f.arr); }
+  function timeText(f){
+    if (hasTime(f)) return f.dep + '→' + f.arr;
+    return f.seats === '満席' ? '—' : '時刻未照会';
+  }
+  function cashText(f){
+    if (f.cash === null || f.cash === undefined) return ' ＋現金分未照会';
+    return f.cash ? ' ＋' + fmt(f.cash) + '円' : '';
   }
   function parseSeatNum(seats){
     var m = String(seats || '').match(/残り(\d+)席/);
@@ -221,13 +231,16 @@
     var rows = pat.legs.map(resolveLeg);
     var totalMiles = 0, totalCash = 0;
     var hasFull = false, hasMissing = false, hasStandard = false;
+    var hasUnchecked = false, hasCashUnknown = false;
     var minSeats = null, minSeatsFlight = '';
     var conns = [];
     var hasBadConn = false, hasShortConn = false;
 
     rows.forEach(function(r, idx){
+      if (r.leg && r.leg.status !== 'checked') hasUnchecked = true;
       if (r.status === 'ok') {
         totalMiles += r.flight.miles;
+        if (r.flight.cash === null || r.flight.cash === undefined) hasCashUnknown = true;
         totalCash += (r.flight.cash || 0);
         if (r.leg.kind !== 'navi') hasStandard = true;
         var sn = parseSeatNum(r.flight.seats);
@@ -246,7 +259,7 @@
           if (r.leg.date < prev.leg.date) {
             hasBadConn = true;
             conns[idx] = { kind: 'ng', text: '日付逆転（' + fmtDate(prev.leg.date) + ' → ' + fmtDate(r.leg.date) + '）' };
-          } else if (prev.leg.date === r.leg.date && prev.flight && r.flight) {
+          } else if (prev.leg.date === r.leg.date && prev.flight && r.flight && hasTime(prev.flight) && hasTime(r.flight)) {
             var arrM = toMin(prev.flight.arr), depM = toMin(r.flight.dep);
             if (arrM !== null && depM !== null) {
               var diff = depM - arrM;
@@ -280,7 +293,7 @@
     if (hasFull && hasBadConn) { badgeText = '不成立（満席・乗継不可）'; badgeCls = 'ng'; isNg = true; }
     else if (hasFull) { badgeText = '不成立（満席あり）'; badgeCls = 'ng'; isNg = true; }
     else if (hasBadConn) { badgeText = '不成立（乗継不可）'; badgeCls = 'ng'; isNg = true; }
-    else if (hasMissing) { badgeText = '未確認区間あり'; badgeCls = 'warn'; }
+    else if (hasMissing || hasUnchecked) { badgeText = '未確認区間あり'; badgeCls = 'warn'; }
     else if (hasShortConn) { badgeText = '成立（乗継注意）'; badgeCls = 'warn'; }
 
     return {
@@ -288,6 +301,7 @@
       totalMiles: totalMiles, totalCash: totalCash,
       diffBudget: F.budget - totalMiles,
       hasFull: hasFull, hasMissing: hasMissing, hasStandard: hasStandard,
+      hasUnchecked: hasUnchecked, hasCashUnknown: hasCashUnknown,
       hasBadConn: hasBadConn, hasShortConn: hasShortConn,
       minSeats: minSeats, minSeatsFlight: minSeatsFlight,
       dateRange: dateRange, badgeText: badgeText, badgeCls: badgeCls, isNg: isNg
@@ -306,7 +320,8 @@
     var box = document.getElementById('patterns');
     if (!F.patterns || !F.patterns.length) { box.innerHTML = ''; return; }
     var html = '<div class="sec-head" style="margin-top:0;"><h2>日程パターン比較</h2>' +
-      '<span class="sec-sub">推奨便（未指定は空席あり最安便）で自動集計</span></div>';
+      '<span class="sec-sub">推奨便（未指定は空席あり最安便）で自動集計</span></div>' +
+      '<p class="pat-lead">2026-12-14 17:46–18:00照会（navi割引・普通席・大人1名）で再計算。与論→那覇は3/7・3/8とも空席なしのため、与論に泊まる場合は3/9那覇入り・3/10羽田帰着が前提になります。マイル合計はnavi割引が使える本人1人分の基準で、同行者分は別条件です。</p>';
 
     F.patterns.forEach(function(pat, pIdx){
       var ev = evaluatePattern(pat);
@@ -340,9 +355,9 @@
         '</div>' +
         '<div class="pat-kpi">' +
           '<div><div class="k">1人あたりマイル合計</div><div class="v">' + fmt(ev.totalMiles) + ' <small>マイル' + (ev.hasStandard ? '（参考含む）' : '') + '</small></div>' +
-            '<div class="subv">' + F.people + '人計 ' + fmt(ev.totalMiles * F.people) + ' マイル</div></div>' +
-          '<div><div class="k">1人あたり現金合計</div><div class="v">' + fmt(ev.totalCash) + ' <small>円</small></div>' +
-            '<div class="subv">' + F.people + '人計 ' + fmt(ev.totalCash * F.people) + ' 円</div></div>' +
+            '<div class="subv">同条件で' + F.people + '人分取れた場合（単純' + F.people + '倍）' + fmt(ev.totalMiles * F.people) + ' マイル</div></div>' +
+          '<div><div class="k">1人あたり現金合計</div><div class="v">' + fmt(ev.totalCash) + ' <small>円' + (ev.hasCashUnknown ? '＋未照会分' : '') + '</small></div>' +
+            '<div class="subv">同条件で' + F.people + '人分取れた場合（単純' + F.people + '倍）' + fmt(ev.totalCash * F.people) + ' 円' + (ev.hasCashUnknown ? '＋未照会分' : '') + '</div></div>' +
           '<div><div class="k">予算 ' + fmt(F.budget) + ' マイルとの差</div><div class="v ' + diffCls + '">' + diffText + '</div>' +
             '<div class="subv">' + (incomplete ? '満席・未確認区間を除く' : (ev.diffBudget >= 0 ? '予算内に収まる' : '予算超過')) + '</div></div>' +
         '</div>';
@@ -384,8 +399,8 @@
           '<td class="pdate">' + esc(fmtDate(leg.date, leg.dow)) + '</td>' +
           '<td class="proute">' + routeHtml + '</td>' +
           '<td class="pflight"><span class="fno">' + esc(f.no) + '</span>' +
-            '<span class="ptime">' + esc(f.dep) + '→' + esc(f.arr) + (f.via ? '（' + esc(f.via) + '）' : '') + '</span></td>' +
-          '<td class="pmiles">' + fmt(f.miles) + ' <small>マイル' + (f.cash ? ' ＋' + fmt(f.cash) + '円' : '') + '</small></td>' +
+            '<span class="ptime">' + esc(timeText(f)) + (f.via ? '（' + esc(f.via) + '）' : '') + '</span></td>' +
+          '<td class="pmiles">' + fmt(f.miles) + ' <small>マイル' + esc(cashText(f)) + '</small></td>' +
           '<td class="pseat ' + seatCls + '">' + esc(f.seats) + '</td>' +
         '</tr>';
       });
@@ -433,7 +448,7 @@
       '<div class="bar"><i class="' + (rest < 0 ? 'over' : '') + '" style="width:' + pct + '%"></i></div>' +
       '<div class="row"><span class="note">予算 1人あたり ' + fmt(F.budget) + ' マイル ／ 残り ' + fmt(rest) + ' マイル' +
       (totalLegs ? '（' + chosen + ' / ' + totalLegs + ' 区間を選択中）' : '') + '</span>' +
-      '<span class="note">' + F.people + '人分では ' + fmt(total2) + ' マイル</span></div>';
+      '<span class="note">同条件で' + F.people + '人分取れた場合（単純' + F.people + '倍）' + fmt(total2) + ' マイル</span></div>';
   }
 
   function renderLegs(){
@@ -454,8 +469,8 @@
           var full = f.seats === '満席';
           html += '<tr class="' + (full ? 'frow-full' : 'frow') + (isSel ? ' sel' : '') + '"' + (full ? '' : ' data-leg="' + leg.id + '" data-idx="' + i + '"') + ' style="' + (full ? 'opacity:.45' : '') + '">' +
             '<td class="fno">' + f.no + '</td>' +
-            '<td class="time">' + leg.date.slice(5).replace('-','/') + ' ' + f.dep + ' <span class="arr">→ ' + f.arr + '</span>' + (f.via ? ' <span class="arr">（' + f.via + '）</span>' : '') + '</td>' +
-            '<td class="miles">' + fmt(f.miles) + ' <small>マイル' + (f.cash ? ' ＋' + fmt(f.cash) + '円' : '') + '</small></td>' +
+            '<td class="time">' + leg.date.slice(5).replace('-','/') + ' ' + (hasTime(f) ? f.dep + ' <span class="arr">→ ' + f.arr + '</span>' : '<span class="arr">' + timeText(f) + '</span>') + (f.via ? ' <span class="arr">（' + f.via + '）</span>' : '') + '</td>' +
+            '<td class="miles">' + fmt(f.miles) + ' <small>マイル' + cashText(f) + '</small></td>' +
             '<td class="seats' + (/残り[0-9]/.test(f.seats) ? ' low' : '') + '">' + f.seats + '</td>' +
             '<td class="pick">' + (full ? '' : (isSel ? '選択中' : '選ぶ')) + '</td></tr>';
         });

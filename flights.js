@@ -1,9 +1,13 @@
 /* 特典航空券の空席・マイル データ
-   navi = JALカードnavi割引（ログイン状態で確認した実数）
-   standard = 標準特典での実測（参考表示）
-   空席・必要マイルは確認時点のもの。更新はMuseがJAL公式で再確認して反映する。 */
+   navi = JALカードnavi割引（ログイン状態で確認した実数・普通席・大人1名）
+   空席・必要マイルは確認時点のもの。更新はMuseがJAL公式で再確認して反映する。
+   記入ルール:
+   - 時刻を照会していない便は dep / arr を空文字にする（表示は「時刻未照会」）
+   - 現金分を照会していない便は cash: null（表示は「＋現金分未照会」）。現金分の記載がない区間は cash: 0
+   - 残席数が分からない便は seats: "あり"。空席がない日は seats: "満席" の行を残す
+   - 今回照会していない区間は status: "unchecked"（要再照会） */
 window.FLIGHTS = {
-  updatedAt: "2026-12-09 20:55",
+  updatedAt: "2026-12-14 18:00",
   budget: 22000,
   people: 2,
   /* 日程パターン比較用データ
@@ -12,155 +16,287 @@ window.FLIGHTS = {
   patterns: [
     {
       id: "A",
-      name: "パターンA：本命（与論2泊・那覇1泊）",
-      desc: "鹿児島4泊・奄美1泊・与論2泊・那覇1泊",
+      name: "パターンA：屋久島入り全部入り（与論3泊・3/10帰着）",
+      desc: "鹿児島2泊・屋久島1泊・奄美2泊・与論3泊・那覇1泊（3/10帰着の可否は要判断）",
       legs: [
-        { legId: "hnd-koj", pick: "JL641" },
-        { legId: "koj-asj" },
-        { legId: "asj-ron" },
-        { legId: "ron-oka-38" },
-        { legId: "oka-hnd-39", pick: "JL902" }
+        { legId: "hnd-koj-0301", pick: "JL641" },
+        { legId: "koj-kum-0303", pick: "JL3759" },
+        { legId: "kum-koj-0304", pick: "JL3740" },
+        { legId: "koj-asj-0304", pick: "JL3731" },
+        { legId: "asj-ron-0306" },
+        { legId: "ron-oka-0309", pick: "NU816" },
+        { legId: "oka-hnd-0310", pick: "JL900" }
       ]
     },
     {
       id: "B",
-      name: "パターンB：与論2泊・3/8那覇泊なし帰着検討",
-      desc: "鹿児島4泊・奄美1泊・与論2泊・那覇0泊（同日帰着検討）",
+      name: "パターンB：屋久島なし（与論3泊・3/10帰着）",
+      desc: "鹿児島4泊・奄美1泊・与論3泊・那覇1泊（3/10帰着の可否は要判断）",
       legs: [
-        { legId: "hnd-koj", pick: "JL641" },
-        { legId: "koj-asj" },
-        { legId: "asj-ron" },
-        { legId: "ron-oka-38" },
-        { legId: "oka-hnd" }
+        { legId: "hnd-koj-0301", pick: "JL641" },
+        { legId: "koj-asj-0305", pick: "JL3731" },
+        { legId: "asj-ron-0306" },
+        { legId: "ron-oka-0309", pick: "NU816" },
+        { legId: "oka-hnd-0310", pick: "JL900" }
       ]
     },
     {
       id: "C",
-      name: "パターンC：与論日帰り通過・早帰り",
-      desc: "鹿児島4泊・奄美1泊・与論日帰り・那覇2泊",
+      name: "パターンC：後ろ倒し（与論2泊・3/10帰着）",
+      desc: "鹿児島4泊・奄美1泊・与論2泊・那覇1泊（3/2出発・3/10帰着の可否は要判断）",
       legs: [
-        { legId: "hnd-koj", pick: "JL641" },
-        { legId: "koj-asj" },
-        { legId: "asj-ron" },
-        { legId: "ron-oka" },
-        { legId: "oka-hnd" }
+        { legId: "hnd-koj-0302", pick: "JL641" },
+        { legId: "koj-asj-0306", pick: "JL3731" },
+        { legId: "asj-ron-0307" },
+        { legId: "ron-oka-0309", pick: "NU816" },
+        { legId: "oka-hnd-0310", pick: "JL900" }
+      ]
+    },
+    {
+      id: "D",
+      name: "パターンD：3/9帰着死守（与論日帰り通過・要再照会）",
+      desc: "鹿児島4泊・奄美1泊・与論日帰り（12:00着→14:25発）・那覇3泊",
+      legs: [
+        { legId: "hnd-koj-0301", pick: "JL641" },
+        { legId: "koj-asj-0305", pick: "JL3731" },
+        { legId: "asj-ron-0306" },
+        { legId: "ron-oka-0306", pick: "NU816" },
+        { legId: "oka-hnd-0309", pick: "JL902" }
+      ]
+    },
+    {
+      id: "E",
+      name: "パターンE：旧本命（3/8与論→那覇・不成立）",
+      desc: "鹿児島4泊・奄美1泊・与論2泊・那覇1泊（3/8与論→那覇が空席なしになり不成立）",
+      legs: [
+        { legId: "hnd-koj-0301", pick: "JL641" },
+        { legId: "koj-asj-0305", pick: "JL3731" },
+        { legId: "asj-ron-0306" },
+        { legId: "ron-oka-0308", pick: "NU816" },
+        { legId: "oka-hnd-0309", pick: "JL902" }
       ]
     }
   ],
   legs: [
+    /* ---- 羽田 → 鹿児島（4,250マイル＋580円） ---- */
     {
-      id: "hnd-koj", kind: "navi", status: "checked",
-      date: "2027-03-01", dow: "月", from: "羽田", fromCode: "HND", to: "鹿児島", toCode: "KOJ",
-      note: "navi割引の実測（2026-12-09確認）。日中の4便（JL643/645/647/649）は満席でした。",
+      id: "hnd-koj-0227", kind: "navi", status: "checked",
+      date: "2027-02-27", dow: "土", from: "羽田", fromCode: "HND", to: "鹿児島", toCode: "KOJ",
+      note: "2026-12-14 17:46–18:00照会（navi割引）。JL651・JL653・JL655に空席あり。",
       flights: [
-        { no: "JL641", dep: "06:25", arr: "08:15", miles: 4250, cash: 580, seats: "残り8席" },
         { no: "JL651", dep: "16:25", arr: "18:20", miles: 4250, cash: 580, seats: "あり" },
         { no: "JL653", dep: "18:25", arr: "20:20", miles: 4250, cash: 580, seats: "あり" },
         { no: "JL655", dep: "19:30", arr: "21:25", miles: 4250, cash: 580, seats: "あり" }
       ]
     },
     {
-      id: "koj-asj", kind: "navi", status: "checked",
-      date: "2027-03-05", dow: "金", from: "鹿児島", fromCode: "KOJ", to: "奄美大島", toCode: "ASJ",
-      note: "navi割引の実測（2026-12-09確認）。3/3も同マイルで空席あり。朝の3便とJL3735は満席でした。",
+      id: "hnd-koj-0228", kind: "navi", status: "checked",
+      date: "2027-02-28", dow: "日", from: "羽田", fromCode: "HND", to: "鹿児島", toCode: "KOJ",
+      note: "2026-12-14 17:46–18:00照会（navi割引）。JL641・JL649・JL651・JL655に空席あり。JL649の時刻は未照会です。",
       flights: [
-        { no: "JL3731", dep: "12:30", arr: "13:25", miles: 3250, cash: 0, seats: "残り9席" },
+        { no: "JL641", dep: "06:25", arr: "08:15", miles: 4250, cash: 580, seats: "あり" },
+        { no: "JL649", dep: "", arr: "", miles: 4250, cash: 580, seats: "あり" },
+        { no: "JL651", dep: "16:25", arr: "18:20", miles: 4250, cash: 580, seats: "あり" },
+        { no: "JL655", dep: "19:30", arr: "21:25", miles: 4250, cash: 580, seats: "あり" }
+      ]
+    },
+    {
+      id: "hnd-koj-0301", kind: "navi", status: "checked",
+      date: "2027-03-01", dow: "月", from: "羽田", fromCode: "HND", to: "鹿児島", toCode: "KOJ",
+      note: "2026-12-14 17:46–18:00照会（navi割引）。JL641・JL651・JL653・JL655に空席あり。",
+      flights: [
+        { no: "JL641", dep: "06:25", arr: "08:15", miles: 4250, cash: 580, seats: "あり" },
+        { no: "JL651", dep: "16:25", arr: "18:20", miles: 4250, cash: 580, seats: "あり" },
+        { no: "JL653", dep: "18:25", arr: "20:20", miles: 4250, cash: 580, seats: "あり" },
+        { no: "JL655", dep: "19:30", arr: "21:25", miles: 4250, cash: 580, seats: "あり" }
+      ]
+    },
+    {
+      id: "hnd-koj-0302", kind: "navi", status: "checked",
+      date: "2027-03-02", dow: "火", from: "羽田", fromCode: "HND", to: "鹿児島", toCode: "KOJ",
+      note: "2026-12-14 17:46–18:00照会（navi割引）。JL641・JL649・JL651・JL653・JL655に空席あり。JL649の時刻は未照会です。",
+      flights: [
+        { no: "JL641", dep: "06:25", arr: "08:15", miles: 4250, cash: 580, seats: "あり" },
+        { no: "JL649", dep: "", arr: "", miles: 4250, cash: 580, seats: "あり" },
+        { no: "JL651", dep: "16:25", arr: "18:20", miles: 4250, cash: 580, seats: "あり" },
+        { no: "JL653", dep: "18:25", arr: "20:20", miles: 4250, cash: 580, seats: "あり" },
+        { no: "JL655", dep: "19:30", arr: "21:25", miles: 4250, cash: 580, seats: "あり" }
+      ]
+    },
+    /* ---- 鹿児島 → 屋久島（2,250マイル） ---- */
+    {
+      id: "koj-kum-0302", kind: "navi", status: "checked",
+      date: "2027-03-02", dow: "火", from: "鹿児島", fromCode: "KOJ", to: "屋久島", toCode: "KUM",
+      note: "2026-12-14 17:46–18:00照会（navi割引）。この日は空席なしでした。",
+      flights: [
+        { no: "空席なし", dep: "", arr: "", miles: 2250, cash: 0, seats: "満席" }
+      ]
+    },
+    {
+      id: "koj-kum-0303", kind: "navi", status: "checked",
+      date: "2027-03-03", dow: "水", from: "鹿児島", fromCode: "KOJ", to: "屋久島", toCode: "KUM",
+      note: "2026-12-14 17:46–18:00照会（navi割引）。JL3759に空席あり（残り4席）。JL3759の時刻は未照会です。",
+      flights: [
+        { no: "JL3759", dep: "", arr: "", miles: 2250, cash: 0, seats: "残り4席" }
+      ]
+    },
+    {
+      id: "koj-kum-0304", kind: "navi", status: "checked",
+      date: "2027-03-04", dow: "木", from: "鹿児島", fromCode: "KOJ", to: "屋久島", toCode: "KUM",
+      note: "2026-12-14 17:46–18:00照会（navi割引）。JL3759に空席あり（残り7席）。JL3759の時刻は未照会です。",
+      flights: [
+        { no: "JL3759", dep: "", arr: "", miles: 2250, cash: 0, seats: "残り7席" }
+      ]
+    },
+    /* ---- 屋久島 → 鹿児島（2,250マイル） ---- */
+    {
+      id: "kum-koj-0302", kind: "navi", status: "checked",
+      date: "2027-03-02", dow: "火", from: "屋久島", fromCode: "KUM", to: "鹿児島", toCode: "KOJ",
+      note: "2026-12-14 17:46–18:00照会（navi割引）。この日は満席で空席なしでした。",
+      flights: [
+        { no: "空席なし", dep: "", arr: "", miles: 2250, cash: 0, seats: "満席" }
+      ]
+    },
+    {
+      id: "kum-koj-0303", kind: "navi", status: "checked",
+      date: "2027-03-03", dow: "水", from: "屋久島", fromCode: "KUM", to: "鹿児島", toCode: "KOJ",
+      note: "2026-12-14 17:46–18:00照会（navi割引）。JL3756に空席あり。",
+      flights: [
+        { no: "JL3756", dep: "19:00", arr: "19:35", miles: 2250, cash: 0, seats: "あり" }
+      ]
+    },
+    {
+      id: "kum-koj-0304", kind: "navi", status: "checked",
+      date: "2027-03-04", dow: "木", from: "屋久島", fromCode: "KUM", to: "鹿児島", toCode: "KOJ",
+      note: "2026-12-14 17:46–18:00照会（navi割引）。JL3740・JL3756（残り8席）に空席あり。",
+      flights: [
+        { no: "JL3740", dep: "10:00", arr: "10:35", miles: 2250, cash: 0, seats: "あり" },
+        { no: "JL3756", dep: "19:00", arr: "19:35", miles: 2250, cash: 0, seats: "残り8席" }
+      ]
+    },
+    /* ---- 鹿児島 → 奄美大島（3,250マイル） ---- */
+    {
+      id: "koj-asj-0304", kind: "navi", status: "checked",
+      date: "2027-03-04", dow: "木", from: "鹿児島", fromCode: "KOJ", to: "奄美大島", toCode: "ASJ",
+      note: "2026-12-14 17:46–18:00照会（navi割引）。JL3731・JL3735・JL3737に空席あり。",
+      flights: [
+        { no: "JL3731", dep: "12:30", arr: "13:25", miles: 3250, cash: 0, seats: "あり" },
         { no: "JL3735", dep: "16:55", arr: "17:50", miles: 3250, cash: 0, seats: "あり" },
         { no: "JL3737", dep: "17:10", arr: "18:25", miles: 3250, cash: 0, seats: "あり" }
       ]
     },
     {
-      id: "asj-ron", kind: "navi", status: "checked",
-      date: "2027-03-06", dow: "土", from: "奄美大島", fromCode: "ASJ", to: "与論島", toCode: "RNJ",
-      note: "3/6・3/7とも空席あり（2026-12-09確認）。3/5は満席で、鹿児島経由も同日は移動不可でした。1日1便のみ。",
+      id: "koj-asj-0305", kind: "navi", status: "checked",
+      date: "2027-03-05", dow: "金", from: "鹿児島", fromCode: "KOJ", to: "奄美大島", toCode: "ASJ",
+      note: "2026-12-14 17:46–18:00照会（navi割引）。JL3731・JL3737に空席あり。",
       flights: [
-        { no: "JL3861", dep: "11:15", arr: "12:00", miles: 2250, cash: 0, seats: "残り9席" }
+        { no: "JL3731", dep: "12:30", arr: "13:25", miles: 3250, cash: 0, seats: "あり" },
+        { no: "JL3737", dep: "17:10", arr: "18:25", miles: 3250, cash: 0, seats: "あり" }
       ]
     },
     {
-      id: "ron-oka", kind: "navi", status: "checked",
-      date: "2027-03-06", dow: "土", from: "与論島", fromCode: "RNJ", to: "那覇", toCode: "OKA",
-      note: "navi割引の実測（2026-12-09確認）。日付は仮。JL3866（12:30発）は満席でした。",
+      id: "koj-asj-0306", kind: "navi", status: "checked",
+      date: "2027-03-06", dow: "土", from: "鹿児島", fromCode: "KOJ", to: "奄美大島", toCode: "ASJ",
+      note: "2026-12-14 17:46–18:00照会（navi割引）。JL3721・JL3731・JL3737に空席あり。JL3721の時刻は未照会です。",
       flights: [
+        { no: "JL3721", dep: "", arr: "", miles: 3250, cash: 0, seats: "あり" },
+        { no: "JL3731", dep: "12:30", arr: "13:25", miles: 3250, cash: 0, seats: "あり" },
+        { no: "JL3737", dep: "17:10", arr: "18:25", miles: 3250, cash: 0, seats: "あり" }
+      ]
+    },
+    /* ---- 奄美大島 → 与論島（2,250マイル・1日1便） ---- */
+    {
+      id: "asj-ron-0305", kind: "navi", status: "checked",
+      date: "2027-03-05", dow: "金", from: "奄美大島", fromCode: "ASJ", to: "与論島", toCode: "RNJ",
+      note: "2026-12-14 17:46–18:00照会（navi割引）。この日のJL3861は満席でした。",
+      flights: [
+        { no: "JL3861", dep: "11:15", arr: "12:00", miles: 2250, cash: 0, seats: "満席" }
+      ]
+    },
+    {
+      id: "asj-ron-0306", kind: "navi", status: "checked",
+      date: "2027-03-06", dow: "土", from: "奄美大島", fromCode: "ASJ", to: "与論島", toCode: "RNJ",
+      note: "2026-12-14 17:46–18:00照会（navi割引）。JL3861（11:15発）に空席あり。",
+      flights: [
+        { no: "JL3861", dep: "11:15", arr: "12:00", miles: 2250, cash: 0, seats: "あり" }
+      ]
+    },
+    {
+      id: "asj-ron-0307", kind: "navi", status: "checked",
+      date: "2027-03-07", dow: "日", from: "奄美大島", fromCode: "ASJ", to: "与論島", toCode: "RNJ",
+      note: "2026-12-14 17:46–18:00照会（navi割引）。JL3861（11:15発）に空席あり。",
+      flights: [
+        { no: "JL3861", dep: "11:15", arr: "12:00", miles: 2250, cash: 0, seats: "あり" }
+      ]
+    },
+    /* ---- 与論島 → 那覇（2,250マイル＋240円） ---- */
+    {
+      id: "ron-oka-0306", kind: "navi", status: "unchecked",
+      date: "2027-03-06", dow: "土", from: "与論島", fromCode: "RNJ", to: "那覇", toCode: "OKA",
+      note: "今回（2026-12-14）は未照会のため、前回（2026-12-09）の値を残しています。要再照会。前回はNU816が残り9席、JL3866は満席でした。",
+      flights: [
+        { no: "JL3866", dep: "12:30", arr: "13:10", miles: 2250, cash: 240, seats: "満席" },
         { no: "NU816", dep: "14:25", arr: "15:00", miles: 2250, cash: 240, seats: "残り9席" }
       ]
     },
     {
-      id: "ron-oka-37", kind: "navi", status: "checked",
+      id: "ron-oka-0307", kind: "navi", status: "checked",
       date: "2027-03-07", dow: "日", from: "与論島", fromCode: "RNJ", to: "那覇", toCode: "OKA",
-      note: "3/7は全便満席でした（2026-12-09確認）。与論の滞在は3/8発に延ばす案が本命です（下の区間）。",
+      note: "2026-12-14 17:46–18:00照会（navi割引）。この日は空席なしでした。",
       flights: [
         { no: "JL3866", dep: "12:30", arr: "13:10", miles: 2250, cash: 240, seats: "満席" },
         { no: "NU816", dep: "14:25", arr: "15:00", miles: 2250, cash: 240, seats: "満席" }
       ]
     },
     {
-      id: "ron-oka-38", kind: "navi", status: "checked",
+      id: "ron-oka-0308", kind: "navi", status: "checked",
       date: "2027-03-08", dow: "月", from: "与論島", fromCode: "RNJ", to: "那覇", toCode: "OKA",
-      note: "本命の日。NU816に空席あり（残り3席、2026-12-09確認）。与論に2泊できる組み立てです。",
+      note: "2026-12-14 17:46–18:00照会（navi割引）。この日は空席なしでした（前回12/9はNU816に空席あり）。",
       flights: [
         { no: "JL3866", dep: "12:30", arr: "13:10", miles: 2250, cash: 240, seats: "満席" },
-        { no: "NU816", dep: "14:25", arr: "15:00", miles: 2250, cash: 240, seats: "残り3席" }
+        { no: "NU816", dep: "14:25", arr: "15:00", miles: 2250, cash: 240, seats: "満席" }
       ]
     },
     {
-      id: "oka-hnd", kind: "navi", status: "checked",
+      id: "ron-oka-0309", kind: "navi", status: "checked",
+      date: "2027-03-09", dow: "火", from: "与論島", fromCode: "RNJ", to: "那覇", toCode: "OKA",
+      note: "2026-12-14 17:46–18:00照会（navi割引）。空席があるのはNU816（14:25発）のみでした。",
+      flights: [
+        { no: "NU816", dep: "14:25", arr: "15:00", miles: 2250, cash: 240, seats: "あり" }
+      ]
+    },
+    {
+      id: "ron-oka-0310", kind: "navi", status: "checked",
+      date: "2027-03-10", dow: "水", from: "与論島", fromCode: "RNJ", to: "那覇", toCode: "OKA",
+      note: "2026-12-14 17:46–18:00照会（navi割引）。空席があるのはNU816（14:25発）のみでした。",
+      flights: [
+        { no: "NU816", dep: "14:25", arr: "15:00", miles: 2250, cash: 240, seats: "あり" }
+      ]
+    },
+    /* ---- 那覇 → 羽田（4,750マイル） ---- */
+    {
+      id: "oka-hnd-0308", kind: "navi", status: "checked",
       date: "2027-03-08", dow: "月", from: "那覇", fromCode: "OKA", to: "羽田", toCode: "HND",
-      note: "3/8の直行便は普通席が全14便満席でした（2026-12-09確認）。空席があるのは福岡経由のみ。クラスJなら直行JL900（5,750マイル+¥820、残り8席）もありました。帰着を3/9にする案も含めて要調整。",
+      note: "2026-12-14 17:46–18:00照会（navi割引）。直行便は満席で、空席があるのは福岡経由のみでした。今回確認できたのはここまでで、下の便名・時刻・現金分1,040円は前回（2026-12-09）の確認値です。",
       flights: [
         { no: "NU50＋JL306", dep: "07:10", arr: "11:35", miles: 4750, cash: 1040, seats: "あり", via: "福岡経由" }
       ]
     },
     {
-      id: "oka-hnd-39", kind: "navi", status: "checked",
+      id: "oka-hnd-0309", kind: "navi", status: "checked",
       date: "2027-03-09", dow: "火", from: "那覇", fromCode: "OKA", to: "羽田", toCode: "HND",
-      note: "帰着リミットの日。直行はJL902のみ空席あり（残り2席）。福岡経由も選べます（2026-12-09確認）。",
+      note: "2026-12-14 17:46–18:00照会（navi割引）。JL902（10:20発）に空席あり。現金分820円は前回（2026-12-09）の確認値です。",
       flights: [
-        { no: "JL902", dep: "10:20", arr: "12:35", miles: 4750, cash: 820, seats: "残り2席" },
-        { no: "NU50＋JL308", dep: "07:10", arr: "11:35", miles: 4750, cash: 1040, seats: "残り9席", via: "福岡経由" },
-        { no: "NU60＋JL388", dep: "18:20", arr: "22:25", miles: 4750, cash: 1040, seats: "残り9席", via: "福岡経由" }
+        { no: "JL902", dep: "10:20", arr: "12:35", miles: 4750, cash: 820, seats: "あり" }
       ]
     },
     {
-      id: "hnd-kmj", kind: "standard", status: "checked",
-      date: "2027-03-01", dow: "月", from: "羽田", fromCode: "HND", to: "熊本", toCode: "KMJ",
-      note: "標準特典での実測（2026-12-09確認）。navi割引はこれより下がります。旧プランAの入国区間。",
+      id: "oka-hnd-0310", kind: "navi", status: "checked",
+      date: "2027-03-10", dow: "水", from: "那覇", fromCode: "OKA", to: "羽田", toCode: "HND",
+      note: "2026-12-14 17:46–18:00照会（navi割引）。JL900・JL906に空席あり。2便とも時刻と現金分は未照会です。",
       flights: [
-        { no: "JL623", dep: "06:30", arr: "08:20", miles: 8500, cash: 900, seats: "あり" },
-        { no: "JL625", dep: "08:05", arr: "09:55", miles: 10000, cash: 900, seats: "あり" },
-        { no: "JL627", dep: "10:00", arr: "11:50", miles: 14000, cash: 900, seats: "残り2席" },
-        { no: "JL629", dep: "11:20", arr: "13:15", miles: 9300, cash: 900, seats: "あり" },
-        { no: "JL631", dep: "12:55", arr: "14:45", miles: 8500, cash: 900, seats: "あり" },
-        { no: "JL633", dep: "15:05", arr: "16:55", miles: 9300, cash: 900, seats: "あり" },
-        { no: "JL637", dep: "17:35", arr: "19:30", miles: 9300, cash: 900, seats: "残り5席" },
-        { no: "JL639", dep: "18:55", arr: "20:45", miles: 8900, cash: 900, seats: "あり" }
-      ]
-    },
-    {
-      id: "yak-koj", kind: "standard", status: "checked",
-      date: "2027-03-08", dow: "月", from: "屋久島", fromCode: "KUM", to: "鹿児島", toCode: "KOJ",
-      note: "標準特典での実測（2026-12-09確認）。JAC運航。",
-      flights: [
-        { no: "JL3740", dep: "10:00", arr: "10:35", miles: 14500, cash: 0, seats: "あり" },
-        { no: "JL3744", dep: "11:45", arr: "12:20", miles: 14500, cash: 0, seats: "あり" },
-        { no: "JL3746", dep: "13:45", arr: "14:20", miles: 14500, cash: 0, seats: "あり" },
-        { no: "JL3752", dep: "16:30", arr: "17:10", miles: 14500, cash: 0, seats: "あり" },
-        { no: "JL3756", dep: "19:00", arr: "19:35", miles: 8300, cash: 0, seats: "残り3席" }
-      ]
-    },
-    {
-      id: "koj-hnd", kind: "standard", status: "checked",
-      date: "2027-03-09", dow: "火", from: "鹿児島", fromCode: "KOJ", to: "羽田", toCode: "HND",
-      note: "標準特典での実測（2026-12-09確認）。帰着リミットの日の全便。",
-      flights: [
-        { no: "JL640", dep: "07:35", arr: "09:15", miles: 8500, cash: 580, seats: "あり" },
-        { no: "JL642", dep: "09:00", arr: "10:35", miles: 8500, cash: 580, seats: "あり" },
-        { no: "JL644", dep: "11:00", arr: "12:35", miles: 8500, cash: 580, seats: "あり" },
-        { no: "JL646", dep: "12:45", arr: "14:20", miles: 8800, cash: 580, seats: "あり" },
-        { no: "JL648", dep: "14:20", arr: "16:00", miles: 8800, cash: 580, seats: "あり" },
-        { no: "JL650", dep: "17:00", arr: "18:45", miles: 13100, cash: 580, seats: "あり" },
-        { no: "JL652", dep: "19:05", arr: "20:40", miles: 13100, cash: 580, seats: "あり" },
-        { no: "JL654", dep: "21:00", arr: "22:40", miles: 8800, cash: 580, seats: "あり" }
+        { no: "JL900", dep: "", arr: "", miles: 4750, cash: null, seats: "あり" },
+        { no: "JL906", dep: "", arr: "", miles: 4750, cash: null, seats: "あり" }
       ]
     }
   ]
