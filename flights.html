@@ -128,7 +128,7 @@
 </header>
 
 <section class="final-box" aria-label="最終決定版">
-  <div class="final-title">★ 最終決定版日程（2026-12-14 19:47 本人決定）</div>
+  <div class="final-title">★ パターンZ（最終決定版）日程（2026-12-14 本人決定）</div>
   <p class="final-sched">2/27 羽田→鹿児島 ／ 2/28 鹿児島or宮崎 ／ 3/1 鹿児島or宮崎 ／ 3/2 鹿児島→奄美 ／ 3/3 奄美 ／ 3/4 奄美→与論 ／ 3/5 与論 ／ 3/6 与論→那覇→石垣 ／ 3/7 石垣 ／ 3/8 石垣→羽田</p>
   <p class="final-warn">⚠ 3/8 石垣→羽田は、普通席が直行・那覇経由とも全便満席で、このままでは帰れません。</p>
   <p>代替案：①クラスJ那覇経由 6,750マイル＋1,060円・<strong>残り2席</strong>（JTA600＋JL904／JL906）　②3/7または3/9帰着への変更（<strong>未照会</strong>）</p>
@@ -161,7 +161,7 @@
   ・最終確認: <span id="updated"></span></p>
 </footer>
 
-<script src="flights.js?v=1214e"></script>
+<script src="flights.js?v=1214f"></script>
 <script>
 (function(){
   var F = window.FLIGHTS;
@@ -345,7 +345,7 @@
     if (!F.patterns || !F.patterns.length) { box.innerHTML = ''; return; }
     var html = '<div class="sec-head" style="margin-top:0;"><h2>日程パターン比較</h2>' +
       '<span class="sec-sub">推奨便（未指定は空席あり最安便）で自動集計</span></div>' +
-      '<p class="pat-lead">★先頭2枚が最終決定版（2/27–3/8）です。3/8石垣→羽田は普通席が直行・那覇経由とも全便満席で不成立、クラスJ那覇経由（残り2席）の場合のみ合計22,000マイル＋現金2,120円で成立します（普通席成立分は15,250マイル＋現金1,060円）。3/7・3/9帰着の代替案は未照会です。以下は旧パターンA〜Mの比較記録です。マイル合計はnavi割引が使える本人1人分の基準で、同行者分は別条件です。</p>';
+      '<p class="pat-lead">★先頭2枚がパターンZ（最終決定版・2/27–3/8）です。3/8石垣→羽田は普通席が直行・那覇経由とも全便満席で不成立、クラスJ那覇経由（残り2席）の場合のみ合計22,000マイル＋現金2,120円で成立します（普通席成立分は15,250マイル＋現金1,060円）。3/7・3/9帰着の代替案は未照会です。以下は旧パターンA〜Mの比較記録です。マイル合計はnavi割引が使える本人1人分の基準で、同行者分は別条件です。</p>';
 
     F.patterns.forEach(function(pat, pIdx){
       var ev = evaluatePattern(pat);
