@@ -148,7 +148,7 @@
   ・最終確認: <span id="updated"></span></p>
 </footer>
 
-<script src="flights.js?v=1214b"></script>
+<script src="flights.js?v=1214c"></script>
 <script>
 (function(){
   var F = window.FLIGHTS;
@@ -191,6 +191,10 @@
     if (f.cash === null || f.cash === undefined) return ' ＋現金分未照会';
     return f.cash ? ' ＋' + fmt(f.cash) + '円' : '';
   }
+  function milesHtml(f){
+    if (f.miles === null || f.miles === undefined) return '—';
+    return fmt(f.miles) + ' <small>マイル' + esc(cashText(f)) + '</small>';
+  }
   function parseSeatNum(seats){
     var m = String(seats || '').match(/残り(\d+)席/);
     return m ? (+m[1]) : null;
@@ -200,6 +204,9 @@
     var leg = legMap[item.legId];
     if (!leg) return { legId: item.legId, leg: null, status: 'missing', flight: null, idx: -1 };
     if (!leg.flights || !leg.flights.length) {
+      if (leg.status === 'checked') {
+        return { legId: item.legId, leg: leg, status: 'noservice', flight: null, idx: -1 };
+      }
       return { legId: item.legId, leg: leg, status: 'unconfirmed', flight: null, idx: -1 };
     }
     if (item.pick) {
@@ -230,7 +237,7 @@
   function evaluatePattern(pat){
     var rows = pat.legs.map(resolveLeg);
     var totalMiles = 0, totalCash = 0;
-    var hasFull = false, hasMissing = false, hasStandard = false;
+    var hasFull = false, hasNoService = false, hasMissing = false, hasStandard = false;
     var hasUnchecked = false, hasCashUnknown = false;
     var minSeats = null, minSeatsFlight = '';
     var conns = [];
@@ -249,6 +256,8 @@
         }
       } else if (r.status === 'full') {
         hasFull = true;
+      } else if (r.status === 'noservice') {
+        hasNoService = true;
       } else {
         hasMissing = true;
       }
@@ -286,11 +295,13 @@
       var first = validLegs[0].leg, last = validLegs[validLegs.length - 1].leg;
       var nights = Math.round((parseUtc(last.date) - parseUtc(first.date)) / 86400000);
       dateRange = fmtDate(first.date, first.dow) + ' 〜 ' + fmtDate(last.date, last.dow) +
-        (nights >= 0 ? '（' + nights + '泊' + (nights + 1) + '日）' : '');
+        (nights >= 0 ? (last.toCode === 'HND' ? '（' + nights + '泊' + (nights + 1) + '日）' : '（以降未設定）') : '');
     }
 
     var badgeText = '成立', badgeCls = 'ok', isNg = false;
-    if (hasFull && hasBadConn) { badgeText = '不成立（満席・乗継不可）'; badgeCls = 'ng'; isNg = true; }
+    if ((hasFull || hasNoService) && hasBadConn) { badgeText = '不成立（空席/便なし・乗継不可）'; badgeCls = 'ng'; isNg = true; }
+    else if (hasFull && hasNoService) { badgeText = '不成立（満席・便設定なし）'; badgeCls = 'ng'; isNg = true; }
+    else if (hasNoService) { badgeText = '不成立（便設定なし）'; badgeCls = 'ng'; isNg = true; }
     else if (hasFull) { badgeText = '不成立（満席あり）'; badgeCls = 'ng'; isNg = true; }
     else if (hasBadConn) { badgeText = '不成立（乗継不可）'; badgeCls = 'ng'; isNg = true; }
     else if (hasMissing || hasUnchecked) { badgeText = '未確認区間あり'; badgeCls = 'warn'; }
@@ -300,7 +311,7 @@
       pat: pat, rows: rows, conns: conns,
       totalMiles: totalMiles, totalCash: totalCash,
       diffBudget: F.budget - totalMiles,
-      hasFull: hasFull, hasMissing: hasMissing, hasStandard: hasStandard,
+      hasFull: hasFull, hasNoService: hasNoService, hasMissing: hasMissing, hasStandard: hasStandard,
       hasUnchecked: hasUnchecked, hasCashUnknown: hasCashUnknown,
       hasBadConn: hasBadConn, hasShortConn: hasShortConn,
       minSeats: minSeats, minSeatsFlight: minSeatsFlight,
@@ -321,11 +332,11 @@
     if (!F.patterns || !F.patterns.length) { box.innerHTML = ''; return; }
     var html = '<div class="sec-head" style="margin-top:0;"><h2>日程パターン比較</h2>' +
       '<span class="sec-sub">推奨便（未指定は空席あり最安便）で自動集計</span></div>' +
-      '<p class="pat-lead">2026-12-14 17:46–18:00照会（navi割引・普通席・大人1名）で再計算。与論→那覇は3/7・3/8とも空席なしのため、与論に泊まる場合は3/9那覇入り・3/10羽田帰着が前提になります。マイル合計はnavi割引が使える本人1人分の基準で、同行者分は別条件です。</p>';
+      '<p class="pat-lead">2026-12-14照会（navi割引・普通席・大人1名：全区間17:46–18:00＋3/3鹿児島発3区間追加）で集計。与論→那覇は3/7・3/8とも空席なしのため、与論に泊まる場合は3/9那覇入り・3/10羽田帰着が前提になります。3/3鹿児島発は奄美大島（3,250マイル）に空席あり（パターンF：計16,750マイルで成立）、与論は直行JL3825満席・空席なし（経由表示なし）、石垣は空席・便設定なし（旅程表示なし）でした。マイル合計はnavi割引が使える本人1人分の基準で、同行者分は別条件です。</p>';
 
     F.patterns.forEach(function(pat, pIdx){
       var ev = evaluatePattern(pat);
-      var incomplete = ev.hasFull || ev.hasMissing;
+      var incomplete = ev.hasFull || ev.hasNoService || ev.hasMissing;
       var seatBadge = '';
       if (ev.minSeats !== null) {
         var sCls = ev.minSeats < F.people ? 'ng' : (ev.minSeats <= F.people + 1 ? 'warn' : 'ok');
@@ -359,7 +370,7 @@
           '<div><div class="k">1人あたり現金合計</div><div class="v">' + fmt(ev.totalCash) + ' <small>円' + (ev.hasCashUnknown ? '＋未照会分' : '') + '</small></div>' +
             '<div class="subv">同条件で' + F.people + '人分取れた場合（単純' + F.people + '倍）' + fmt(ev.totalCash * F.people) + ' 円' + (ev.hasCashUnknown ? '＋未照会分' : '') + '</div></div>' +
           '<div><div class="k">予算 ' + fmt(F.budget) + ' マイルとの差</div><div class="v ' + diffCls + '">' + diffText + '</div>' +
-            '<div class="subv">' + (incomplete ? '満席・未確認区間を除く' : (ev.diffBudget >= 0 ? '予算内に収まる' : '予算超過')) + '</div></div>' +
+            '<div class="subv">' + (incomplete ? (ev.hasNoService ? '便設定なし・未設定区間を除く' : '満席・未確認区間を除く') : (ev.diffBudget >= 0 ? '予算内に収まる' : '予算超過')) + '</div></div>' +
         '</div>';
 
       html += '<div class="table-wrap"><table class="pat-table"><tr>' +
@@ -383,8 +394,20 @@
             '<td colspan="3" style="color:var(--ink2);">未確認（便データなし）</td></tr>';
           return;
         }
+        if (r.status === 'noservice') {
+          html += '<tr class="row-full"><td class="pdate">' + esc(fmtDate(leg.date, leg.dow)) + '</td>' +
+            '<td class="proute">' + routeHtml + '</td>' +
+            '<td class="pflight">旅程表示なし</td>' +
+            '<td class="pmiles">—</td>' +
+            '<td class="pseat ng">便設定なし</td></tr>';
+          return;
+        }
         if (r.status === 'full') {
-          var fullLabel = r.flight ? (esc(r.flight.no) + '（指定便満席）') : '空席なし';
+          var fullLabel = r.flight
+            ? ('<span class="fno">' + esc(r.flight.no) + '</span>' +
+              (hasTime(r.flight) ? '<span class="ptime">' + esc(timeText(r.flight)) + '</span>' : '') +
+              '（満席）')
+            : '空席なし';
           html += '<tr class="row-full"><td class="pdate">' + esc(fmtDate(leg.date, leg.dow)) + '</td>' +
             '<td class="proute">' + routeHtml + '</td>' +
             '<td class="pflight">' + fullLabel + '</td>' +
@@ -437,7 +460,7 @@
       if (!leg.flights.length) return;
       totalLegs++;
       var idx = sel[leg.id];
-      if (idx != null && leg.flights[idx]) { total1 += leg.flights[idx].miles; chosen++; }
+      if (idx != null && leg.flights[idx] && leg.flights[idx].seats !== '満席' && leg.flights[idx].miles != null) { total1 += leg.flights[idx].miles; chosen++; }
     });
     var total2 = total1 * F.people;
     var rest = F.budget - total1;
@@ -470,11 +493,13 @@
           html += '<tr class="' + (full ? 'frow-full' : 'frow') + (isSel ? ' sel' : '') + '"' + (full ? '' : ' data-leg="' + leg.id + '" data-idx="' + i + '"') + ' style="' + (full ? 'opacity:.45' : '') + '">' +
             '<td class="fno">' + f.no + '</td>' +
             '<td class="time">' + leg.date.slice(5).replace('-','/') + ' ' + (hasTime(f) ? f.dep + ' <span class="arr">→ ' + f.arr + '</span>' : '<span class="arr">' + timeText(f) + '</span>') + (f.via ? ' <span class="arr">（' + f.via + '）</span>' : '') + '</td>' +
-            '<td class="miles">' + fmt(f.miles) + ' <small>マイル' + cashText(f) + '</small></td>' +
+            '<td class="miles">' + milesHtml(f) + '</td>' +
             '<td class="seats' + (/残り[0-9]/.test(f.seats) ? ' low' : '') + '">' + f.seats + '</td>' +
             '<td class="pick">' + (full ? '' : (isSel ? '選択中' : '選ぶ')) + '</td></tr>';
         });
         html += '</table></div>';
+      } else if (leg.status === 'checked') {
+        html += '<div class="empty">空席・便設定なし、旅程表示なし。</div>';
       } else {
         html += '<div class="empty">まだ確認できていません。<a href="https://awd-d.jal.co.jp/" target="_blank" rel="noopener">JAL公式の特典検索</a>で直接見ることもできます。</div>';
       }
