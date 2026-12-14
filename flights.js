@@ -8,7 +8,7 @@
    - マイル未記載の満席便は miles: null（表示は「—」）。照会済みで便設定なし・旅程表示なしの区間は status: "checked"・flights: []
    - 今回照会していない区間は status: "unchecked"（要再照会） */
 window.FLIGHTS = {
-  updatedAt: "2026-12-14 19:31",
+  updatedAt: "2026-12-14 19:44",
   budget: 22000,
   people: 2,
   /* 日程パターン比較用データ
@@ -107,6 +107,61 @@ window.FLIGHTS = {
       legs: [
         { legId: "hnd-koj-0301", pick: "JL641" },
         { legId: "koj-isg-0303" }
+      ]
+    },
+    {
+      id: "I",
+      name: "パターンI：3/2奄美最速前倒し（奄美4泊・与論3泊・3/10帰着）",
+      desc: "鹿児島1泊・奄美4泊・与論3泊・那覇1泊（3/2鹿児島→奄美大島3,250マイルで空席あり。奄美滞在を4泊まで増やせる／3/10帰着の可否は要判断）",
+      legs: [
+        { legId: "hnd-koj-0301", pick: "JL641" },
+        { legId: "koj-asj-0302", pick: "JL3731" },
+        { legId: "asj-ron-0306" },
+        { legId: "ron-oka-0309", pick: "NU816" },
+        { legId: "oka-hnd-0310", pick: "JL900" }
+      ]
+    },
+    {
+      id: "J",
+      name: "パターンJ：3/2鹿児島→与論直行（与論7泊・3/10帰着）",
+      desc: "鹿児島1泊・与論7泊・那覇1泊（3/2直行JL3825・3,750マイルで空席あり。与論→那覇は3/7・3/8満席のため3/9那覇入り前提で、与論滞在が7泊と長くなる／3/10帰着の可否は要判断）",
+      legs: [
+        { legId: "hnd-koj-0301", pick: "JL641" },
+        { legId: "koj-ron-0302", pick: "JL3825" },
+        { legId: "ron-oka-0309", pick: "NU816" },
+        { legId: "oka-hnd-0310", pick: "JL900" }
+      ]
+    },
+    {
+      id: "K",
+      name: "パターンK：3/4鹿児島→与論直行（与論5泊・3/10帰着）",
+      desc: "鹿児島3泊・与論5泊・那覇1泊（3/4直行JL3825・3,750マイルで空席あり。奄美を経由しない分マイルが安い／3/10帰着の可否は要判断）",
+      legs: [
+        { legId: "hnd-koj-0301", pick: "JL641" },
+        { legId: "koj-ron-0304", pick: "JL3825" },
+        { legId: "ron-oka-0309", pick: "NU816" },
+        { legId: "oka-hnd-0310", pick: "JL900" }
+      ]
+    },
+    {
+      id: "L",
+      name: "パターンL：3/4奄美入り・屋久島なし（奄美2泊・与論3泊・3/10帰着）",
+      desc: "鹿児島3泊・奄美2泊・与論3泊・那覇1泊（3/4鹿児島→奄美大島3,250マイルで空席あり。屋久島なしで奄美2泊／3/10帰着の可否は要判断）",
+      legs: [
+        { legId: "hnd-koj-0301", pick: "JL641" },
+        { legId: "koj-asj-0304", pick: "JL3731" },
+        { legId: "asj-ron-0306" },
+        { legId: "ron-oka-0309", pick: "NU816" },
+        { legId: "oka-hnd-0310", pick: "JL900" }
+      ]
+    },
+    {
+      id: "M",
+      name: "パターンM：3/2・3/4鹿児島→石垣（不成立・便設定なし）",
+      desc: "鹿児島から石垣へ飛ぶ案。3/2・3/4とも空席・便設定なし（旅程表示なし）で、3/3も同様だったため不成立（以後の石垣発区間は未照会のため未設定）",
+      legs: [
+        { legId: "hnd-koj-0301", pick: "JL641" },
+        { legId: "koj-isg-0302" }
       ]
     }
   ],
@@ -209,6 +264,19 @@ window.FLIGHTS = {
     },
     /* ---- 鹿児島 → 奄美大島（3,250マイル） ---- */
     {
+      id: "koj-asj-0302", kind: "navi", status: "checked",
+      date: "2027-03-02", dow: "火", from: "鹿児島", fromCode: "KOJ", to: "奄美大島", toCode: "ASJ",
+      note: "2026-12-14照会（2027-03-02／navi割引・普通席・大人1名）。JL3731・JL3735・JL3737に空席あり（3,250マイル）。午前3便（JL3721・JL3727・JL3729）は満席（時刻未照会）。",
+      flights: [
+        { no: "JL3721", dep: "", arr: "", miles: 3250, cash: 0, seats: "満席" },
+        { no: "JL3727", dep: "", arr: "", miles: 3250, cash: 0, seats: "満席" },
+        { no: "JL3729", dep: "", arr: "", miles: 3250, cash: 0, seats: "満席" },
+        { no: "JL3731", dep: "12:30", arr: "13:25", miles: 3250, cash: 0, seats: "あり" },
+        { no: "JL3735", dep: "16:55", arr: "17:50", miles: 3250, cash: 0, seats: "あり" },
+        { no: "JL3737", dep: "17:10", arr: "18:25", miles: 3250, cash: 0, seats: "あり" }
+      ]
+    },
+    {
       id: "koj-asj-0303", kind: "navi", status: "checked",
       date: "2027-03-03", dow: "水", from: "鹿児島", fromCode: "KOJ", to: "奄美大島", toCode: "ASJ",
       note: "2026-12-14照会（2027-03-03／navi割引・普通席・大人1名）。JL3731・JL3735・JL3737に空席あり（3,250マイル）。JL3721・JL3727・JL3729は満席（時刻未照会）。",
@@ -224,8 +292,11 @@ window.FLIGHTS = {
     {
       id: "koj-asj-0304", kind: "navi", status: "checked",
       date: "2027-03-04", dow: "木", from: "鹿児島", fromCode: "KOJ", to: "奄美大島", toCode: "ASJ",
-      note: "2026-12-14 17:46–18:00照会（navi割引）。JL3731・JL3735・JL3737に空席あり。",
+      note: "2026-12-14照会（2027-03-04／navi割引・普通席・大人1名）。JL3731・JL3735・JL3737に空席あり（3,250マイル）。午前3便（JL3721・JL3727・JL3729）は満席（時刻未照会）。",
       flights: [
+        { no: "JL3721", dep: "", arr: "", miles: 3250, cash: 0, seats: "満席" },
+        { no: "JL3727", dep: "", arr: "", miles: 3250, cash: 0, seats: "満席" },
+        { no: "JL3729", dep: "", arr: "", miles: 3250, cash: 0, seats: "満席" },
         { no: "JL3731", dep: "12:30", arr: "13:25", miles: 3250, cash: 0, seats: "あり" },
         { no: "JL3735", dep: "16:55", arr: "17:50", miles: 3250, cash: 0, seats: "あり" },
         { no: "JL3737", dep: "17:10", arr: "18:25", miles: 3250, cash: 0, seats: "あり" }
@@ -250,7 +321,15 @@ window.FLIGHTS = {
         { no: "JL3737", dep: "17:10", arr: "18:25", miles: 3250, cash: 0, seats: "あり" }
       ]
     },
-    /* ---- 鹿児島 → 与論島 ---- */
+    /* ---- 鹿児島 → 与論島（直行3,750マイル） ---- */
+    {
+      id: "koj-ron-0302", kind: "navi", status: "checked",
+      date: "2027-03-02", dow: "火", from: "鹿児島", fromCode: "KOJ", to: "与論島", toCode: "RNJ",
+      note: "2026-12-14照会（2027-03-02／navi割引・普通席・大人1名）。直行JL3825（11:10-12:45）に空席あり（3,750マイル）。",
+      flights: [
+        { no: "JL3825", dep: "11:10", arr: "12:45", miles: 3750, cash: 0, seats: "あり" }
+      ]
+    },
     {
       id: "koj-ron-0303", kind: "navi", status: "checked",
       date: "2027-03-03", dow: "水", from: "鹿児島", fromCode: "KOJ", to: "与論島", toCode: "RNJ",
@@ -259,11 +338,31 @@ window.FLIGHTS = {
         { no: "JL3825", dep: "11:10", arr: "12:45", miles: null, cash: null, seats: "満席" }
       ]
     },
+    {
+      id: "koj-ron-0304", kind: "navi", status: "checked",
+      date: "2027-03-04", dow: "木", from: "鹿児島", fromCode: "KOJ", to: "与論島", toCode: "RNJ",
+      note: "2026-12-14照会（2027-03-04／navi割引・普通席・大人1名）。直行JL3825（11:10-12:45）に空席あり（3,750マイル）。",
+      flights: [
+        { no: "JL3825", dep: "11:10", arr: "12:45", miles: 3750, cash: 0, seats: "あり" }
+      ]
+    },
     /* ---- 鹿児島 → 石垣 ---- */
+    {
+      id: "koj-isg-0302", kind: "navi", status: "checked",
+      date: "2027-03-02", dow: "火", from: "鹿児島", fromCode: "KOJ", to: "石垣", toCode: "ISG",
+      note: "2026-12-14照会（2027-03-02／navi割引・普通席・大人1名）。空席・便設定なし、旅程表示なし。",
+      flights: []
+    },
     {
       id: "koj-isg-0303", kind: "navi", status: "checked",
       date: "2027-03-03", dow: "水", from: "鹿児島", fromCode: "KOJ", to: "石垣", toCode: "ISG",
       note: "2026-12-14照会（2027-03-03／navi割引・普通席・大人1名）。空席・便設定なし、旅程表示なし。",
+      flights: []
+    },
+    {
+      id: "koj-isg-0304", kind: "navi", status: "checked",
+      date: "2027-03-04", dow: "木", from: "鹿児島", fromCode: "KOJ", to: "石垣", toCode: "ISG",
+      note: "2026-12-14照会（2027-03-04／navi割引・普通席・大人1名）。空席・便設定なし、旅程表示なし。",
       flights: []
     },
     /* ---- 奄美大島 → 与論島（2,250マイル・1日1便） ---- */
