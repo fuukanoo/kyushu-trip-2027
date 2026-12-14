@@ -6,6 +6,47 @@ window.FLIGHTS = {
   updatedAt: "2026-12-09 20:55",
   budget: 22000,
   people: 2,
+  /* 日程パターン比較用データ
+     legs の要素: { legId: "区間ID", pick: "推奨便名（省略可・省略時は空席あり最安便）" }
+     新しい区間（legs）を追加したら、ここに新パターンを足すだけで比較カードが増える。 */
+  patterns: [
+    {
+      id: "A",
+      name: "パターンA：本命（与論2泊・那覇1泊）",
+      desc: "鹿児島4泊・奄美1泊・与論2泊・那覇1泊",
+      legs: [
+        { legId: "hnd-koj", pick: "JL641" },
+        { legId: "koj-asj" },
+        { legId: "asj-ron" },
+        { legId: "ron-oka-38" },
+        { legId: "oka-hnd-39", pick: "JL902" }
+      ]
+    },
+    {
+      id: "B",
+      name: "パターンB：与論2泊・3/8那覇泊なし帰着検討",
+      desc: "鹿児島4泊・奄美1泊・与論2泊・那覇0泊（同日帰着検討）",
+      legs: [
+        { legId: "hnd-koj", pick: "JL641" },
+        { legId: "koj-asj" },
+        { legId: "asj-ron" },
+        { legId: "ron-oka-38" },
+        { legId: "oka-hnd" }
+      ]
+    },
+    {
+      id: "C",
+      name: "パターンC：与論日帰り通過・早帰り",
+      desc: "鹿児島4泊・奄美1泊・与論日帰り・那覇2泊",
+      legs: [
+        { legId: "hnd-koj", pick: "JL641" },
+        { legId: "koj-asj" },
+        { legId: "asj-ron" },
+        { legId: "ron-oka" },
+        { legId: "oka-hnd" }
+      ]
+    }
+  ],
   legs: [
     {
       id: "hnd-koj", kind: "navi", status: "checked",

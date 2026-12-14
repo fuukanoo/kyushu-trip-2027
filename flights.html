@@ -56,6 +56,65 @@
   .pick{font-size:11px; font-weight:700; color:var(--verm); white-space:nowrap;}
   .empty{padding:14px 8px; color:var(--ink2); font-size:13px; line-height:1.7;}
   .empty a{color:var(--verm); font-weight:700;}
+  .table-wrap{overflow-x:auto; -webkit-overflow-scrolling:touch; margin:0 -4px; padding:0 4px;}
+  .sec-head{display:flex; align-items:baseline; justify-content:space-between; gap:8px; flex-wrap:wrap; margin:20px 0 10px;}
+  .sec-head h2{font-size:18px; font-weight:800; letter-spacing:.02em;}
+  .sec-head .sec-sub{font-size:12px; color:var(--ink2);}
+  .patterns-sec{margin-bottom:16px;}
+  .pat-card{background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:14px 14px 12px; margin-bottom:14px;}
+  .pat-card.pat-ng{border-color:rgba(199,62,44,.45);}
+  .pat-head{display:flex; justify-content:space-between; align-items:flex-start; gap:8px; flex-wrap:wrap; margin-bottom:6px;}
+  .pat-title{font-size:16px; font-weight:800; line-height:1.35;}
+  .pat-badges{display:flex; gap:6px; flex-wrap:wrap; align-items:center;}
+  .pbadge{font-size:11px; font-weight:800; border-radius:99px; padding:2px 9px; border:1px solid; white-space:nowrap;}
+  .pbadge.ok{color:var(--teal); border-color:var(--teal); background:rgba(43,140,131,.08);}
+  .pbadge.ng{color:var(--verm); border-color:var(--verm); background:rgba(199,62,44,.08);}
+  .pbadge.warn{color:var(--gold); border-color:var(--gold); background:rgba(154,116,32,.09);}
+  .pat-meta{font-size:12.5px; color:var(--ink2); line-height:1.6; margin-bottom:10px; display:flex; flex-wrap:wrap; gap:4px 12px;}
+  .pat-meta strong{color:var(--ink);}
+  .pat-kpi{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px;
+    background:var(--paper); border-radius:12px; padding:10px 12px; margin-bottom:10px;}
+  .pat-kpi .k{font-size:11px; color:var(--ink2); margin-bottom:2px;}
+  .pat-kpi .v{font-size:16px; font-weight:800; line-height:1.25;}
+  .pat-kpi .v small{font-size:11px; font-weight:600; color:var(--ink2);}
+  .pat-kpi .v.over{color:var(--verm);}
+  .pat-kpi .v.good{color:var(--teal);}
+  .pat-kpi .subv{font-size:11px; color:var(--ink2); margin-top:2px;}
+  .pat-table th{white-space:nowrap;}
+  .pat-table td{font-size:13px; padding:7px 6px;}
+  .pat-table .pdate{white-space:nowrap; font-weight:700;}
+  .pat-table .proute{white-space:nowrap; font-weight:700;}
+  .pat-table .proute .code{color:var(--ink2); font-size:11px; font-weight:600;}
+  .pat-table .pflight{white-space:nowrap;}
+  .pat-table .pflight .fno{font-size:13px;}
+  .pat-table .pflight .ptime{color:var(--ink2); font-size:12px; margin-left:4px;}
+  .pat-table .pmiles{white-space:nowrap; font-weight:800;}
+  .pat-table .pmiles small{font-size:11px; color:var(--ink2); font-weight:600;}
+  .pat-table .pseat{white-space:nowrap; font-weight:700;}
+  .pat-table .pseat.ok{color:var(--teal);}
+  .pat-table .pseat.warn{color:var(--gold);}
+  .pat-table .pseat.ng{color:var(--verm);}
+  .pat-table tr.row-full td{color:var(--verm); background:rgba(199,62,44,.05);}
+  .pat-table tr.conn-row td{padding:5px 8px; font-size:12px; font-weight:700; border-bottom:1px solid #EFE7D2;}
+  .pat-table tr.conn-ok td{color:var(--teal); background:rgba(43,140,131,.07);}
+  .pat-table tr.conn-warn td{color:var(--gold); background:rgba(154,116,32,.10);}
+  .pat-table tr.conn-ng td{color:var(--verm); background:rgba(199,62,44,.10);}
+  .pat-foot{display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-top:10px;}
+  .pat-note{font-size:11.5px; color:var(--ink2);}
+  .pat-apply{font:inherit; font-size:12px; font-weight:700; color:var(--ink); background:transparent;
+    border:1px solid var(--line); border-radius:99px; padding:5px 12px; cursor:pointer; white-space:nowrap;}
+  .pat-apply:hover{background:var(--paper);}
+  .pat-apply.active{border-color:var(--verm); color:var(--verm); background:rgba(199,62,44,.06);}
+  .navi-notice{background:var(--card); border:1px solid var(--line); border-left:4px solid var(--gold);
+    border-radius:12px; padding:12px 14px; margin:0 0 18px; font-size:12.5px; line-height:1.7; color:var(--ink);}
+  .navi-notice .ntitle{font-weight:800; color:var(--gold); margin-bottom:4px; font-size:13px;}
+  .navi-notice a{color:var(--verm); font-weight:700;}
+  @media (max-width:560px){
+    .pat-kpi{grid-template-columns:1fr; gap:6px;}
+    .pat-kpi > div{display:flex; justify-content:space-between; align-items:baseline; gap:8px; flex-wrap:wrap;}
+    .pat-kpi .subv{width:100%; text-align:right; margin-top:0;}
+  }
   footer{font-size:12px; color:var(--ink2); line-height:1.8; margin-top:20px;}
 </style>
 </head>
@@ -63,10 +122,22 @@
 <header class="top">
   <a class="back" href="./">← 旅行サイトに戻る</a>
   <h1>特典航空券 空席・マイル</h1>
-  <p class="sub">便をタップで選択。1人あたりの合計と、予算22,000マイルの残りが上に表示されます。</p>
+  <p class="sub">日程パターンを比較し、下の区間一覧で便をタップすると1人あたりの合計と予算22,000マイルの残りが上に表示されます。</p>
 </header>
 
 <div class="meter" id="meter"></div>
+<section class="patterns-sec" id="patterns"></section>
+
+<aside class="navi-notice" aria-label="JALカードnavi割引の適用条件">
+  <div class="ntitle">ご注意：JALカードnavi割引・特典航空券の適用対象</div>
+  <p>JALカードnavi割引はカード名義の会員本人のみが対象で、二親等以内の親族も対象外です。2人ともnavi割引で取るには、それぞれ本人のJALカードnaviと本人のマイルが必要です。標準特典も会員本人・配偶者・二親等以内の親族等に限られます。<br>
+  出典：<a href="https://www.jal.co.jp/jp/en/jalmile/use/jal/domestic-award/navi-discounts/" target="_blank" rel="noopener">JAL公式「JALカード navi 割引」</a></p>
+</aside>
+
+<div class="sec-head">
+  <h2>区間別の空席・マイル一覧</h2>
+  <span class="sec-sub">便をタップして自由に組み合わせ計算できます</span>
+</div>
 <div id="legs"></div>
 
 <footer>
@@ -76,13 +147,274 @@
   ・最終確認: <span id="updated"></span></p>
 </footer>
 
-<script src="flights.js?v=1209d"></script>
+<script src="flights.js?v=1214a"></script>
 <script>
 (function(){
   var F = window.FLIGHTS;
   var sel = {};
   try { sel = JSON.parse(localStorage.getItem('kyushu-flights-sel') || '{}'); } catch(e){ sel = {}; }
   var fmt = function(n){ return n.toLocaleString('ja-JP'); };
+  var esc = function(s){
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  };
+  var legMap = {};
+  F.legs.forEach(function(leg){ legMap[leg.id] = leg; });
+
+  function fmtDate(iso, dow){
+    var d = iso.split('-');
+    return (+d[1]) + '/' + (+d[2]) + (dow ? '（' + dow + '）' : '');
+  }
+  function parseUtc(iso){
+    var d = iso.split('-');
+    return Date.UTC(+d[0], +d[1] - 1, +d[2]);
+  }
+  function toMin(hhmm){
+    var p = String(hhmm || '').split(':');
+    return p.length === 2 ? (+p[0]) * 60 + (+p[1]) : null;
+  }
+  function fmtDur(min){
+    var m = Math.abs(min);
+    var h = Math.floor(m / 60), r = m % 60;
+    if (h && r) return h + '時間' + r + '分';
+    if (h) return h + '時間';
+    return r + '分';
+  }
+  function parseSeatNum(seats){
+    var m = String(seats || '').match(/残り(\d+)席/);
+    return m ? (+m[1]) : null;
+  }
+
+  function resolveLeg(item){
+    var leg = legMap[item.legId];
+    if (!leg) return { legId: item.legId, leg: null, status: 'missing', flight: null, idx: -1 };
+    if (!leg.flights || !leg.flights.length) {
+      return { legId: item.legId, leg: leg, status: 'unconfirmed', flight: null, idx: -1 };
+    }
+    if (item.pick) {
+      var pIdx = -1;
+      for (var i = 0; i < leg.flights.length; i++){
+        if (leg.flights[i].no === item.pick){ pIdx = i; break; }
+      }
+      if (pIdx >= 0) {
+        var pf = leg.flights[pIdx];
+        if (pf.seats === '満席') {
+          return { legId: item.legId, leg: leg, status: 'full', flight: pf, idx: pIdx, picked: true };
+        }
+        return { legId: item.legId, leg: leg, status: 'ok', flight: pf, idx: pIdx, picked: true };
+      }
+    }
+    var bestIdx = -1, best = null;
+    for (var j = 0; j < leg.flights.length; j++){
+      var f = leg.flights[j];
+      if (f.seats === '満席') continue;
+      if (!best || f.miles < best.miles || (f.miles === best.miles && (f.cash || 0) < (best.cash || 0))) {
+        best = f; bestIdx = j;
+      }
+    }
+    if (!best) return { legId: item.legId, leg: leg, status: 'full', flight: null, idx: -1 };
+    return { legId: item.legId, leg: leg, status: 'ok', flight: best, idx: bestIdx, picked: false };
+  }
+
+  function evaluatePattern(pat){
+    var rows = pat.legs.map(resolveLeg);
+    var totalMiles = 0, totalCash = 0;
+    var hasFull = false, hasMissing = false, hasStandard = false;
+    var minSeats = null, minSeatsFlight = '';
+    var conns = [];
+    var hasBadConn = false, hasShortConn = false;
+
+    rows.forEach(function(r, idx){
+      if (r.status === 'ok') {
+        totalMiles += r.flight.miles;
+        totalCash += (r.flight.cash || 0);
+        if (r.leg.kind !== 'navi') hasStandard = true;
+        var sn = parseSeatNum(r.flight.seats);
+        if (sn !== null && (minSeats === null || sn < minSeats)) {
+          minSeats = sn; minSeatsFlight = r.flight.no;
+        }
+      } else if (r.status === 'full') {
+        hasFull = true;
+      } else {
+        hasMissing = true;
+      }
+
+      if (idx > 0) {
+        var prev = rows[idx - 1];
+        if (prev.leg && r.leg) {
+          if (r.leg.date < prev.leg.date) {
+            hasBadConn = true;
+            conns[idx] = { kind: 'ng', text: '日付逆転（' + fmtDate(prev.leg.date) + ' → ' + fmtDate(r.leg.date) + '）' };
+          } else if (prev.leg.date === r.leg.date && prev.flight && r.flight) {
+            var arrM = toMin(prev.flight.arr), depM = toMin(r.flight.dep);
+            if (arrM !== null && depM !== null) {
+              var diff = depM - arrM;
+              var place = prev.leg.to === r.leg.from ? prev.leg.to : (prev.leg.to + '→' + r.leg.from);
+              var base = fmtDate(r.leg.date) + ' ' + place + '（' + prev.flight.arr + '着 → ' + r.flight.dep + '発）';
+              if (diff < 0) {
+                hasBadConn = true;
+                conns[idx] = { kind: 'ng', text: '同日乗継不可：' + base + ' ／ 出発が到着より' + fmtDur(diff) + '前' };
+              } else if (diff < 60) {
+                hasShortConn = true;
+                conns[idx] = { kind: 'warn', text: '同日乗継注意：' + base + ' ／ 乗継 ' + fmtDur(diff) + '（60分未満）' };
+              } else {
+                conns[idx] = { kind: 'ok', text: '同日乗継：' + base + ' ／ 乗継 ' + fmtDur(diff) };
+              }
+            }
+          }
+        }
+      }
+    });
+
+    var validLegs = rows.filter(function(r){ return r.leg; });
+    var dateRange = '';
+    if (validLegs.length) {
+      var first = validLegs[0].leg, last = validLegs[validLegs.length - 1].leg;
+      var nights = Math.round((parseUtc(last.date) - parseUtc(first.date)) / 86400000);
+      dateRange = fmtDate(first.date, first.dow) + ' 〜 ' + fmtDate(last.date, last.dow) +
+        (nights >= 0 ? '（' + nights + '泊' + (nights + 1) + '日）' : '');
+    }
+
+    var badgeText = '成立', badgeCls = 'ok', isNg = false;
+    if (hasFull && hasBadConn) { badgeText = '不成立（満席・乗継不可）'; badgeCls = 'ng'; isNg = true; }
+    else if (hasFull) { badgeText = '不成立（満席あり）'; badgeCls = 'ng'; isNg = true; }
+    else if (hasBadConn) { badgeText = '不成立（乗継不可）'; badgeCls = 'ng'; isNg = true; }
+    else if (hasMissing) { badgeText = '未確認区間あり'; badgeCls = 'warn'; }
+    else if (hasShortConn) { badgeText = '成立（乗継注意）'; badgeCls = 'warn'; }
+
+    return {
+      pat: pat, rows: rows, conns: conns,
+      totalMiles: totalMiles, totalCash: totalCash,
+      diffBudget: F.budget - totalMiles,
+      hasFull: hasFull, hasMissing: hasMissing, hasStandard: hasStandard,
+      hasBadConn: hasBadConn, hasShortConn: hasShortConn,
+      minSeats: minSeats, minSeatsFlight: minSeatsFlight,
+      dateRange: dateRange, badgeText: badgeText, badgeCls: badgeCls, isNg: isNg
+    };
+  }
+
+  function isPatternSelected(ev){
+    var okRows = ev.rows.filter(function(r){ return r.status === 'ok'; });
+    if (!okRows.length) return false;
+    var selKeys = Object.keys(sel);
+    if (selKeys.length !== okRows.length) return false;
+    return okRows.every(function(r){ return sel[r.legId] === r.idx; });
+  }
+
+  function renderPatterns(){
+    var box = document.getElementById('patterns');
+    if (!F.patterns || !F.patterns.length) { box.innerHTML = ''; return; }
+    var html = '<div class="sec-head" style="margin-top:0;"><h2>日程パターン比較</h2>' +
+      '<span class="sec-sub">推奨便（未指定は空席あり最安便）で自動集計</span></div>';
+
+    F.patterns.forEach(function(pat, pIdx){
+      var ev = evaluatePattern(pat);
+      var incomplete = ev.hasFull || ev.hasMissing;
+      var seatBadge = '';
+      if (ev.minSeats !== null) {
+        var sCls = ev.minSeats < F.people ? 'ng' : (ev.minSeats <= F.people + 1 ? 'warn' : 'ok');
+        var sExtra = ev.minSeats < F.people ? '（' + F.people + '名不可）'
+          : (ev.minSeats === F.people ? '（ちょうど' + F.people + '名分）' : '');
+        seatBadge = '<span class="pbadge ' + sCls + '">最小残席: 残り' + ev.minSeats + '席' + sExtra + '</span>';
+      }
+
+      var diffText = incomplete
+        ? '— <small>（確定区間のみ集計）</small>'
+        : (ev.diffBudget >= 0
+          ? '残り ' + fmt(ev.diffBudget) + ' <small>マイル</small>'
+          : fmt(-ev.diffBudget) + ' <small>マイル超過</small>');
+      var diffCls = incomplete ? '' : (ev.diffBudget < 0 ? 'over' : 'good');
+
+      html += '<article class="pat-card' + (ev.isNg ? ' pat-ng' : '') + '">' +
+        '<div class="pat-head">' +
+          '<div class="pat-title">' + esc(pat.name) + '</div>' +
+          '<div class="pat-badges">' +
+            '<span class="pbadge ' + ev.badgeCls + '">' + esc(ev.badgeText) + '</span>' +
+            seatBadge +
+          '</div>' +
+        '</div>' +
+        '<div class="pat-meta">' +
+          (ev.dateRange ? '<span><strong>日程：</strong>' + esc(ev.dateRange) + '</span>' : '') +
+          '<span><strong>滞在内訳：</strong>' + esc(pat.desc) + '</span>' +
+        '</div>' +
+        '<div class="pat-kpi">' +
+          '<div><div class="k">1人あたりマイル合計</div><div class="v">' + fmt(ev.totalMiles) + ' <small>マイル' + (ev.hasStandard ? '（参考含む）' : '') + '</small></div>' +
+            '<div class="subv">' + F.people + '人計 ' + fmt(ev.totalMiles * F.people) + ' マイル</div></div>' +
+          '<div><div class="k">1人あたり現金合計</div><div class="v">' + fmt(ev.totalCash) + ' <small>円</small></div>' +
+            '<div class="subv">' + F.people + '人計 ' + fmt(ev.totalCash * F.people) + ' 円</div></div>' +
+          '<div><div class="k">予算 ' + fmt(F.budget) + ' マイルとの差</div><div class="v ' + diffCls + '">' + diffText + '</div>' +
+            '<div class="subv">' + (incomplete ? '満席・未確認区間を除く' : (ev.diffBudget >= 0 ? '予算内に収まる' : '予算超過')) + '</div></div>' +
+        '</div>';
+
+      html += '<div class="table-wrap"><table class="pat-table"><tr>' +
+        '<th>日付</th><th>区間</th><th>推奨便・時刻</th><th>マイル（1人）</th><th>空席</th></tr>';
+      ev.rows.forEach(function(r, rIdx){
+        if (ev.conns[rIdx]) {
+          var c = ev.conns[rIdx];
+          var icon = c.kind === 'ng' ? '✕ ' : (c.kind === 'warn' ? '⚠ ' : '↳ ');
+          html += '<tr class="conn-row conn-' + c.kind + '"><td colspan="5">' + icon + esc(c.text) + '</td></tr>';
+        }
+        if (r.status === 'missing') {
+          html += '<tr class="row-full"><td colspan="5">区間データ未登録：' + esc(r.legId) + '</td></tr>';
+          return;
+        }
+        var leg = r.leg;
+        var routeHtml = esc(leg.from) + ' <span class="code">' + esc(leg.fromCode) + '</span> → ' +
+          esc(leg.to) + ' <span class="code">' + esc(leg.toCode) + '</span>';
+        if (r.status === 'unconfirmed') {
+          html += '<tr><td class="pdate">' + esc(fmtDate(leg.date, leg.dow)) + '</td>' +
+            '<td class="proute">' + routeHtml + '</td>' +
+            '<td colspan="3" style="color:var(--ink2);">未確認（便データなし）</td></tr>';
+          return;
+        }
+        if (r.status === 'full') {
+          var fullLabel = r.flight ? (esc(r.flight.no) + '（指定便満席）') : '空席なし';
+          html += '<tr class="row-full"><td class="pdate">' + esc(fmtDate(leg.date, leg.dow)) + '</td>' +
+            '<td class="proute">' + routeHtml + '</td>' +
+            '<td class="pflight">' + fullLabel + '</td>' +
+            '<td class="pmiles">—</td>' +
+            '<td class="pseat ng">満席</td></tr>';
+          return;
+        }
+        var f = r.flight;
+        var sn = parseSeatNum(f.seats);
+        var seatCls = (sn !== null && sn < F.people) ? 'ng' : ((sn !== null && sn <= F.people + 1) ? 'warn' : 'ok');
+        html += '<tr>' +
+          '<td class="pdate">' + esc(fmtDate(leg.date, leg.dow)) + '</td>' +
+          '<td class="proute">' + routeHtml + '</td>' +
+          '<td class="pflight"><span class="fno">' + esc(f.no) + '</span>' +
+            '<span class="ptime">' + esc(f.dep) + '→' + esc(f.arr) + (f.via ? '（' + esc(f.via) + '）' : '') + '</span></td>' +
+          '<td class="pmiles">' + fmt(f.miles) + ' <small>マイル' + (f.cash ? ' ＋' + fmt(f.cash) + '円' : '') + '</small></td>' +
+          '<td class="pseat ' + seatCls + '">' + esc(f.seats) + '</td>' +
+        '</tr>';
+      });
+      html += '</table></div>';
+
+      var active = isPatternSelected(ev);
+      var hasAnyOk = ev.rows.some(function(r){ return r.status === 'ok'; });
+      html += '<div class="pat-foot">' +
+        '<span class="pat-note">' + (ev.minSeats !== null ? '※最小残席 ' + ev.minSeats + '席（' + esc(ev.minSeatsFlight) + '）' : '※残席数は各区間の「あり」表示に基づく') + '</span>' +
+        (hasAnyOk ? '<button type="button" class="pat-apply' + (active ? ' active' : '') + '" data-pat="' + pIdx + '">' +
+          (active ? '✓ 下の選択に反映中' : 'このパターンを選択に反映') + '</button>' : '') +
+      '</div></article>';
+    });
+
+    box.innerHTML = html;
+    box.querySelectorAll('button.pat-apply').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        var pat = F.patterns[+btn.getAttribute('data-pat')];
+        if (!pat) return;
+        var ev = evaluatePattern(pat);
+        sel = {};
+        ev.rows.forEach(function(r){
+          if (r.status === 'ok') sel[r.legId] = r.idx;
+        });
+        try { localStorage.setItem('kyushu-flights-sel', JSON.stringify(sel)); } catch(e){}
+        renderPatterns(); renderLegs(); renderMeter();
+      });
+    });
+  }
 
   function renderMeter(){
     var total1 = 0, chosen = 0, totalLegs = 0;
@@ -109,14 +441,14 @@
     F.legs.forEach(function(leg){
       var d = leg.date.split('-');
       var dateLabel = (+d[1]) + '/' + (+d[2]) + '（' + leg.dow + '）';
-      html += '<section class="leg"><div class="leg-head">' +
+      html += '<section class="leg" id="leg-' + esc(leg.id) + '"><div class="leg-head">' +
         '<span class="leg-date">' + dateLabel + '</span>' +
         '<span class="leg-route">' + leg.from + ' <span class="code">' + leg.fromCode + '</span> → ' + leg.to + ' <span class="code">' + leg.toCode + '</span></span>' +
         (leg.kind === 'navi' ? '<span class="badge navi">navi割引</span>' : '<span class="badge standard">標準特典（参考）</span>') +
         (leg.status === 'checked' ? '<span class="badge checked">確認済み</span>' : '<span class="badge unchecked">未確認</span>') +
         '</div><p class="leg-note">' + leg.note + '</p>';
       if (leg.flights.length){
-        html += '<table><tr><th>便名</th><th>発 → 着</th><th>所要マイル（1人）</th><th>空席</th><th></th></tr>';
+        html += '<div class="table-wrap"><table><tr><th>便名</th><th>発 → 着</th><th>所要マイル（1人）</th><th>空席</th><th></th></tr>';
         leg.flights.forEach(function(f, i){
           var isSel = sel[leg.id] === i;
           var full = f.seats === '満席';
@@ -127,7 +459,7 @@
             '<td class="seats' + (/残り[0-9]/.test(f.seats) ? ' low' : '') + '">' + f.seats + '</td>' +
             '<td class="pick">' + (full ? '' : (isSel ? '選択中' : '選ぶ')) + '</td></tr>';
         });
-        html += '</table>';
+        html += '</table></div>';
       } else {
         html += '<div class="empty">まだ確認できていません。<a href="https://awd-d.jal.co.jp/" target="_blank" rel="noopener">JAL公式の特典検索</a>で直接見ることもできます。</div>';
       }
@@ -139,13 +471,13 @@
         var leg = tr.getAttribute('data-leg'), idx = +tr.getAttribute('data-idx');
         if (sel[leg] === idx) delete sel[leg]; else sel[leg] = idx;
         try { localStorage.setItem('kyushu-flights-sel', JSON.stringify(sel)); } catch(e){}
-        renderLegs(); renderMeter();
+        renderPatterns(); renderLegs(); renderMeter();
       });
     });
   }
 
   document.getElementById('updated').textContent = F.updatedAt;
-  renderLegs(); renderMeter();
+  renderPatterns(); renderLegs(); renderMeter();
 })();
 </script>
 </body>
