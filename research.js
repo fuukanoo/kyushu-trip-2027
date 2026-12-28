@@ -3393,6 +3393,19 @@ window.CANDS = [
     "origins": ["list"],
     "verdict": "○",
     "verdictLine": "Googleマップのリストに追加された場所（詳細は確認中）"
+  },
+  {
+    "id": "ryokojin-sansou",
+    "cat": "hotel",
+    "city": "霧島",
+    "name": "旅行人山荘",
+    "placeKey": "ryokojin-sansou",
+    "q": "旅行人山荘",
+    "lat": 31.8918171,
+    "lng": 130.8196523,
+    "origins": ["list"],
+    "verdict": "○",
+    "verdictLine": "Googleマップのリストに追加された場所（詳細は確認中）"
   }
 ];
 window.CSRC = {
